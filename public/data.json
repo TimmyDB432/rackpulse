@@ -1,5 +1,109 @@
 [
   {
+    "title": "Qwen 4 35B-A3B is out and it seems to crush Inkling 2 Mini",
+    "link": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
+    "summary": "<p>Article URL: <a href=\"https://docs.qwencloud.com/models/qwen4-35b-a3b\">https://docs.qwencloud.com/models/qwen4-35b-a3b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765625\">https://news.ycombinator.com/item?id=50765625</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T19:27:34",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "published": "2026-12-04T19:18:19",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+    "link": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+    "summary": "<p>We take the new Amazon Ergo, a 1.1T parameter MoE open-weight model for a spin on the 8x NVIDIA GB10 cluster in a real-world example</p>\n<p>The post <a href=\"https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/\">Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-04T19:00:12",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "published": "2026-12-04T18:09:49",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+    "published": "2026-12-04T15:00:10",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "published": "2026-12-04T14:15:23",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+    "link": "https://www.huntress.com/blog/clickfix-incident-response",
+    "summary": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next.",
+    "published": "2026-12-04T14:00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "published": "2026-12-04T13:05:24",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Two-State OpenTofu Drift Supervision on Proxmox",
+    "link": "https://blog.auroraweb.com.au/posts/opentofu-two-state-drift-supervision/",
+    "summary": "<p>Article URL: <a href=\"https://blog.auroraweb.com.au/posts/opentofu-two-state-drift-supervision/\">https://blog.auroraweb.com.au/posts/opentofu-two-state-drift-supervision/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50759961\">https://news.ycombinator.com/item?id=50759961</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T12:38:23",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80325\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-80325</u></a> Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80326\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-80326</u></a> Ping Identity PingIDM Improper Preservation of Permissions Vulnerability</p>\n</div>\n</li>\n<li>\n<div class=\"ListContainerWrapper SCXW233858518 BCX8\">\n<p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-139934\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-139934</u></a> Microsoft Azure API Management Incorrect Authorization Vulnerability</p>\n</div>\n</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>",
+    "published": "2026-12-04T12:00:00",
+    "category": "Advisories / CISA",
+    "section": "security"
+  },
+  {
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "published": "2026-12-04T10:50:25",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "published": "2026-12-04T09:44:22",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+    "published": "2026-12-04T08:38:40",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
     "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
     "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
@@ -10,7 +114,7 @@
   {
     "title": "Saving money moving homelab CI runners to AWS",
     "link": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/",
-    "summary": "<p>Article URL: <a href=\"https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/\">https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757264\">https://news.ycombinator.com/item?id=50757264</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/\">https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757264\">https://news.ycombinator.com/item?id=50757264</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
     "published": "2026-12-04T06:42:45",
     "category": "HN Community",
     "section": "homelab"
@@ -18,7 +122,7 @@
   {
     "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
     "link": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html",
-    "summary": "<p>Article URL: <a href=\"https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html\">https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756370\">https://news.ycombinator.com/item?id=50756370</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html\">https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756370\">https://news.ycombinator.com/item?id=50756370</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
     "published": "2026-12-04T04:14:52",
     "category": "HN Community",
     "section": "homelab"
@@ -58,7 +162,7 @@
   {
     "title": "GTA 6 PC port hits a snag after dev admits \"burned\" their company's AI limit",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
-    "summary": "<p>Article URL: <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/\">https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50753736\">https://news.ycombinator.com/item?id=50753736</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/\">https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50753736\">https://news.ycombinator.com/item?id=50753736</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
     "published": "2026-12-03T23:02:51",
     "category": "HN Community",
     "section": "homelab"
@@ -106,7 +210,7 @@
   {
     "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
     "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751730\">https://news.ycombinator.com/item?id=50751730</a></p>\n<p>Points: 110</p>\n<p># Comments: 49</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751730\">https://news.ycombinator.com/item?id=50751730</a></p>\n<p>Points: 115</p>\n<p># Comments: 56</p>",
     "published": "2026-12-03T20:12:29",
     "category": "HN Community",
     "section": "homelab"
@@ -162,7 +266,7 @@
   {
     "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
     "link": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-    "summary": "<p>Article URL: <a href=\"https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/\">https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746648\">https://news.ycombinator.com/item?id=50746648</a></p>\n<p>Points: 46</p>\n<p># Comments: 17</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/\">https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746648\">https://news.ycombinator.com/item?id=50746648</a></p>\n<p>Points: 47</p>\n<p># Comments: 17</p>",
     "published": "2026-12-03T14:56:10",
     "category": "HN Community",
     "section": "homelab"
@@ -176,36 +280,12 @@
     "section": "homelab"
   },
   {
-    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-    "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-    "published": "2026-12-03T14:14:17",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
     "link": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
     "summary": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
     "published": "2026-12-03T14:00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-    "published": "2026-12-03T13:30:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Show HN: Nova \u2013 coding agents that switch subscriptions when one hits its limit",
-    "link": "https://novaagents.com",
-    "summary": "<p>Article URL: <a href=\"https://novaagents.com\">https://novaagents.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745169\">https://news.ycombinator.com/item?id=50745169</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-03T13:17:17",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -216,68 +296,12 @@
     "section": "security"
   },
   {
-    "title": "UK announces ransomware payment ban for public sector orgs",
-    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-    "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-    "published": "2026-12-03T11:33:14",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Show HN: Hemmingway Cloud \u2013 up to 1,500 tok/s per user for Inkling 2 Mini",
-    "link": "https://cloud.hemmingway.io/",
-    "summary": "<p>Article URL: <a href=\"https://cloud.hemmingway.io/\">https://cloud.hemmingway.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743744\">https://news.ycombinator.com/item?id=50743744</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-03T10:48:40",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-    "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-    "published": "2026-12-03T10:20:08",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-    "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-    "published": "2026-12-03T09:08:34",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-    "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-    "published": "2026-12-03T07:25:58",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
     "link": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
     "summary": "<p>This week, NVIDIA showed its purpose-built Vera Rubin NVL72 for space applications, the in what it calls the NVIDIA Kyber Galaxy</p>\n<p>The post <a href=\"https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/\">NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-03T03:23:14",
     "category": "Servers & Storage",
     "section": "homelab"
-  },
-  {
-    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-    "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-    "published": "2026-12-02T22:32:39",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-    "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-    "published": "2026-12-02T21:06:22",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -392,14 +416,6 @@
     "section": "homelab"
   },
   {
-    "title": "NextSilicon Arbel RISC-V CPU Shown at SC26",
-    "link": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/",
-    "summary": "<p>At SC26 we saw the NextSilicon Arbel test chip. This is a data center RISC-V CPU that spun out from the company's dataflow accelerator platform</p>\n<p>The post <a href=\"https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/\">NextSilicon Arbel RISC-V CPU Shown at SC26</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-11-28T20:52:48",
-    "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120705\">CVE-2026-120705</a> OSGeo GeoServer XML Injection Vulnerability</li>\n</ul>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129243\" target=\"_blank\"><u>CVE-2026-129243</u></a> OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136716\" target=\"_blank\"><u>CVE-2026-136716</u></a> Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability&nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>",
@@ -474,7 +490,7 @@
   {
     "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Schneider Electric is aware of a vulnerability in its EcoStruxure\u2122 Power Build Rapsody product. The EcoStruxure\u2122 Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code.</strong></p>\n<p>The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected:</p>\n<ul>\n<li>EcoStruxure Power Build Rapsody software vers:generic/&lt;=2.9.1.0_FR, 2.9.12.0101_FR, vers:generic/&lt;=2.8.5.0301_ESP, 2.9.5.0000_ESP, vers:generic/&lt;=2.8.7.0101_PT, 2.9.7.0000_PT, vers:generic/&lt;=2.8.8.0201_BEL(FR), 2.9.8.0000_BELFR, vers:generic/&lt;=2.8.3.0201_BEL(EN), 2.9.3.0000_BELEN, vers:generic/&lt;=2.8.4.0401_INT(EN), 2.9.4.0000_INTEN, vers:generic/&lt;=2.8.6.0000_INT(FR), 2.9.6.0000_INTFR, vers:generic/&lt;=2.8.2.0000_NL, 2.9.6.0000_NL (CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 5.3</td>\n<td>Schneider Electric</td>\n<td>EcoStruxure Power Build Rapsody software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use After Free</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Energy, Critical Manufacturing, Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>France</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-119055</div>\n<div class=\"c-expandable-textbox__body\">A CWE- 416: Use After Free vulnerability exists that could cause arbitrary code execution when a local attacker could trick the end user to open a specially crafted malicious SSD file.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>8 Affected Products</h4>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions FR 2.9.1.0 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions ESP 2.8.5.0301 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions PT 2.8.7.0101 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(FR) 2.8.8.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(EN) 2.8.3.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(EN) 2.8.4.0401 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(FR) 2.8.6.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions NL 2.8.2.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/416.html\">CWE-416 Use After Free</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>5.3</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119055\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Schneider Electric CPCERT reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>&nbsp;</p>\n<hr />\n<h2>Advisory Conversion Disclaimer</h2>\n<p>This ICSA is a verbatim republication of Schneider Electric CPCERT SEVD-2026-314-01 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory. This is republished to CISA's website as a means of increasing visibility and is provided \"as-is\" for informational purposes only. CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory. Further, CISA does not endorse any commercial product or service. Please contact Schneider Electric CPCERT directly for any questions regarding this advisory.</p>\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-10</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-10</td>\n<td>1</td>\n<td>Original Release</td>\n</tr>\n<tr>\n<td>2026-11-24</td>\n<td>2</td>\n<td>Initial CISA Republication of Schneider Electric CPCERT SEVD-2026-314-01 advisory</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>",
+    "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-328-02.json\"><strong>View CSAF</strong></a></p>\n<h2>Summary</h2>\n<p><strong>Schneider Electric is aware of a vulnerability in its EcoStruxure\u2122 Power Build Rapsody product. The EcoStruxure\u2122 Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code.</strong></p>\n<p>The following versions of Schneider Electric EcoStruxure Power Build Rapsody software are affected:</p>\n<ul>\n<li>EcoStruxure Power Build Rapsody software vers:generic/&lt;=2.9.1.0_FR, 2.9.12.0101_FR, vers:generic/&lt;=2.8.5.0301_ESP, 2.9.5.0000_ESP, vers:generic/&lt;=2.8.7.0101_PT, 2.9.7.0000_PT, vers:generic/&lt;=2.8.8.0201_BEL(FR), 2.9.8.0000_BELFR, vers:generic/&lt;=2.8.3.0201_BEL(EN), 2.9.3.0000_BELEN, vers:generic/&lt;=2.8.4.0401_INT(EN), 2.9.4.0000_INTEN, vers:generic/&lt;=2.8.6.0000_INT(FR), 2.9.6.0000_INTFR, vers:generic/&lt;=2.8.2.0000_NL, 2.9.6.0000_NL (CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055, CVE-2026-119055)</li>\n</ul>\n<div class=\"csaf-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equipment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>v3 5.3</td>\n<td>Schneider Electric</td>\n<td>EcoStruxure Power Build Rapsody software</td>\n</tr>\n</tbody>\n</table>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>1 Vulnerability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Use After Free</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Background</h3>\n<ul>\n<li><strong>Critical Infrastructure Sectors: </strong>Energy, Critical Manufacturing, Commercial Facilities</li>\n<li><strong>Countries/Areas Deployed: </strong>Worldwide</li>\n<li><strong>Company Headquarters Location: </strong>France</li>\n</ul>\n<hr />\n<h2>Vulnerabilities</h2>\n<div class=\"c-expandable-textbox icsa-etb\">\n<div class=\"c-expandable-textbox__title\">CVE-2026-119055</div>\n<div class=\"c-expandable-textbox__body\">A CWE- 416: Use After Free vulnerability exists that could cause arbitrary code execution when a local attacker could trick the end user to open a specially crafted malicious SSD file.</div>\n<div class=\"c-expandable-textbox-morebutton-wrapper\"><a class=\"c-expandable-textbox-morebutton\" href=\"https://www.cisa.gov/\">Read More</a></div>\n<div class=\"c-expandable-textbox__body2\">\n<h4>8 Affected Products</h4>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions FR 2.9.1.0 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions ESP 2.8.5.0301 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions PT 2.8.7.0101 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(FR) 2.8.8.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions BEL(EN) 2.8.3.0201 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(EN) 2.8.4.0401 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions INT(FR) 2.8.6.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h5>EcoStruxure Power Build Rapsody software Versions NL 2.8.2.0000 and prior</h5>\n<div>\n<p>Product Status: fixed, known_affected</p>\n</div>\n<h6>Remediations</h6>\n<div>\n<p><strong>Vendor fix</strong><br />Versions FR V2.9.12.0101, ESP V2.9.5.0000, PT V2.9.7.0000, BEL(FR) V2.9.8.0000, BEL(EN) V2.9.3.0000, INT(EN) V2.9.4.0000, INT(FR)V2.9.6.0000, NL V2.9.6.0000 of EcoStruxure\u2122 Power Build Rapsody software includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/product-country-selector/?pageType=product-range&amp;sourceId=2309</p>\n</div>\n<hr />\n<h6>Additional Metrics</h6>\n<p><strong>Relevant CWE:</strong> <a href=\"https://cwe.mitre.org/data/definitions/416.html\">CWE-416 Use After Free</a></p>\n<div class=\"csaf-table csaf-metrics-table\">\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>CVSS Version</th>\n<th>Base Score</th>\n<th>Base Severity</th>\n<th>Vector String</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3.1</td>\n<td>5.3</td>\n<td>MEDIUM</td>\n<td><a href=\"https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L\">CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L</a></td>\n</tr>\n</tbody>\n</table>\n</div>\n<hr />\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119055\">View CVE Details</a></p>\n</div>\n</div>\n<hr />\n<h2>Acknowledgments</h2>\n<ul>\n<li>Michael Heinzl reported this vulnerability to CISA.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<h2>Recommended Practices</h2>\n<p>CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.</p>\n<ul type=\"disc\">\n<li>Minimize network exposure for all control system devices and/or systems, ensuring they are <a href=\"https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01\">not accessible from the internet</a>.</li>\n<li>Locate control system networks and remote devices behind firewalls and isolating them from business networks.</li>\n<li>When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.</li>\n</ul>\n<p>CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.</p>\n<p>CISA also provides a section for <a href=\"https://www.cisa.gov/resources-tools/resources/ics-recommended-practices\">control systems security recommended practices</a> on the ICS webpage on <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a>. Several CISA products detailing cyber defense best practices are available for reading and download, including <a href=\"https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf\">Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies</a>.</p>\n<p>CISA encourages organizations to implement recommended cybersecurity strategies for <a href=\"https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf\">proactive defense of ICS assets</a>.</p>\n<p>Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at <a href=\"https://www.cisa.gov/topics/industrial-control-systems\">cisa.gov/ics</a> in the technical information paper, <a href=\"https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b\">ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies</a>.</p>\n<p>Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.</p>\n<p>&nbsp;</p>\n<hr />\n<h2>Advisory Conversion Disclaimer</h2>\n<p>This ICSA is a verbatim republication of Schneider Electric CPCERT SEVD-2026-314-01 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory. This is republished to CISA's website as a means of increasing visibility and is provided \"as-is\" for informational purposes only. CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory. Further, CISA does not endorse any commercial product or service. Please contact Schneider Electric CPCERT directly for any questions regarding this advisory.</p>\n<h2>Revision History</h2>\n<ul>\n<li><strong>Initial Release Date: </strong>2026-11-10</li>\n</ul>\n<table class=\"tablesaw tablesaw-stack\">\n<thead>\n<tr>\n<th>Date</th>\n<th>Revision</th>\n<th>Summary</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2026-11-10</td>\n<td>1</td>\n<td>Original Release</td>\n</tr>\n<tr>\n<td>2026-11-24</td>\n<td>2</td>\n<td>Initial CISA Republication of Schneider Electric CPCERT SEVD-2026-314-01 advisory</td>\n</tr>\n</tbody>\n</table>\n<hr />\n<h2>Legal Notice and Terms of Use</h2>",
     "published": "2026-11-24T12:00:00",
     "category": "Advisories / CISA",
     "section": "security"
@@ -536,14 +552,6 @@
     "section": "security"
   },
   {
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "summary": "<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2025-42884\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2025-42884</u></a> SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-76466\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-76466</u></a> Cisco Expressway Series Use of Hard-coded Credentials Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-123890\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-123890</u></a> VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability</li>\n<li><a class=\"Hyperlink SCXW11102993 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-129448\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-129448</u></a> Apache Roller Deserialization of Untrusted Data Vulnerability</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;</p>\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&nbsp;</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" target=\"_blank\"><u>specified criteria</u></a>.&nbsp;</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW266414493 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;</p>\n</div>",
-    "published": "2026-11-20T12:00:00",
-    "category": "Advisories / CISA",
-    "section": "security"
-  },
-  {
     "title": "Detecting Timeroasting the Hard Way",
     "link": "https://www.huntress.com/blog/detecting-timeroasting",
     "summary": "Timeroasting leaves no authentication log, but it is not invisible. I reverse MS-SNTP's two authenticator forms to build detection that packet size cannot fool.",
@@ -596,14 +604,6 @@
     "link": "https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365",
     "summary": "The Huntress Agentic Security Platform now sees incidents from Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection. The new data already helped uncover a token-replay campaign that hit 97 accounts at 79 organizations.",
     "published": "2026-11-17T14:00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts",
-    "link": "https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation",
-    "summary": "Huntress confirmed CVE-2026-84869 exploitation against MSP technicians via ScreenConnect. See the attack chain, IOCs, and how to protect your team.",
-    "published": "2026-11-16T18:00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
   },
