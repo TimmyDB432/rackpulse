@@ -1,8 +1,64 @@
 [
   {
+    "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
+    "link": "https://news.ycombinator.com/item?id=50770821",
+    "summary": "<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770821\">https://news.ycombinator.com/item?id=50770821</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-05T06:12:23",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Grok Subsidizes PQC Switch",
+    "link": "https://grok.com/news/post-quantum-migration-with-grok-build",
+    "summary": "<p>Article URL: <a href=\"https://grok.com/news/post-quantum-migration-with-grok-build\">https://grok.com/news/post-quantum-migration-with-grok-build</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769447\">https://news.ycombinator.com/item?id=50769447</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-05T02:14:17",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC",
+    "link": "https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps",
+    "summary": "<p>Article URL: <a href=\"https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps\">https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768425\">https://news.ycombinator.com/item?id=50768425</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T23:39:22",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Xolotl: Open-source engine for running MoE models on a normal PC",
+    "link": "https://github.com/Indras-Mirror/Xolotl",
+    "summary": "<p>Article URL: <a href=\"https://github.com/Indras-Mirror/Xolotl\">https://github.com/Indras-Mirror/Xolotl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768307\">https://news.ycombinator.com/item?id=50768307</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T23:27:32",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "published": "2026-12-04T21:56:42",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Airlock \u2013 Egress firewall for AI agents with hash-chained immutable ledger",
+    "link": "https://github.com/rcortez056-spec/airlock",
+    "summary": "<p>Article URL: <a href=\"https://github.com/rcortez056-spec/airlock\">https://github.com/rcortez056-spec/airlock</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767452\">https://news.ycombinator.com/item?id=50767452</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T21:55:02",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: AtlasPVE UpdatePlan \u2013 Offline Proxmox patch topology and boot guard",
+    "link": "https://atlaspve.com/",
+    "summary": "<p>Article URL: <a href=\"https://atlaspve.com/\">https://atlaspve.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50766888\">https://news.ycombinator.com/item?id=50766888</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-04T21:08:24",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Qwen 4 35B-A3B is out and it seems to crush Inkling 2 Mini",
     "link": "https://docs.qwencloud.com/models/qwen4-35b-a3b",
-    "summary": "<p>Article URL: <a href=\"https://docs.qwencloud.com/models/qwen4-35b-a3b\">https://docs.qwencloud.com/models/qwen4-35b-a3b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765625\">https://news.ycombinator.com/item?id=50765625</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://docs.qwencloud.com/models/qwen4-35b-a3b\">https://docs.qwencloud.com/models/qwen4-35b-a3b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765625\">https://news.ycombinator.com/item?id=50765625</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
     "published": "2026-12-04T19:27:34",
     "category": "HN Community",
     "section": "homelab"
@@ -208,14 +264,6 @@
     "section": "homelab"
   },
   {
-    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751730\">https://news.ycombinator.com/item?id=50751730</a></p>\n<p>Points: 115</p>\n<p># Comments: 56</p>",
-    "published": "2026-12-03T20:12:29",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
     "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
     "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
@@ -230,54 +278,6 @@
     "published": "2026-12-03T18:00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "'No longer a drill': OpenAI, Anthropic and Microsoft call for urgent switch",
-    "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-    "summary": "<p>Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption\">https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748968\">https://news.ycombinator.com/item?id=50748968</a></p>\n<p>Points: 6</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-03T17:10:57",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Can Local AI Make Sense of My Home Firewall Alerts?",
-    "link": "https://unland.dev/blog/testing-local-ai-analyst-home-soc-logs",
-    "summary": "<p>Article URL: <a href=\"https://unland.dev/blog/testing-local-ai-analyst-home-soc-logs\">https://unland.dev/blog/testing-local-ai-analyst-home-soc-logs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747701\">https://news.ycombinator.com/item?id=50747701</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-03T15:56:37",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Looking at the revised Switch 2 the EU forced on Nintendo",
-    "link": "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/",
-    "summary": "<p>Article URL: <a href=\"https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/\">https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747382\">https://news.ycombinator.com/item?id=50747382</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-03T15:38:21",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-    "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-    "published": "2026-12-03T15:01:11",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-    "link": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-    "summary": "<p>Article URL: <a href=\"https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/\">https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746648\">https://news.ycombinator.com/item?id=50746648</a></p>\n<p>Points: 47</p>\n<p># Comments: 17</p>",
-    "published": "2026-12-03T14:56:10",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Solar Mini 4.5 \u2013 Upstage compact model for coding",
-    "link": "https://www.upstage.ai/blog/en/solar-mini-4-5",
-    "summary": "<p>Article URL: <a href=\"https://www.upstage.ai/blog/en/solar-mini-4-5\">https://www.upstage.ai/blog/en/solar-mini-4-5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746502\">https://news.ycombinator.com/item?id=50746502</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-03T14:46:27",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
