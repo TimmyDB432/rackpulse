@@ -1,11 +1,107 @@
 [
   {
-    "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
-    "link": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
-    "summary": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
-    "published": "2026-12-09T14:00:00",
-    "category": "Threat Intel / Huntress",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "published": "2026-12-09T00:42:14",
+    "category": "Investigative / Krebs",
     "section": "security"
+  },
+  {
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "published": "2026-12-08T22:56:57",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+    "published": "2026-12-08T22:26:09",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Mini-Frontier-Lab",
+    "link": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+    "summary": "<p>Article URL: <a href=\"https://github.com/facebookresearch/Mini-Frontier-Lab\">https://github.com/facebookresearch/Mini-Frontier-Lab</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50815441\">https://news.ycombinator.com/item?id=50815441</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-08T22:15:39",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+    "published": "2026-12-08T21:55:55",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Marvell is Now Selling Its Own Active Electrical Cables",
+    "link": "https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/",
+    "summary": "<p>Marvell is now selling its own branded Active Electrical Cables or AECs along with a 2W linear equalizer that can extend copper range further</p>\n<p>The post <a href=\"https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/\">Marvell is Now Selling Its Own Active Electrical Cables</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-08T21:12:59",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+    "published": "2026-12-08T20:55:48",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "published": "2026-12-08T19:55:16",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Texas Workforce Commission down for days amid account hijack reports",
+    "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+    "published": "2026-12-08T19:34:56",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+    "published": "2026-12-08T19:03:53",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "New macOS malware hides remote access behind virtual display",
+    "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+    "published": "2026-12-08T18:55:03",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Windows 11 KB5135566 & KB5131087\u00a0cumulative updates released",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566\u00a0and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities\u00a0and bugs and add new features. [...]",
+    "published": "2026-12-08T18:41:02",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: AtlasPVE, a safe operations layer for Proxmox VE",
+    "link": "https://atlaspve.com/",
+    "summary": "<p>Article URL: <a href=\"https://atlaspve.com/\">https://atlaspve.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812166\">https://news.ycombinator.com/item?id=50812166</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-08T18:19:28",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
@@ -16,12 +112,44 @@
     "section": "security"
   },
   {
+    "title": "Stop Letting an LLM Decide What a Switch Statement Should",
+    "link": "https://mwylot.net/post/llm-vs-switch-statement/",
+    "summary": "<p>Article URL: <a href=\"https://mwylot.net/post/llm-vs-switch-statement/\">https://mwylot.net/post/llm-vs-switch-statement/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810391\">https://news.ycombinator.com/item?id=50810391</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-08T16:23:49",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+    "link": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+    "summary": "See how MSPs can use the Huntress Tragic Quadrant to connect cyber threats to business impact and recommend clear next steps to clients.",
+    "published": "2026-12-08T16:00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
     "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
     "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
     "published": "2026-12-08T15:01:11",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+    "link": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+    "summary": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
+    "published": "2026-12-08T14:00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Tiller \u2013 Switch LLM providers without reconfiguring your apps",
+    "link": "https://github.com/dellarb/tiller-router",
+    "summary": "<p>I wanted a lightweight way to switch which model an app uses without juggling API keys or editing the app\u2019s config every time I switched providers. I tried a few LLM routers and gateways, but didn\u2019t find one with the simple flow I wanted: connect a provider, create a client, then point that client at a different model in two clicks.<p>I built Tiller Router. It\u2019s self-hosted, Go + SQLite, single container. Connect providers including OAUTH based like Codex and Claude Code subscriptions. Each app gets a Tiller key and keeps the same endpoint. Switch models apps use in Tiller\u2019s web interface, add and remove providers and subscriptions without modifying your various applications.<p>If you prefer to keep your app\u2019s model picker, you can do that too. It has catalogue filtering to give an app a short list of models instead of wading through the whole OpenRouter catalogue for example.<p>There\u2019s a GIF of the switch and a Docker Compose example in the README: <a href=\"https://github.com/dellarb/tiller-router\" rel=\"nofollow\">https://github.com/dellarb/tiller-router</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807203\">https://news.ycombinator.com/item?id=50807203</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-08T12:11:22",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Siemens Mendix OIDC Provider",
@@ -104,6 +232,14 @@
     "section": "security"
   },
   {
+    "title": "Show HN: PWF Auth \u2013 Software licensing API with live kill switch",
+    "link": "https://pwfauth.com/",
+    "summary": "<p>Article URL: <a href=\"https://pwfauth.com/\">https://pwfauth.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806382\">https://news.ycombinator.com/item?id=50806382</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-08T10:13:15",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Australia Post discloses data breach affecting 5 million customers",
     "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
     "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
@@ -128,28 +264,28 @@
     "section": "security"
   },
   {
-    "title": "AARP takes systems offline over AI-related security concerns",
-    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-    "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-    "published": "2026-12-08T01:25:53",
-    "category": "Security News",
-    "section": "security"
+    "title": "Migrating My Home Assistant Instance from HAOS to NixOS (On Proxmox)",
+    "link": "https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html",
+    "summary": "<p>Article URL: <a href=\"https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html\">https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803772\">https://news.ycombinator.com/item?id=50803772</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-08T03:09:30",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
-    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-    "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-    "published": "2026-12-07T22:32:02",
-    "category": "Security News",
-    "section": "security"
+    "title": "My local model setup: Intel Arc B65, Nvidia 5090 and M2 Mini",
+    "link": "https://boyter.org/posts/my-local-model-setup-b65-5090-m2/",
+    "summary": "<p>Article URL: <a href=\"https://boyter.org/posts/my-local-model-setup-b65-5090-m2/\">https://boyter.org/posts/my-local-model-setup-b65-5090-m2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801536\">https://news.ycombinator.com/item?id=50801536</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T22:25:10",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
-    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-    "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-    "published": "2026-12-07T22:15:18",
-    "category": "Security News",
-    "section": "security"
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800830\">https://news.ycombinator.com/item?id=50800830</a></p>\n<p>Points: 359</p>\n<p># Comments: 122</p>",
+    "published": "2026-12-07T21:20:41",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "The Raspberry Pi 5 can FINALLY go to sleep",
@@ -168,36 +304,36 @@
     "section": "homelab"
   },
   {
-    "title": "LG Energy Solution cyberattack disrupts global production",
-    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-    "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-    "published": "2026-12-07T20:30:40",
-    "category": "Security News",
-    "section": "security"
+    "title": "Show HN: Rtl51 \u2013 Boot cheap 2.5G/10G switch firmware in pure Go",
+    "link": "https://github.com/brennoo/rtl51",
+    "summary": "<p>I maintain this terraform provider for HRUI switches. Testing it meant either real hardware or go-vcr cassetes, and both were a pain.<p>Then I started emulating the switch instead. It worked well and I started adding new features like a switching fabric and linking multiple instances and pcapng capture.<p>The provider tests are straightforward: whenever there is a new firmware update I just add it to the testing matrix. No root/TAP/Hardware needed.<p>not cycle-accurate nor complete ASIC (yet haha!)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797005\">https://news.ycombinator.com/item?id=50797005</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-07T16:18:44",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
-    "title": "HashiCorp GitHub breach exposes keys used to publish software",
-    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-    "published": "2026-12-07T18:25:28",
-    "category": "Security News",
-    "section": "security"
+    "title": "Hence-mini 4B and 9B: Small Apache 2.0 autocomplete models for local use",
+    "link": "https://coline.app/updates/hence-mini",
+    "summary": "<p>Article URL: <a href=\"https://coline.app/updates/hence-mini\">https://coline.app/updates/hence-mini</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796493\">https://news.ycombinator.com/item?id=50796493</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T15:37:22",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
-    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-    "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-    "published": "2026-12-07T15:00:10",
-    "category": "Security News",
-    "section": "security"
+    "title": "Most Brits are still unaware of January landline switch-off",
+    "link": "https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957",
+    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957\">https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796056\">https://news.ycombinator.com/item?id=50796056</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T15:03:48",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
-    "title": "DoorDash hack allegedly exposed 274 million email addresses",
-    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-    "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-    "published": "2026-12-07T14:51:42",
-    "category": "Security News",
-    "section": "security"
+    "title": "Restic in Peace \u2013 Backing Up My Homelab",
+    "link": "https://rugu.dev/en/blog/homelabbing_02/",
+    "summary": "<p>Article URL: <a href=\"https://rugu.dev/en/blog/homelabbing_02/\">https://rugu.dev/en/blog/homelabbing_02/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795711\">https://news.ycombinator.com/item?id=50795711</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T14:35:40",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
@@ -208,12 +344,20 @@
     "section": "security"
   },
   {
-    "title": "TeamViewer urges customers to patch max severity RCE chain",
-    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-    "published": "2026-12-07T12:21:42",
-    "category": "Security News",
-    "section": "security"
+    "title": "Gadget Review: Smart Clock Pro Ultra \u2013 Mini WiFi Display",
+    "link": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+    "summary": "<p>Article URL: <a href=\"https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/\">https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794772\">https://news.ycombinator.com/item?id=50794772</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T13:06:20",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Password disclosure vulnerability in mini_httpd in Buffalo WCR-1166DHPL/N",
+    "link": "https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html",
+    "summary": "<p>Article URL: <a href=\"https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html\">https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794691\">https://news.ycombinator.com/item?id=50794691</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T12:56:31",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -224,12 +368,12 @@
     "section": "security"
   },
   {
-    "title": "NRG Energy discloses data breach exposing customer information",
-    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-    "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-    "published": "2026-12-07T11:18:27",
-    "category": "Security News",
-    "section": "security"
+    "title": "How to Switch from HTML Minifier Next 9 to HTML Minifier 5",
+    "link": "https://meiert.com/blog/html-minifier-next-to-html-minifier/",
+    "summary": "<p>Article URL: <a href=\"https://meiert.com/blog/html-minifier-next-to-html-minifier/\">https://meiert.com/blog/html-minifier-next-to-html-minifier/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789688\">https://news.ycombinator.com/item?id=50789688</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T00:58:36",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26",
@@ -310,14 +454,6 @@
     "published": "2026-12-03T12:00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
-    "link": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
-    "summary": "<p>This week, NVIDIA showed its purpose-built Vera Rubin NVL72 for space applications, the in what it calls the NVIDIA Kyber Galaxy</p>\n<p>The post <a href=\"https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/\">NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-03T03:23:14",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -464,14 +600,6 @@
     "section": "security"
   },
   {
-    "title": "Detecting Timeroasting the Hard Way",
-    "link": "https://www.huntress.com/blog/detecting-timeroasting",
-    "summary": "Timeroasting leaves no authentication log, but it is not invisible. I reverse MS-SNTP's two authenticator forms to build detection that packet size cannot fool.",
-    "published": "2026-11-19T14:00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
     "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN,\u00a0Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
@@ -510,133 +638,5 @@
     "published": "2026-11-13T16:49:57",
     "category": "Networking / Ubiquiti",
     "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 11.0.102",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-0-102/15b502c5-5ac6-4c96-8692-1f3616e46121",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.0.102 requires UniFi OS 6.0 or newer and includes the improvements and bugfixes below.</p><p></p><p>If you are upgrading from 10.x or earlier versions, note that the PostgreSQL migration clears existing statistics history, and all sites are automatically migrated to Zone-Based Firewall. See <a href=\"http://community.ui.com/releases/r/network/11.0.97\" rel=\"nofollow\" target=\"_blank\">11.0.97</a> for details.</p><h2>Bugfixes</h2><ul><li><p>Fixed rare issues where upgrading to UniFi Network 11 could fail.</p></li><li><p>Fixed an issue where SD-WAN tunnels could temporarily disconnect after an upgrade.</p></li><li><p>Fixed a rare issue where the Default Network could be lost after an upgrade.</p></li><li><p>Fixed a rare issue where UID Enterprise WiFi broadcasting could fail.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
-    "published": "2026-11-13T16:44:39",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "Who Runs the Ransomware Group Qilin?",
-    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-    "published": "2026-11-11T18:06:01",
-    "category": "Investigative / Krebs",
-    "section": "security"
-  },
-  {
-    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google\u00a0and Mozilla.",
-    "published": "2026-11-10T21:55:03",
-    "category": "Investigative / Krebs",
-    "section": "security"
-  },
-  {
-    "title": "Want to Rent an Internet Address at the White House?",
-    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-    "published": "2026-11-05T04:36:17",
-    "category": "Investigative / Krebs",
-    "section": "security"
-  },
-  {
-    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-    "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-    "published": "2026-11-03T02:24:31",
-    "category": "Investigative / Krebs",
-    "section": "security"
-  },
-  {
-    "title": "Rejoice, leap seconds are dead!",
-    "link": "https://www.jeffgeerling.com/blog/2026/rejoice-the-utc-leap-second-is-dead/",
-    "summary": "<p>There will never be a leap second again. At least not for UTC.</p>\n<figure class=\"insert-image\"><img alt=\"CGPM Resolution 5\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/rejoice-the-utc-leap-second-is-dead/cgpm-resolution-5.jpg\" width=\"700\" />\n</figure>\n\n<p><a href=\"https://www.bipm.org/en/cgpm-2026/resolution-5\">At the CGPM</a>, they decided the last leap second we'll ever see for UTC, or Coordinated Universal Time, happened back at the <a href=\"https://kb.meinbergglobal.com/kb/time_sync/leap_seconds/leap_second_announcement_2016\">end of 2016</a>.</p>\n<p>Of <em>course</em> they made that decision while I was out on vacation, so I'm just getting this video up now:</p>\n<div class=\"yt-embed\">\n <div class=\"embed-container\"></div>\n</div>\n<p>But what's the CGPM, why does this matter, and why am I excited about it?</p>",
-    "published": "2026-10-30T14:00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 11.0.99",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-0-99/e166b2d2-e321-4e74-8efb-bfce33d6653c",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.0.99 requires UniFi OS 6.0 or newer and includes the improvements and bugfixes below.</p><p></p><p>If you are upgrading from 10.x or earlier versions, note that the PostgreSQL migration clears existing statistics history, and all sites are automatically migrated to Zone-Based Firewall. See <a href=\"http://community.ui.com/releases/r/network/11.0.97\" rel=\"nofollow\" target=\"_blank\">11.0.97</a> for details.</p><h2>Improvements</h2><ul><li><p>Improved PostgreSQL migration reliability.</p></li><li><p>Improved application resiliency.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where the Site filter in Site Manager System Logs did not work.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
-    "published": "2026-10-30T13:09:17",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "Noctua Fan Swap on a Calnex Rb/GPS Frequency Reference",
-    "link": "https://www.jeffgeerling.com/blog/2026/noctua-fan-swap-calnex-rb-gps-frequency-reference/",
-    "summary": "<p>Since this will be the <em>only</em> source of this process on the Internet<sup id=\"fnref:1\"><a class=\"footnote-ref\" href=\"https://www.jeffgeerling.com/blog.xml#fn:1\">1</a></sup>, I figured I'd document a quick fan swap I did on a piece of test/reference equipment I'm running in my <a href=\"https://www.youtube.com/watch?v=3BBxCn4mY5Y\">Atomic Clock Tower</a>.</p>\n<figure class=\"insert-image\"><img alt=\"Calnex Rb/GPS Frequency Reference open on workbench\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/noctua-fan-swap-calnex-rb-gps-frequency-reference/calnex-rb-gps-frequency-reference-open.jpeg\" width=\"700\" />\n</figure>\n\n<p>I took my Torx T10 screwdriver and popped off the top cover. The screws required some force to loosen, as they were all secured with Loctite.</p>\n<p>The inside is simple and serviceable. There's a <a href=\"https://www.rebes.net/folder/Spectratime/iSync_GRClok-1500_Spec.pdf\">SpectraTime GRClok-1500</a>, with an integrated timing-grade GPS module, and a stabilized 10 MHz output<sup id=\"fnref:2\"><a class=\"footnote-ref\" href=\"https://www.jeffgeerling.com/blog.xml#fn:2\">2</a></sup>.</p>",
-    "published": "2026-10-27T16:37:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 11.0.97",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-0-97/15662d06-8122-44e2-a1ba-af5d71b8a045",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.0.97 requires UniFi OS 6.0 or newer. The upgrade may take up to 20 minutes.</p><p>&nbsp;</p><p><strong>Improved Application Stability</strong></p><ul><li><p>Migrated the application database to PostgreSQL.</p></li><li><p>Introduced a new, more scalable statistics engine.</p></li><li><p>Existing statistics history is cleared and starts fresh after the update.</p></li><li><p>Removed USG gateway support.</p></li><li><p>Network Application 10.6 is the last version supporting USG.</p></li><li><p>Removed Network Application Server support.</p></li><li><p>Upgrade to UniFi OS Server, the official replacement.</p></li><li><p>All sites are automatically migrated to the Zone-Based Firewall.</p></li></ul><p></p><p><strong>Live Flows</strong></p><p>View active flows on the gateway while they are in progress and terminate them on demand.</p><ul><li><p>Supported on UDM-Pro, UDM-SE, UDM-Pro-Max, UDW, EFG, EF-Core, UDM-Beast, UCG-Fiber, UCG-Max, UXG-Max, UXG-Fiber, UXG-Pro, and UXG-Enterprise.</p></li><li><p>Requires UniFi OS 6.0.10 or newer.</p></li><li><p>UniFi Gateways (UXG) require a UCK-Enterprise, Official Hosting, or UniFi OS Server.</p></li></ul><p></p><p><strong>External Network Lists</strong></p><p>Added an External source option to Network Lists to import domain or IP lists from external sources.</p><ul><li><p>Requires UniFi OS 6.0.10 or newer.</p></li></ul><p></p><img src=\"https://img.community.ui.com/b1ad65ed-c921-409d-a05d-b8275e780ae9/releases/15662d06-8122-44e2-a1ba-af5d71b8a045/01ad4ec0-5666-4e10-a790-f88101d0fdf5\" style=\"width: 100%; height: 205px;\" /><p><strong>WiFi Uplink</strong></p><p>Connect your gateway to a nearby WiFi network to use as an internet backup.</p><ul><li><p>Supported on UDR-7, UDR-5G-Max, Express 7, and UCG-Industrial.</p></li><li><p>Requires UniFi OS 6.0.10 or newer.</p></li></ul><p></p><img src=\"https://img.community.ui.com/b1ad65ed-c921-409d-a05d-b8275e780ae9/releases/15662d06-8122-44e2-a1ba-af5d71b8a045/96ee154f-1825-4d3a-b432-b8f4029c1a5e\" style=\"width: 100%; height: 205px;\" /><p><strong>Matter Thread Device Monitoring</strong></p><p>Commission Matter Thread devices to monitor their status and connectivity.</p><ul><li><p>Requires a Cloud Gateway with UniFi OS 6.0.10 or newer.</p></li><li><p>mDNS must be enabled.</p></li><li><p>IPv6 must be enabled on the network hosting the Thread Border Routers.</p></li></ul><p></p><img src=\"https://img.community.ui.com/b1ad65ed-c921-409d-a05d-b8275e780ae9/releases/15662d06-8122-44e2-a1ba-af5d71b8a045/c430b115-ceab-4c42-a826-98e19bcb5cbd\" style=\"width: 100%; height: 205px;\" /><h2>Improvements</h2><ul><li><p>Added an option to generate client device icons.</p></li><li><p>Added a new client connection alarm.</p></li><li><p>Added Battery Self-Test for UPS devices.</p></li><li><p>Added bulk editing for clients, including removal and blocking.</p></li><li><p>Added a country selection dropdown to Channel Plan.</p></li><li><p>Added support for Subnet Overlap System Logs.</p></li><li><p>Added Time Machine to the Topology page.</p></li><li><p>Added IPIP WAN support for Japanese IPv4 over IPv6 services.</p></li><li><p>Added a Packet Capture option to the Radio side panel.</p></li><li><p>Added Remote Power Cycle support for UPS 2U Pro.</p></li><li><p>Added a USB-C option for EAV-Bridge.</p></li><li><p>Added date selection for Port Manager statistics.</p></li><li><p>Added SD-WAN Policies for destination- and performance-based routing across selected spokes, with configurable hub selection, WAN priorities, and tunnel health thresholds for packet loss, latency, and jitter.</p><ul><li><p>Requires Site Manager 5.10.2 or newer.</p></li></ul></li><li><p>Improved traffic animations in Topology.</p></li><li><p>Improved guest authorization latency through the API.</p></li><li><p>Improved switch stacking stability.</p></li><li><p>Improved the 802.1X and RADIUS settings user experience.</p></li><li><p>Improved Channel AI.</p></li><li><p>Improved IGMP Snooping settings validation.</p></li><li><p>Improved the firmware Revert experience with a feedback form.</p></li><li><p>Improved the Deep Inspection settings user experience.</p></li><li><p>Improved Port Manager default columns and filters.</p></li><li><p>Improved Time Machine loading performance on large sites.</p></li><li><p>Improved the VPN settings user experience.</p></li><li><p>Improved availability detection for Virtual Network Override.</p></li><li><p>Improved the Routing settings user experience.</p></li><li><p>Increased the VLAN limit when no gateway is adopted.</p></li><li><p>Time Machine now remembers whether it was open or closed.</p></li><li><p>Updated Site-to-Site OpenVPN encryption options with AES-192-CBC and AES-128-CBC support.</p></li><li><p>Revoked compromised eMudhra CA certificates.</p></li><li><p>Removed System Settings when using Site Manager.</p><ul><li><p>Language and Time settings are now managed through the Site Manager header and synchronized across UniFi applications.</p></li><li><p>Country selection is now available in WiFi Channel settings.</p></li><li><p>NTP settings are now available in the Site Gateway side panel.</p></li><li><p>The Professional Installer section has been removed, with Extend 6 GHz Non-PSC Channel Use now available in Global WiFi settings.</p></li><li><p>System Settings remain available in the Local Portal for Language and Time configuration.</p></li></ul></li></ul><p><strong>Flows</strong></p><ul><li><p>Added Firewall Policy names for Allow actions in Traffic Flows.</p></li><li><p>Added support for reordering columns in Traffic Flows.</p><ul><li><p>Requires UniFi OS 6.0.10 or newer.</p></li></ul></li><li><p>Added Application Column/Filter in Traffic Flows.</p><ul><li><p>Requires UniFi OS 6.0.10 or newer.</p></li></ul></li><li><p>Added a Flows Logging option to Firewall Policies.</p></li><li><p>Improved Traffic Flows reporting.</p></li><li><p>Local DNS queries are now identified as DNS in Traffic Flows.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where Channel AI could suggest channels unavailable to outdoor access points.</p></li><li><p>Fixed an issue where disabling the display on a meshed Express 7 could fail.</p></li><li><p>Fixed a rare issue where Alarm Manager emails could be sent unexpectedly.</p></li><li><p>Fixed an issue where Firewall Policies referencing SD-WAN hub-spoke tunnels could stop working after WAN interface changes.</p></li><li><p>Fixed missing System Log events for unauthorized Hotspot guests.</p></li><li><p>Fixed a rare issue where hostname and IPv6 address information could fluctuate.</p></li><li><p>Fixed an issue where an incorrect parent device could be offered when adopting a UniFi Device Bridge.</p></li><li><p>Fixed a rare issue where leaving a web session open for an extended period could cause the browser to crash.</p></li><li><p>Fixed an issue where L2TP VPN appeared as a Content Filtering source option.</p></li><li><p>Fixed a rare issue where devices could appear twice in the Devices list.</p></li><li><p>Fixed a rare issue where guest voucher authorization could report success without providing internet access.</p></li><li><p>Fixed a rare issue where Hotspot guests could be required to reauthorize when roaming between access points.</p></li><li><p>Fixed a rare issue where SD-WAN tunnels could fail to establish between sites.</p></li><li><p>Fixed an issue where Isolated Networks did not isolate traffic to the VPN zone.</p></li><li><p>Fixed a rare issue where IPv6 IPS threats did not appear in Traffic Flows.</p></li><li><p>Fixed an issue where Site Manager could fail to display statistics for multi-site hosts with a large number of sites.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
-    "published": "2026-10-23T17:56:26",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 10.6.109",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-10-6-109/772020d5-1426-4015-bbd6-631d28803933",
-    "summary": "<h2>Improvements</h2><ul><li><p>Revoked compromised eMudhra CA certificates.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p><strong>&nbsp;</strong></p><p><strong>UniFi OS Server</strong></p><p></p><p>Going forward, we recommend users upgrade to&nbsp;<a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"noopener noreferrer\" target=\"_blank\">UniFi OS Server</a>&nbsp;for all self-hosted deployments. It provides the full UniFi OS Platform experience, ensuring you receive the latest features, improvements, and integrations.</p><p></p><p></p><p><strong>UniFi Network Native Application for UniFi OS</strong></p><p>Compatible with UDM, UDR, UDR7, UDR 5G Max, Express, Express 7, and UCG models (Ultra, Max, Fiber, and Industrial) on UniFi OS 3.1.6 or later. UDM-Pro, UDM-SE, and UDW have been using it since UniFi OS 5.1.5.</p><ul><li><p>The UniFi OS update utilizes the application version compatible with your console.</p></li><li><p>The manual update process via SSH requires a compatible package. Incompatible packages will be rejected on installation.</p></li><li><p>Older UniFi OS versions (prior to UniFi OS 3.1.6) on the UDM and UDR continue to utilize the standard UniFi Network Application for UniFi OS.</p></li></ul><p>&nbsp;</p><p>&nbsp;<strong>Checksums</strong></p><pre class=\"ql-code-block-container\"><code>d8447d3f6de51e186601831e0f21cb42 | UniFi-installer.exe\n411635b6517302e0291ebcec7d7dd7c5 | UniFi-Network-Server.dmg\n98097d4d6722c387885973f880f4b99f | UniFi.unix.zip\nbd5e7087a15841d8dce2d3d1bd8a4b70 | unifi_sysvinit_all.deb\n1c46802ddbab4f3155b82acaa2ac6b75 | unifi-uos_sysvinit.deb\n40d6708dc719627daedc6099f9928042 | unifi-native_sysvinit.deb\n601df32736f41e40a80a3e472450a3e1 | unifi_sh_api\n\n\n------------------------------------------------------------------------------------------------------------------------\n\n\n7c2074c62f8f8a4459c7011d9795343967a3fc9d33245c634d9a64034684fc76 | UniFi-installer.exe\ndb4ff15d644daa72ac87f694c80392536953097bc6fb14e9e1198ef076f9e2f0 | UniFi-Network-Server.dmg\n6771ed353bea92586aaa8bf1545d8aa4309ef3d31ebafd9869fe39dfd5098109 | UniFi.unix.zip\nbbbd514b786c27bfc13c2e075e0ecd3b279dab12aa80077b4b351c3501662bf2 | unifi_sysvinit_all.deb\n73b3c4ed0a4f9974a992b94eb022b7351bc5c7501ac2a9ff783af09f2aa7323c | unifi-uos_sysvinit.deb\n393fe68dc2fa25c67770ee0f18b6b3d8f2a11f9d5c634bba95a1052e4f550d2c | unifi-native_sysvinit.deb\n1791685039ea795970bcc7a61eec854058e3e6fc13c52770e31e20f3beb622eb | unifi_sh_api</code></pre><p></p>",
-    "published": "2026-10-23T17:56:21",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "Ubiquiti's $99 Vape Detector is actually pretty good",
-    "link": "https://www.jeffgeerling.com/blog/2026/ubiquiti-vape-detector-teardown/",
-    "summary": "<p>Since learning about the effects of high CO2 concentration on attention and cognitive performance\u2014especially at levels much higher than 2000ppm\u2014I've started monitoring CO2 and other air quality indicators in my house, at my studio, and even on the road.</p>\n<figure class=\"insert-image\"><img alt=\"Ubiquiti Vape Detector and Air Quality Monitor\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/ubiquiti-vape-detector-teardown/up-air-quality-ubiquiti-vape-detector.jpg\" width=\"700\" />\n</figure>\n\n<p>I have a few other air quality monitors I'll be covering in the future, but today I wanted to focus on one I only heard about in the comments on a <a href=\"https://www.youtube.com/watch?v=t5yAZb5Blbs\">recent video tearing down a cheap no-name 'Air Quality Detector' from Amazon</a>.</p>",
-    "published": "2026-10-23T13:00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 9.0.122",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-9-0-122/0e4a7f45-b96b-4d7f-848d-1db0005a8def",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 9.0.122 includes the improvement below.</p><h2>Improvements</h2><ul><li><p>Revoked compromised eMudhra CA certificates.</p></li></ul><p></p><h2>Additional information</h2><ul><li>This release is only available for the UniFi Express (UX).</li></ul>",
-    "published": "2026-10-23T09:15:32",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 11.0.94",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-0-94/c633bbe0-8e52-4351-a924-3ce22806db73",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.0.94 requires UniFi OS 6.0 or newer.</p><h2>Improvements</h2><ul><li><p>Added serial numbers to Thread client device details.</p></li><li><p>Added date selection for Port Manager statistics.</p></li><li><p>Added support for reordering columns in Traffic Flows.</p></li><li><p>Added Fallback status to the Device Uplink column for WiFi Uplink connections.</p></li><li><p>Added a Dashboard banner for sites automatically migrated to Zone-Based Firewall.</p></li><li><p>Improved Matter Thread device connectivity.</p></li><li><p>Improved WiFi Uplink status reporting after configuration changes.</p></li><li><p>Improved blocked Traffic Flows loading performance on consoles using external storage.</p></li><li><p>Improved device inform reliability when the database is under heavy load.</p></li><li><p>Improved the Internet WAN table layout by removing an unnecessary horizontal scrollbar.</p></li><li><p>Improved WiFi client System Logs with IP addresses and removed duplicate events.</p></li><li><p>Improved Virtual Network creation from Topology.</p></li><li><p>Prevented disabling radios used by WiFi Uplink.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed an issue where virtual machines and containers did not appear in Topology.</p></li><li><p>Fixed a rare issue where upgrading to Network 11 could fail.</p></li><li><p>Fixed an issue where View Only administrators could access VPN, Auto-Link, and device secrets.</p></li><li><p>Fixed an issue where offline HomePods could appear under an Apple TV's name in Thread networks.</p></li><li><p>Fixed an issue where the Collect Client Stats setting was not respected.</p></li><li><p>Fixed an issue where Time/Language setting changes didn't apply properly.</p></li><li><p>Fixed an issue where table header filters did not work in Traffic Flows.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
-    "published": "2026-10-21T17:10:55",
-    "category": "Networking / Ubiquiti",
-    "section": "homelab"
-  },
-  {
-    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-    "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
-    "published": "2026-10-21T15:26:07",
-    "category": "Investigative / Krebs",
-    "section": "security"
-  },
-  {
-    "title": "Upgrade your PHP installs immediately to protect against php2shell",
-    "link": "https://www.jeffgeerling.com/blog/2026/php-vulnerability-php2shell/",
-    "summary": "<p>This morning, two critical PHP Security Advisories were published:</p>\n<ul>\n<li><a href=\"https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w\">RCE via OOM corruption</a> (9.2/10)</li>\n<li><a href=\"https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp\">RCE via stale global state</a> (9.2/10)</li>\n</ul>\n<p>If you're running PHP for any service, you need to upgrade immediately to 8.2.35, 8.3.36, 8.4.27, or 8.5.12. <s>And if you use Remi's repos on RedHat-derivative Linux distros, you <a href=\"https://x.com/ThePHPF/status/2112828424486056183\">need to switch to official repos temporarily</a> as Remi's on vacation and can't update his community repo. (Reminds me of <a href=\"https://xkcd.com/2347/\">xkcd 2347</a>).</s> Remi <a href=\"https://x.com/ThePHPF/status/2112912032546672732\">pushed updates even while on vacation</a>!</p>",
-    "published": "2026-10-21T14:10:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-    "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-    "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
-    "published": "2026-10-19T13:48:56",
-    "category": "Investigative / Krebs",
-    "section": "security"
   }
 ]
