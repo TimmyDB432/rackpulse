@@ -1,5 +1,197 @@
 [
   {
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "published": "2026-12-09T20:11:08",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell\u2019s Prosumer Laptop",
+    "link": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
+    "summary": "<p>Today we are looking at the NVIDIA RTX Spark version of Dell's flagship prosumer laptop, the XPS 16 Creator Edition. With NVIDIA's new silicon at its heart, the Creator Edition is positioned as Dell's most powerful and most premium XPS laptop</p>\n<p>The post <a href=\"https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/\">Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell&#8217;s Prosumer Laptop</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-09T18:10:42",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+    "published": "2026-12-09T15:52:58",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Hydor, keep your agents' memory when you switch models",
+    "link": "https://github.com/algoprog/hydor",
+    "summary": "<p>Hi HN, I\u2019m one of the people building Hydor. I kept finding that the annoying part of switching agents was explaining the project again. The next agent could read the code, but \u201cwe tried this migration and rolled it back because it broke old clients\u201d was buried in a session with another tool.<p>Hydor is an open-source app that runs Claude Code, Codex and other agents, including local models via Ollama, vLLM or llama.cpp. They can all use the same memory, stored on the machine running Hydor. There are notes about you, notes about a project, and notes about where a session left off. A session gets its own project\u2019s context.<p>The same app gives agents a browser, schedules and goals whose checks run after every round. A lead can delegate to cheaper subagents or run a swarm, with members posting findings to a shared board. Automated research gives you a report with sources, and experiment scores can come from an evaluation you set. The output is often presented with liquid UIs (more than 230 so far) like an interactive chart, map or comparison, or a document, image, video or audio file you can open in a built-in editor.<p>Today it\u2019s an agent orchestration super app. As capable local models get easier to run, we want to grow it into an agent-native OS, with agents that can work across your files and apps using memory you control.<p>More details: <a href=\"https://hydor.app/blog/meet-hydor\" rel=\"nofollow\">https://hydor.app/blog/meet-hydor</a> \nDownload: <a href=\"https://hydor.app\" rel=\"nofollow\">https://hydor.app</a>\nGithub: <a href=\"https://github.com/algoprog/hydor\" rel=\"nofollow\">https://github.com/algoprog/hydor</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823507\">https://news.ycombinator.com/item?id=50823507</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T15:09:42",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+    "published": "2026-12-09T15:01:11",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+    "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+    "summary": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.",
+    "published": "2026-12-09T14:30:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
+    "title": "Stopping an AI agent mid-task on Kubernetes: Why you need to build a kill switch",
+    "link": "https://www.sdxcentral.com/opinions/stopping-an-ai-agent-mid-task-on-kubernetes/",
+    "summary": "<p>Article URL: <a href=\"https://www.sdxcentral.com/opinions/stopping-an-ai-agent-mid-task-on-kubernetes/\">https://www.sdxcentral.com/opinions/stopping-an-ai-agent-mid-task-on-kubernetes/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50822923\">https://news.ycombinator.com/item?id=50822923</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T14:22:04",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "NDSR: Nintendo's In-House Upscaling Technology for Switch 2",
+    "link": "https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/",
+    "summary": "<p>Article URL: <a href=\"https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/\">https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50822722\">https://news.ycombinator.com/item?id=50822722</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T14:05:19",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+    "link": "https://www.huntress.com/blog/drupal-webshell-attack",
+    "summary": "Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.",
+    "published": "2026-12-09T14:00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
+    "title": "UniFi Network Application 11.1.65",
+    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-65/d043fc83-2a42-47f4-ad40-28c72c620923",
+    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.65 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed several issues that could cause upgrades to UniFi Network 11 to fail.</p></li><li><p>Fixed an issue where UniFi Network could fail to start after a clean installation or factory reset.</p></li><li><p>Fixed an issue where the console could incorrectly report a degraded system state.</p></li><li><p>Fixed an issue where Firewall Policies could be lost when migrating to Zone-Based Firewall.</p></li><li><p>Fixed an issue where Traffic Flows could be delayed by several hours.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
+    "published": "2026-12-09T13:02:48",
+    "category": "Networking / Ubiquiti",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Dais \u2013 Delete firewall, selective undo and PQC scanner for Postgres",
+    "link": "https://github.com/Vijendraitudr0294/dais",
+    "summary": "<p>Article URL: <a href=\"https://github.com/Vijendraitudr0294/dais\">https://github.com/Vijendraitudr0294/dais</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821848\">https://news.ycombinator.com/item?id=50821848</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T12:36:50",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+    "summary": "Microsoft has fixed a known issue that triggers\u00a0SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "published": "2026-12-09T11:56:28",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference",
+    "link": "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog",
+    "summary": "<p>Article URL: <a href=\"https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog\">https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821411\">https://news.ycombinator.com/item?id=50821411</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T11:41:42",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Veyl \u2013 A 10MB Go secrets proxy and Telegram firewall for AI agents",
+    "link": "https://github.com/MrAdrean/Veyl",
+    "summary": "<p>Article URL: <a href=\"https://github.com/MrAdrean/Veyl\">https://github.com/MrAdrean/Veyl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50821368\">https://news.ycombinator.com/item?id=50821368</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T11:36:55",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+    "published": "2026-12-09T11:00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "summary": "\u200bIvanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+    "published": "2026-12-09T10:50:25",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "published": "2026-12-09T09:44:22",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+    "published": "2026-12-09T09:00:37",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Racklist \u2013 Discuss and browse real homelab builds",
+    "link": "https://racklist.dev",
+    "summary": "<p>Hello HN!<p>The homelab builds, discussions and community is spread across reddit, discord, niche blog posts, etc. I have always loved reading other people's quirky setups with so many hacks to make something work.<p>In an attempt to have a one-stop shop, I made this site. It scrapes from specific subreddits, discord channels (not yet wired up!) and blog posts from <a href=\"https://marginalia-search.com\" rel=\"nofollow\">https://marginalia-search.com</a> and gives you an awesome feed to browse through.<p>The main idea is to have racklist be the place where you can, for instance, find the solution to an obscure networking problem on proxmox or your backup store failing since you use an outdated fs that doesn't dynamically increase inode. Stuff like that.<p>You can also post your setup on racklist, with detailed specs and the cost.<p>Any feedback is highly appreciated.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50820072\">https://news.ycombinator.com/item?id=50820072</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T08:29:27",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+    "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+    "published": "2026-12-09T08:25:38",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "How to Use Android's Desktop Mode to Turn Your Phone into a Tiny PC",
+    "link": "https://www.engadget.com/2267572/how-to-use-desktop-mode-android-phone/",
+    "summary": "<p>Article URL: <a href=\"https://www.engadget.com/2267572/how-to-use-desktop-mode-android-phone/\">https://www.engadget.com/2267572/how-to-use-desktop-mode-android-phone/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819510\">https://news.ycombinator.com/item?id=50819510</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T07:18:12",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",
+    "link": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+    "summary": "Get the latest deepfake fraud statistics from Huntress, Gartner, and IBM, plus why verifying requests works better than trying to spot a fake face or voice.",
+    "published": "2026-12-09T05:00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
+    "title": "Formally Verified Safe Online Router and Canary Firewall for Any LLM Fleet",
+    "link": "https://github.com/amazedsaint/runl/",
+    "summary": "<p>Article URL: <a href=\"https://github.com/amazedsaint/runl/\">https://github.com/amazedsaint/runl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818600\">https://news.ycombinator.com/item?id=50818600</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-09T04:59:35",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Building a networking switch ASIC chip",
+    "link": "https://essenceia.github.io/projects/expresso/",
+    "summary": "<p>Article URL: <a href=\"https://essenceia.github.io/projects/expresso/\">https://essenceia.github.io/projects/expresso/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818230\">https://news.ycombinator.com/item?id=50818230</a></p>\n<p>Points: 205</p>\n<p># Comments: 25</p>",
+    "published": "2026-12-09T03:59:54",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
@@ -72,44 +264,12 @@
     "section": "security"
   },
   {
-    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-    "published": "2026-12-08T19:03:53",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "New macOS malware hides remote access behind virtual display",
-    "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-    "published": "2026-12-08T18:55:03",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Windows 11 KB5135566 & KB5131087\u00a0cumulative updates released",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566\u00a0and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities\u00a0and bugs and add new features. [...]",
-    "published": "2026-12-08T18:41:02",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Show HN: AtlasPVE, a safe operations layer for Proxmox VE",
     "link": "https://atlaspve.com/",
     "summary": "<p>Article URL: <a href=\"https://atlaspve.com/\">https://atlaspve.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812166\">https://news.ycombinator.com/item?id=50812166</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
     "published": "2026-12-08T18:19:28",
     "category": "HN Community",
     "section": "homelab"
-  },
-  {
-    "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
-    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-    "summary": "Swiss food and beverage giant Nestl\u00e9 is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-    "published": "2026-12-08T16:41:24",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "Stop Letting an LLM Decide What a Switch Statement Should",
@@ -125,14 +285,6 @@
     "summary": "See how MSPs can use the Huntress Tragic Quadrant to connect cyber threats to business impact and recommend clear next steps to clients.",
     "published": "2026-12-08T16:00:00",
     "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-    "published": "2026-12-08T15:01:11",
-    "category": "Security News",
     "section": "security"
   },
   {
@@ -224,66 +376,10 @@
     "section": "security"
   },
   {
-    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited\u00a0Exchange Server flaw. [...]",
-    "published": "2026-12-08T11:35:20",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Show HN: PWF Auth \u2013 Software licensing API with live kill switch",
     "link": "https://pwfauth.com/",
     "summary": "<p>Article URL: <a href=\"https://pwfauth.com/\">https://pwfauth.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806382\">https://news.ycombinator.com/item?id=50806382</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
     "published": "2026-12-08T10:13:15",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Australia Post discloses data breach affecting 5 million customers",
-    "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-    "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-    "published": "2026-12-08T09:57:06",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Woolworths shuts down website, online shopping after new breach",
-    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-    "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-    "published": "2026-12-08T08:38:40",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-    "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-    "published": "2026-12-08T07:36:09",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Migrating My Home Assistant Instance from HAOS to NixOS (On Proxmox)",
-    "link": "https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html",
-    "summary": "<p>Article URL: <a href=\"https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html\">https://assil.me/2026/12/05/migrate-home-assistant-haos-to-nixos.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50803772\">https://news.ycombinator.com/item?id=50803772</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-08T03:09:30",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "My local model setup: Intel Arc B65, Nvidia 5090 and M2 Mini",
-    "link": "https://boyter.org/posts/my-local-model-setup-b65-5090-m2/",
-    "summary": "<p>Article URL: <a href=\"https://boyter.org/posts/my-local-model-setup-b65-5090-m2/\">https://boyter.org/posts/my-local-model-setup-b65-5090-m2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50801536\">https://news.ycombinator.com/item?id=50801536</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T22:25:10",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-    "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800830\">https://news.ycombinator.com/item?id=50800830</a></p>\n<p>Points: 359</p>\n<p># Comments: 122</p>",
-    "published": "2026-12-07T21:20:41",
     "category": "HN Community",
     "section": "homelab"
   },
@@ -304,38 +400,6 @@
     "section": "homelab"
   },
   {
-    "title": "Show HN: Rtl51 \u2013 Boot cheap 2.5G/10G switch firmware in pure Go",
-    "link": "https://github.com/brennoo/rtl51",
-    "summary": "<p>I maintain this terraform provider for HRUI switches. Testing it meant either real hardware or go-vcr cassetes, and both were a pain.<p>Then I started emulating the switch instead. It worked well and I started adding new features like a switching fabric and linking multiple instances and pcapng capture.<p>The provider tests are straightforward: whenever there is a new firmware update I just add it to the testing matrix. No root/TAP/Hardware needed.<p>not cycle-accurate nor complete ASIC (yet haha!)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797005\">https://news.ycombinator.com/item?id=50797005</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-07T16:18:44",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Hence-mini 4B and 9B: Small Apache 2.0 autocomplete models for local use",
-    "link": "https://coline.app/updates/hence-mini",
-    "summary": "<p>Article URL: <a href=\"https://coline.app/updates/hence-mini\">https://coline.app/updates/hence-mini</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796493\">https://news.ycombinator.com/item?id=50796493</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T15:37:22",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Most Brits are still unaware of January landline switch-off",
-    "link": "https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957",
-    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957\">https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796056\">https://news.ycombinator.com/item?id=50796056</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T15:03:48",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Restic in Peace \u2013 Backing Up My Homelab",
-    "link": "https://rugu.dev/en/blog/homelabbing_02/",
-    "summary": "<p>Article URL: <a href=\"https://rugu.dev/en/blog/homelabbing_02/\">https://rugu.dev/en/blog/homelabbing_02/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795711\">https://news.ycombinator.com/item?id=50795711</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T14:35:40",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
     "link": "https://www.huntress.com/blog/detecting-artex-intrusions",
     "summary": "Huntress breaks down ARTEX-assisted intrusions with 270+ commands in an hour, zz strings, leaked intent IDs, and how defenders can detect and stop them.",
@@ -344,36 +408,12 @@
     "section": "security"
   },
   {
-    "title": "Gadget Review: Smart Clock Pro Ultra \u2013 Mini WiFi Display",
-    "link": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
-    "summary": "<p>Article URL: <a href=\"https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/\">https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794772\">https://news.ycombinator.com/item?id=50794772</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T13:06:20",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Password disclosure vulnerability in mini_httpd in Buffalo WCR-1166DHPL/N",
-    "link": "https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html",
-    "summary": "<p>Article URL: <a href=\"https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html\">https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794691\">https://news.ycombinator.com/item?id=50794691</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T12:56:31",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
     "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p>\n<ul type=\"disc\">\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145693\" target=\"_blank\">CVE-2026-145693</a> Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</li>\n</ul>\n<p>This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.</p>\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">KEV Catalog vulnerabilities</a>. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\">specified criteria</a>.</p>\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;<a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" target=\"_blank\">KEV Nomination Form</a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>",
     "published": "2026-12-07T12:00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "How to Switch from HTML Minifier Next 9 to HTML Minifier 5",
-    "link": "https://meiert.com/blog/html-minifier-next-to-html-minifier/",
-    "summary": "<p>Article URL: <a href=\"https://meiert.com/blog/html-minifier-next-to-html-minifier/\">https://meiert.com/blog/html-minifier-next-to-html-minifier/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789688\">https://news.ycombinator.com/item?id=50789688</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-07T00:58:36",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Google Cloud Managed Lustre 10TBps C4NX Node on Display at SC26",
@@ -422,14 +462,6 @@
     "published": "2026-12-04T12:00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
-    "link": "https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/",
-    "summary": "<p>Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance</p>\n<p>The post <a href=\"https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/\">Kioxia XD8 E1.S 1.92TB SSD Review</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-03T21:35:58",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
@@ -560,22 +592,6 @@
     "section": "security"
   },
   {
-    "title": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
-    "link": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure",
-    "summary": "Tradecraft Tuesday recap: convincing ClickFix lures, the infrastructure behind fake verification pages, varied payloads, and how to stop the paste.",
-    "published": "2026-11-23T14:00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "Why Resilience Has to Come First",
-    "link": "https://www.huntress.com/blog/why-resilience-has-to-come-first",
-    "summary": "Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.",
-    "published": "2026-11-23T08:00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
     "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
     "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
@@ -590,14 +606,6 @@
     "published": "2026-11-20T14:02:27",
     "category": "Networking / Ubiquiti",
     "section": "homelab"
-  },
-  {
-    "title": "Handling the NIST 800-171 Rev 3 Transition",
-    "link": "https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition",
-    "summary": "Learn how defense contractors can navigate the transition from NIST SP 800-171 Revision 2 to Revision 3 with a practical four-step approach for CMMC compliance.",
-    "published": "2026-11-20T14:00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
   },
   {
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -629,14 +637,6 @@
     "summary": "<p>Between <a href=\"https://en.wikipedia.org/wiki/2026_Microsoft_outage\">Microsoft's two-day outage</a> and the <a href=\"https://en.wikipedia.org/wiki/2026_FAA_ground_stop\">FAA ground stop yesterday</a>, there's plenty of ink spilled about who's responsible, why these things happened, etc.</p>\n<p>But it made me think back to some of the infrastructure and ops teams I've worked on, and similar (though much smaller scale) outages we encountered.</p>\n<p>Having an ops mindset is fundamentally different from a development or project management mindset. And it took me over a decade of software development to understand why.</p>",
     "published": "2026-11-14T16:30:00",
     "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 10.6.111",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-10-6-111/9559b5b4-7939-4f22-8c58-934c7ed624ef",
-    "summary": "<h2>Bugfixes</h2><ul><li><p>Fixed an issue that prevented restoring backups from versions 9.0.120 and 9.0.122.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p></p><p><strong>UniFi OS Server</strong></p><p></p><p>Going forward, we recommend users upgrade to&nbsp;<a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"noopener noreferrer\" target=\"_blank\">UniFi OS Server</a>&nbsp;for all self-hosted deployments. It provides the full UniFi OS Platform experience, ensuring you receive the latest features, improvements, and integrations.</p><p></p><p></p><p><strong>UniFi Network Native Application for UniFi OS</strong></p><p>Compatible with UDM, UDR, UDR7, UDR 5G Max, Express, Express 7, and UCG models (Ultra, Max, Fiber, and Industrial) on UniFi OS 3.1.6 or later. UDM-Pro, UDM-SE, and UDW have been using it since UniFi OS 5.1.5.</p><ul><li><p>The UniFi OS update utilizes the application version compatible with your console.</p></li><li><p>The manual update process via SSH requires a compatible package. Incompatible packages will be rejected on installation.</p></li><li><p>Older UniFi OS versions (prior to UniFi OS 3.1.6) on the UDM and UDR continue to utilize the standard UniFi Network Application for UniFi OS.</p></li></ul><p></p><p>&nbsp;<strong>Checksums</strong></p><pre class=\"ql-code-block-container\"><code>043c4a4a0c7933ab6590e3118cfc5f1d | UniFi-installer.exe\nb7585edc6c1f2ecdc01cfe6278cdca7d | UniFi-Network-Server.dmg\n7a370ab076ba262fddf50ecbbcaf4c86 | UniFi.unix.zip\n702879e2ce944ede852cbb096c549824 | unifi_sysvinit_all.deb\n0a56f2bbc62bde5c405a06b080f15391 | unifi-uos_sysvinit.deb\n4599b32c01e61fd7a5e685532723f376 | unifi-native_sysvinit.deb\n601df32736f41e40a80a3e472450a3e1 | unifi_sh_api\n\n\n------------------------------------------------------------------------------------------------------------------------\n\n\n14adb9c980561b96446a0ee89bbf305a7b62b39b27a31cd7db4c9a3d5b48ba1b | UniFi-installer.exe\nc7b3927dca1569a6b84a81d613780600b333f87ba4633ec01d7fe96938abb750 | UniFi-Network-Server.dmg\n55b10332b103c66986c4a3ac8b98f429d491a940560fc7fafd0ed498b441a167 | UniFi.unix.zip\n7948541a8e12461d4cd06e804f63b61dcc05f1c2467b4a62a17b8bdb66ae0362 | unifi_sysvinit_all.deb\n067bdb748190fa1b32ef29d12c8b185ac7a9fdcd3857c5538d49d3fb7efd1ae9 | unifi-uos_sysvinit.deb\n08166dc218341dd382e724fdc6815f225eee675d5d7bf6e8e7af8a953cc1e4b8 | unifi-native_sysvinit.deb\n1791685039ea795970bcc7a61eec854058e3e6fc13c52770e31e20f3beb622eb | unifi_sh_api</code></pre><p></p>",
-    "published": "2026-11-13T16:49:57",
-    "category": "Networking / Ubiquiti",
     "section": "homelab"
   }
 ]
