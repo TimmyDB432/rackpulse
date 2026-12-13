@@ -1,7 +1,9 @@
 import os
 import json
 import feedparser
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
+
+MAX_AGE_DAYS = 14  # Drops any post older than this (change to 7, 14, or 30 anytime)
 
 FEEDS = [
     # --- HOMELAB & INFRASTRUCTURE ---
@@ -59,27 +61,32 @@ FEEDS = [
 
 def scrape_feeds():
     all_items = []
+    cutoff_date = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     
     for feed_info in FEEDS:
         print(f"Fetching {feed_info['name']}...")
         parsed = feedparser.parse(feed_info['url'])
         
         for entry in parsed.entries[:15]: # Cap per-feed to prevent one noisy feed from flooding the list
+            published_parsed = entry.get('published_parsed', entry.get('updated_parsed'))
+            if published_parsed:
+                pub_dt = datetime(*published_parsed[:6], tzinfo=timezone.utc)
+            else:
+                pub_dt = datetime.now(timezone.utc)
+
+            # Skip entries older than MAX_AGE_DAYS
+            if pub_dt < cutoff_date:
+                continue
+
             title = entry.get('title', 'No Title')
             link = entry.get('link', '#')
             summary = entry.get('summary', entry.get('description', 'No summary available.'))
-            
-            published_parsed = entry.get('published_parsed', entry.get('updated_parsed'))
-            if published_parsed:
-                pub_date = datetime(*published_parsed[:6]).isoformat()
-            else:
-                pub_date = datetime.now().isoformat()
 
             all_items.append({
                 "title": title,
                 "link": link,
                 "summary": summary,
-                "published": pub_date,
+                "published": pub_dt.isoformat(),
                 "category": feed_info['category'],
                 "section": feed_info['section']
             })
