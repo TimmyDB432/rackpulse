@@ -9,64 +9,64 @@
   {
     "slot": "Budget Docker Node",
     "name": "Beelink Mini S12 Pro",
-    "specs": "Intel N100 • 16GB DDR4 • 500GB NVMe • 6W Idle",
+    "specs": "Intel N100 • 12GB DDR4 • 500GB NVMe • 6W Idle",
     "why": "Whisper-quiet, low-power host for Pi-hole, Home Assistant, and containers.",
-    "link": "#"
+    "link": "https://link.amazon/B06AJDW5y"
   },
   {
     "slot": "NAS / Storage",
     "name": "UGREEN NASync DXP4800 Plus",
     "specs": "4-Bay SATA • Intel Pentium Gold 8505 • 10GbE + 2.5GbE",
     "why": "High-throughput flash/spinner hybrid storage with open OS support.",
-    "link": "#"
+    "link": "https://link.amazon/B03rbxLvu"
   },
   {
     "slot": "10GbE Core Switch",
     "name": "MikroTik CRS309-1G-8S+IN",
     "specs": "8x 10G SFP+ Ports • Fanless • Dual-Boot RouterOS/SwOS",
     "why": "The silent, affordable standard for linking NAS and virtualization nodes.",
-    "link": "#"
+    "link": "https://link.amazon/B07KPQy2D"
   },
   {
     "slot": "Wi-Fi / Gateway",
-    "name": "UniFi Cloud Gateway Max + U7 Pro",
-    "specs": "2.5GbE Full-Stack • Wi-Fi 7 (6GHz) • Multi-WAN",
+    "name": "UniFi UDR7 - Dream Router 7",
+    "specs": "4 (1 PoE)(2.5G • Wi-Fi 7 (6GHz) • Multi-WAN",
     "why": "Cleanest single-pane-of-glass management for prosumer VLANs.",
-    "link": "#"
+    "link": "https://link.amazon/B0ixPgW6d"
   },
   {
     "slot": "Firewall / Filtering",
     "name": "Protectli Vault VP2420",
     "specs": "4x 2.5GbE Intel I225-V • Fanless • Coreboot Ready",
     "why": "Rock-solid silent appliance for OPNsense, pfSense, or Zenarmor.",
-    "link": "#"
+    "link": "https://link.amazon/B0e4cYmJH"
   },
   {
     "slot": "Remote IP-KVM",
     "name": "PiKVM V4 Plus",
     "specs": "HDMI Capture • ATX Power Control • Tailscale Ready",
     "why": "Full BIOS-level remote access and hard-reset control for headless servers.",
-    "link": "#"
+    "link": "https://link.amazon/B0hKGRkUY"
   },
   {
     "slot": "Power / UPS Backup",
     "name": "CyberPower CP1500PFCLCD",
     "specs": "1500VA / 1000W • Pure Sine Wave • AVR • USB Shutdown",
     "why": "Protects ZFS arrays and network gear from brownouts and sudden drops.",
-    "link": "#"
+    "link": "https://link.amazon/B0fzkG7H0"
   },
   {
     "slot": "Network Rack",
     "name": "StarTech 12U Open Frame Rack",
     "specs": "19\" Adjustable Depth • Heavy-Duty Steel • Casters",
     "why": "Easy rear-cable access and airflow for patch panels and switches.",
-    "link": "#"
+    "link": "https://link.amazon/B01YJjMt6"
   },
   {
     "slot": "Rack Patching",
     "name": "24-Port Blank Keystone Panel + Slim Cat6",
     "specs": "1U Steel • Cat6A Shielded Keystones • 1ft Snagless",
     "why": "Clean front-of-rack cable management and modular port swaps.",
-    "link": "#"
+    "link": "https://link.amazon/B0317wfmY"
   }
 ]
