@@ -1,5 +1,13 @@
 [
   {
+    "title": "Framework Wireless Touchpad Keyboard Quick Look",
+    "link": "https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/",
+    "summary": "<p>We take a quick look at the Framework Wireless Touchpad Keyboard which is trying to take over a living room near you</p>\n<p>The post <a href=\"https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/\">Framework Wireless Touchpad Keyboard Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-13T21:42:07+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
     "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
@@ -405,14 +413,6 @@
     "summary": "<figure class=\"insert-image\"><img alt=\"Pi 5 in bed sleeping\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/pi-5-sleep.jpg\" width=\"700\" />\n</figure>\n\n<p>The Raspberry Pi 5 <em>finally</em> has sleep\u2014more specifically, <a href=\"https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/\">Suspend to RAM</a>. It's in beta for the Pi 5, 500, 500+, and Compute Module 5\u2014any Pi running the BCM2712.</p>\n<p>This has been <em>possible</em> since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023. They told me it wasn't a priority at the time. Apparently 2026 is when it became a priority, and I tested how it works.</p>",
     "published": "2026-12-07T20:50:00+00:00",
     "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "MSI EdgeXpert MS-C931 Review: MSI\u2019s Expert Take on GB10",
-    "link": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/",
-    "summary": "<p>We test the MSI EdgeXpert MS-C931, a NVIDIA GB10-based 128GB small AI workstation with a fast Arm CPU, Blackwell GPU, and 200G networking</p>\n<p>The post <a href=\"https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/\">MSI EdgeXpert MS-C931 Review: MSI&#8217;s Expert Take on GB10</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-07T20:33:52+00:00",
-    "category": "Servers & Storage",
     "section": "homelab"
   },
   {
