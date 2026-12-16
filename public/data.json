@@ -1,5 +1,109 @@
 [
   {
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+    "published": "2026-12-16T16:46:07+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "published": "2026-12-16T15:28:51+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "LLM2EXE \u2013 Run a 397B MoE model on a 64 GB PC by streaming experts from SSD",
+    "link": "https://github.com/andreaardenti/LLM2EXE",
+    "summary": "<p>Article URL: <a href=\"https://github.com/andreaardenti/LLM2EXE\">https://github.com/andreaardenti/LLM2EXE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920904\">https://news.ycombinator.com/item?id=50920904</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-16T15:18:56+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+    "published": "2026-12-16T15:00:10+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: SimpleIPAM, turn a firewall config into an IP address map",
+    "link": "https://simpleipam.com/analyze",
+    "summary": "<p>Article URL: <a href=\"https://simpleipam.com/analyze\">https://simpleipam.com/analyze</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920174\">https://news.ycombinator.com/item?id=50920174</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-16T14:29:45+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Fiwu v0.9, an Interactive Firewall for Linux",
+    "link": "https://github.com/Smile-SA/fiwu",
+    "summary": "<p>Article URL: <a href=\"https://github.com/Smile-SA/fiwu\">https://github.com/Smile-SA/fiwu</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50919131\">https://news.ycombinator.com/item?id=50919131</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-16T13:12:02+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+    "published": "2026-12-16T13:01:09+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Nintendo Switch 2 Teardown: What the Tegra T239 Says About Its Design Choices",
+    "link": "https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/",
+    "summary": "<p>Article URL: <a href=\"https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/\">https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50918892\">https://news.ycombinator.com/item?id=50918892</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-16T12:53:32+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+    "published": "2026-12-16T10:54:04+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
+    "link": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+    "summary": "<p>Article URL: <a href=\"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases\">https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917281\">https://news.ycombinator.com/item?id=50917281</a></p>\n<p>Points: 35</p>\n<p># Comments: 22</p>",
+    "published": "2026-12-16T10:03:56+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+    "published": "2026-12-16T09:34:00+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "published": "2026-12-16T08:29:14+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+    "published": "2026-12-16T07:19:18+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
     "link": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
     "summary": "<p>Over the weekend, I noticed a few new 'macOS on Raspberry Pi' projects in my feeds, most notably <a href=\"https://github.com/yrlmz14/MacOS-on-Raspberry-Pi\">MacOS-on-Raspberry-Pi</a> and <a href=\"https://github.com/Cam396/ProjectMalum\">ProjectMalum</a>.</p>\n<p>I've seen plenty of emulator-based approaches to running one OS on a device it doesn't support, so even though it is technically interesting, I didn't pursue testing the former project, as it is based on <a href=\"https://github.com/tiann/iDroid\">iDroid</a> and runs macOS within a stripped-down HLE (High-Level Emulation) layer.</p>\n<figure class=\"insert-image\"><img alt=\"Pi 5 ProjectMalum running macOS 27.2\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/pi-5-macos-malum.jpg\" width=\"700\" />\n</figure>\n\n<p>Instead, I spent a couple days tinkering with ProjectMalum, and at the end, had a functional, though <em>very</em> sluggish macOS 27.2 install booting natively on the Pi, with Metal GPU acceleration through the Pi's VideoCore VII iGPU.</p>",
@@ -18,7 +122,7 @@
   {
     "title": "Organizers should add a platform they can't switch off",
     "link": "https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html",
-    "summary": "<p>Article URL: <a href=\"https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html\">https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913249\">https://news.ycombinator.com/item?id=50913249</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html\">https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913249\">https://news.ycombinator.com/item?id=50913249</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
     "published": "2026-12-16T00:58:02+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -30,6 +134,14 @@
     "published": "2026-12-15T23:00:35+00:00",
     "category": "Servers & Storage",
     "section": "homelab"
+  },
+  {
+    "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+    "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+    "summary": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.",
+    "published": "2026-12-15T22:00:00+00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
   },
   {
     "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -90,7 +202,7 @@
   {
     "title": "A Programmable Firewall for Linux",
     "link": "https://pfw.sh/",
-    "summary": "<p>Article URL: <a href=\"https://pfw.sh/\">https://pfw.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905670\">https://news.ycombinator.com/item?id=50905670</a></p>\n<p>Points: 55</p>\n<p># Comments: 10</p>",
+    "summary": "<p>Article URL: <a href=\"https://pfw.sh/\">https://pfw.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905670\">https://news.ycombinator.com/item?id=50905670</a></p>\n<p>Points: 62</p>\n<p># Comments: 14</p>",
     "published": "2026-12-15T14:53:59+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -288,38 +400,6 @@
     "section": "security"
   },
   {
-    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-    "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-    "published": "2026-12-15T08:55:30+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-    "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-    "published": "2026-12-15T08:47:51+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Barnes & Noble discloses data breach exposing customer info",
-    "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-    "summary": "US\u00a0retail bookstore chain giant Barnes & Noble has warned\u00a0customers that their data was exposed after hackers breached one of its service providers. [...]",
-    "published": "2026-12-15T07:29:12+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "AWS Network Firewall Now Detects Agentic Offensive Frameworks",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/",
-    "summary": "<p>Article URL: <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/\">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50901062\">https://news.ycombinator.com/item?id=50901062</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-15T04:47:52+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max",
     "link": "https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/",
     "summary": "<p>We review the MSI PRO MAX EDGE AI+ and AMD Ryzen AI MAX+ 395 system and found some really interesting results when we looked at the power</p>\n<p>The post <a href=\"https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/\">MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -336,83 +416,11 @@
     "section": "homelab"
   },
   {
-    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-    "published": "2026-12-14T21:56:54+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "AirBridge: Open-Source AirDrop and Phone Link for Android, iPhone, PC and Linux",
-    "link": "https://shazanzaidi.com/airbridge/",
-    "summary": "<p>Article URL: <a href=\"https://shazanzaidi.com/airbridge/\">https://shazanzaidi.com/airbridge/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50897443\">https://news.ycombinator.com/item?id=50897443</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-14T21:31:41+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Official Windows Mailbird installer compromised to push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "summary": "An official installer\u00a0and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-    "published": "2026-12-14T20:59:49+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-    "published": "2026-12-14T19:32:22+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases\u2013and in Space",
-    "link": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4",
-    "summary": "<p>Article URL: <a href=\"https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4\">https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893982\">https://news.ycombinator.com/item?id=50893982</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-14T18:01:32+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "The New Space Race Is Over Who Can Switch Off Satellite Internet",
-    "link": "https://www.lawfaremedia.org/article/the-new-space-race-is-over-who-can-switch-off-satellite-internet",
-    "summary": "<p>Article URL: <a href=\"https://www.lawfaremedia.org/article/the-new-space-race-is-over-who-can-switch-off-satellite-internet\">https://www.lawfaremedia.org/article/the-new-space-race-is-over-who-can-switch-off-satellite-internet</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893593\">https://news.ycombinator.com/item?id=50893593</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-14T17:36:32+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Mac Endpoint Security: How It Works & Its Limits",
     "link": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
     "summary": "Learn about Mac Endpoint Security from Gatekeeper and XProtect to Apple\u2019s Endpoint Security API, how it works, and what business Macs need beyond built-in defenses.",
     "published": "2026-12-14T17:00:00+00:00",
     "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
-    "published": "2026-12-14T16:36:17+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Inkling 2 Mini Base",
-    "link": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
-    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/news/inkling-2-mini-base/\">https://thinkingmachines.ai/news/inkling-2-mini-base/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50891725\">https://news.ycombinator.com/item?id=50891725</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-14T15:49:52+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Backup is now a security control: Building the 2027 MSP stack",
-    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-    "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-    "published": "2026-12-14T15:01:11+00:00",
-    "category": "Security News",
     "section": "security"
   },
   {
@@ -446,14 +454,6 @@
     "published": "2026-12-12T23:33:09+00:00",
     "category": "Servers & Storage",
     "section": "homelab"
-  },
-  {
-    "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-    "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-    "summary": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.",
-    "published": "2026-12-12T16:00:00+00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
   },
   {
     "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
@@ -605,14 +605,6 @@
     "summary": "Huntress was named a Blue Team provider for the TSA\u2019s Resilient SI initiative\u2014alongside CrowdStrike, Palo Alto Networks, and Cloudflare\u2014providing 24/7 cybersecurity for US critical infrastructure.",
     "published": "2026-12-04T21:00:00+00:00",
     "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-    "published": "2026-12-02T15:17:48+00:00",
-    "category": "Investigative / Krebs",
     "section": "security"
   }
 ]
