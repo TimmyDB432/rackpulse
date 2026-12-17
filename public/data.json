@@ -1,5 +1,37 @@
 [
   {
+    "title": "Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series",
+    "link": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/",
+    "summary": "<p>Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027</p>\n<p>The post <a href=\"https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/\">Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-17T02:58:12+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software 10 CVE",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-131524",
+    "summary": "<p>Article URL: <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-131524\">https://nvd.nist.gov/vuln/detail/cve-2026-131524</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50929818\">https://news.ycombinator.com/item?id=50929818</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-17T02:41:22+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "published": "2026-12-17T01:34:34+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Clipboard Share \u2013 move files between phone and PC in a browser tab",
+    "link": "https://www.clipboardapp.org/",
+    "summary": "<p>Article URL: <a href=\"https://www.clipboardapp.org/\">https://www.clipboardapp.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928720\">https://news.ycombinator.com/item?id=50928720</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-17T00:49:23+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
     "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
@@ -170,7 +202,7 @@
   {
     "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
     "link": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
-    "summary": "<p>Article URL: <a href=\"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases\">https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917281\">https://news.ycombinator.com/item?id=50917281</a></p>\n<p>Points: 44</p>\n<p># Comments: 28</p>",
+    "summary": "<p>Article URL: <a href=\"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases\">https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917281\">https://news.ycombinator.com/item?id=50917281</a></p>\n<p>Points: 45</p>\n<p># Comments: 28</p>",
     "published": "2026-12-16T10:03:56+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -240,14 +272,6 @@
     "section": "security"
   },
   {
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-    "published": "2026-12-15T20:53:52+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Show HN: Switch 1/2 Pro and Joy-Con 2 (optical mouse) bridge for Windows (MIT)",
     "link": "https://github.com/gamepadly/gamepadly-desktop",
     "summary": "<p>Article URL: <a href=\"https://github.com/gamepadly/gamepadly-desktop\">https://github.com/gamepadly/gamepadly-desktop</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50907591\">https://news.ycombinator.com/item?id=50907591</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
@@ -272,28 +296,12 @@
     "section": "homelab"
   },
   {
-    "title": "Show HN: agentenv \u2013 Switch between Claude and Codex accounts per project",
-    "link": "https://github.com/UseHandoff/agentenv",
-    "summary": "<p>Article URL: <a href=\"https://github.com/UseHandoff/agentenv\">https://github.com/UseHandoff/agentenv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905283\">https://news.ycombinator.com/item?id=50905283</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-15T14:24:34+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
     "link": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
     "summary": "A fake Cloudflare check led to a signed-binary sideload, SYSTEM in under two hours, and stolen registry hives. Here is how the Huntress SOC contained it.",
     "published": "2026-12-15T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Apple begins Mac Mini final assembly in Houston",
-    "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-    "summary": "<p>Article URL: <a href=\"https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/\">https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50904553\">https://news.ycombinator.com/item?id=50904553</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-15T13:28:36+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Siemens Polarion",
@@ -502,14 +510,6 @@
     "published": "2026-12-11T13:07:34+00:00",
     "category": "Investigative / Krebs",
     "section": "security"
-  },
-  {
-    "title": "Intel Arc Pro B70 Review: Fighting For Workstation Inference",
-    "link": "https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/",
-    "summary": "<p>Today we are taking a loot at Intel's top workstation video card for graphics and AI inference, the Arc Pro B70. With 32GB of VRAM and a hefty Battlemage GPU at its core, this is Intel's fastest AI inference card yet</p>\n<p>The post <a href=\"https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/\">Intel Arc Pro B70 Review: Fighting For Workstation Inference</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-11T00:09:21+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
