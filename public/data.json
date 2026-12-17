@@ -1,5 +1,53 @@
 [
   {
+    "title": "Can AI agents write firewall rules that stop attacks without blocking customers?",
+    "link": "https://otori.ai/waf-bench",
+    "summary": "<p>Article URL: <a href=\"https://otori.ai/waf-bench\">https://otori.ai/waf-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934849\">https://news.ycombinator.com/item?id=50934849</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-17T12:36:39+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+    "published": "2026-12-17T12:21:42+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+    "published": "2026-12-17T11:19:46+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft appears to skip WinUI for GPUI in rebuilt Xbox PC app",
+    "link": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+    "summary": "<p>Article URL: <a href=\"https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/\">https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934103\">https://news.ycombinator.com/item?id=50934103</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-17T11:14:44+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Unofficial GTA 6 PC Ports Won't Die, Despite Take-Two's Widening Crackdown",
+    "link": "https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown",
+    "summary": "<p>Article URL: <a href=\"https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown\">https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933754\">https://news.ycombinator.com/item?id=50933754</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-17T10:33:38+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "summary": "A new Android malware called GhostBroker,\u00a0distributed through a fraudulent investment platform,\u00a0is packing more than 100 exploits to root devices. [...]",
+    "published": "2026-12-17T10:00:00+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series",
     "link": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/",
     "summary": "<p>Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027</p>\n<p>The post <a href=\"https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/\">Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -130,7 +178,7 @@
   {
     "title": "LLM2EXE \u2013 Run a 397B MoE model on a 64 GB PC by streaming experts from SSD",
     "link": "https://github.com/andreaardenti/LLM2EXE",
-    "summary": "<p>Article URL: <a href=\"https://github.com/andreaardenti/LLM2EXE\">https://github.com/andreaardenti/LLM2EXE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920904\">https://news.ycombinator.com/item?id=50920904</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://github.com/andreaardenti/LLM2EXE\">https://github.com/andreaardenti/LLM2EXE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920904\">https://news.ycombinator.com/item?id=50920904</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
     "published": "2026-12-16T15:18:56+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -202,34 +250,10 @@
   {
     "title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
     "link": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
-    "summary": "<p>Article URL: <a href=\"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases\">https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917281\">https://news.ycombinator.com/item?id=50917281</a></p>\n<p>Points: 45</p>\n<p># Comments: 28</p>",
+    "summary": "<p>Article URL: <a href=\"https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases\">https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917281\">https://news.ycombinator.com/item?id=50917281</a></p>\n<p>Points: 45</p>\n<p># Comments: 30</p>",
     "published": "2026-12-16T10:03:56+00:00",
     "category": "HN Community",
     "section": "homelab"
-  },
-  {
-    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-    "published": "2026-12-16T09:34:00+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "published": "2026-12-16T08:29:14+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-    "published": "2026-12-16T07:19:18+00:00",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
@@ -270,30 +294,6 @@
     "published": "2026-12-15T22:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Show HN: Switch 1/2 Pro and Joy-Con 2 (optical mouse) bridge for Windows (MIT)",
-    "link": "https://github.com/gamepadly/gamepadly-desktop",
-    "summary": "<p>Article URL: <a href=\"https://github.com/gamepadly/gamepadly-desktop\">https://github.com/gamepadly/gamepadly-desktop</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50907591\">https://news.ycombinator.com/item?id=50907591</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-15T17:14:06+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: AgentWAF \u2013 Sub-ms Go inline firewall and OS sandbox for MCP agents",
-    "link": "https://github.com/vivekparikh-ideas/agentwaf",
-    "summary": "<p>Article URL: <a href=\"https://github.com/vivekparikh-ideas/agentwaf\">https://github.com/vivekparikh-ideas/agentwaf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906807\">https://news.ycombinator.com/item?id=50906807</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-15T16:21:18+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "A Programmable Firewall for Linux",
-    "link": "https://pfw.sh/",
-    "summary": "<p>Article URL: <a href=\"https://pfw.sh/\">https://pfw.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50905670\">https://news.ycombinator.com/item?id=50905670</a></p>\n<p>Points: 64</p>\n<p># Comments: 15</p>",
-    "published": "2026-12-15T14:53:59+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
