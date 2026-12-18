@@ -1,5 +1,61 @@
 [
   {
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "published": "2026-12-18T11:24:48+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "iFixit: 2026 iPad mini vs. iPhone Duo tear down [video]",
+    "link": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
+    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=MDp3X5CyMkM\">https://www.youtube.com/watch?v=MDp3X5CyMkM</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949664\">https://news.ycombinator.com/item?id=50949664</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T10:48:04+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+    "published": "2026-12-18T10:20:40+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "published": "2026-12-18T09:16:32+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Voice command USB device takes over Windows PC, hands control to OpenAI Skydive",
+    "link": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/",
+    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/\">https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948827\">https://news.ycombinator.com/item?id=50948827</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T09:06:44+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Local AI assistant blueprint \u2013 build one on your own PC",
+    "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+    "summary": "<p>Article URL: <a href=\"https://github.com/prokurorus/local-ai-assistant-blueprint\">https://github.com/prokurorus/local-ai-assistant-blueprint</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948491\">https://news.ycombinator.com/item?id=50948491</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T08:24:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "1Password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "published": "2026-12-18T08:13:51+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Ubiquiti UniFi Remote KVM Launched",
     "link": "https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/",
     "summary": "<p>The new Ubiquiti UniFi Remote KVM is launched with a premium design and a premium price tag in what will be a popular design</p>\n<p>The post <a href=\"https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/\">Ubiquiti UniFi Remote KVM Launched</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -264,36 +320,12 @@
     "section": "homelab"
   },
   {
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-    "published": "2026-12-17T01:34:34+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Show HN: Clipboard Share \u2013 move files between phone and PC in a browser tab",
     "link": "https://www.clipboardapp.org/",
     "summary": "<p>Article URL: <a href=\"https://www.clipboardapp.org/\">https://www.clipboardapp.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928720\">https://news.ycombinator.com/item?id=50928720</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
     "published": "2026-12-17T00:49:23+00:00",
     "category": "HN Community",
     "section": "homelab"
-  },
-  {
-    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-    "published": "2026-12-16T22:32:21+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
-    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-    "published": "2026-12-16T21:37:40+00:00",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "Metergraph's take on Astra 6.3 \u2013 DeepSeek v4.1 \u2013 Inkling 2 mini",
@@ -310,14 +342,6 @@
     "published": "2026-12-16T21:15:59+00:00",
     "category": "HN Community",
     "section": "homelab"
-  },
-  {
-    "title": "Resy dining reservation service taken offline after security incident",
-    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "summary": "Resy has confirmed it's\u00a0investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-    "published": "2026-12-16T20:46:03+00:00",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "Apple begins Mac Mini final assembly in Houston",
@@ -344,36 +368,12 @@
     "section": "homelab"
   },
   {
-    "title": "Show HN: SimpleIPAM, turn a firewall config into an IP address map",
-    "link": "https://simpleipam.com/analyze",
-    "summary": "<p>Article URL: <a href=\"https://simpleipam.com/analyze\">https://simpleipam.com/analyze</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920174\">https://news.ycombinator.com/item?id=50920174</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-16T14:29:45+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Inside the Lorem Ipsum Loader",
     "link": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
     "summary": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
     "published": "2026-12-16T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Fiwu v0.9, an Interactive Firewall for Linux",
-    "link": "https://github.com/Smile-SA/fiwu",
-    "summary": "<p>Article URL: <a href=\"https://github.com/Smile-SA/fiwu\">https://github.com/Smile-SA/fiwu</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50919131\">https://news.ycombinator.com/item?id=50919131</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-16T13:12:02+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Nintendo Switch 2 Teardown: What the Tegra T239 Says About Its Design Choices",
-    "link": "https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/",
-    "summary": "<p>Article URL: <a href=\"https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/\">https://www.vlsi.kr/en/nintendo-switch-2-t239-teardown-en/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50918892\">https://news.ycombinator.com/item?id=50918892</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-16T12:53:32+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
