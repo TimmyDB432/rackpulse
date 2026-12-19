@@ -1,5 +1,29 @@
 [
   {
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+    "published": "2026-12-19T15:26:32+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "published": "2026-12-19T15:17:34+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+    "link": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
+    "summary": "<p>The Dynatron A49 is a 4U cooler for AMD&#8217;s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 [&#8230;]</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/\">Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-19T13:07:48+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -132,22 +156,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
     "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
     "published": "2026-12-17T16:38:25+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-    "published": "2026-12-17T15:29:51+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-    "published": "2026-12-17T15:01:11+00:00",
     "category": "Security News",
     "section": "security"
   },
@@ -374,14 +382,6 @@
     "published": "2026-12-14T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Framework Wireless Touchpad Keyboard Quick Look",
-    "link": "https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/",
-    "summary": "<p>We take a quick look at the Framework Wireless Touchpad Keyboard which is trying to take over a living room near you</p>\n<p>The post <a href=\"https://www.servethehome.com/framework-wireless-touchpad-keyboard-quick-look/\">Framework Wireless Touchpad Keyboard Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-13T21:42:07+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
