@@ -1,5 +1,13 @@
 [
   {
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "published": "2026-12-18T22:41:27+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "FreshBooks takes accounting platform offline after security threat",
     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
@@ -30,30 +38,6 @@
     "published": "2026-12-18T19:54:51+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Cisco inferno: 10.0-rated firewall flaw under attack",
-    "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544\">https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955843\">https://news.ycombinator.com/item?id=50955843</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T19:02:15+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Mini-infer \u2013 Build an LLM inference engine from scratch",
-    "link": "https://github.com/shenli/mini-infer",
-    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-infer\">https://github.com/shenli/mini-infer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953901\">https://news.ycombinator.com/item?id=50953901</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T16:51:51+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Tactwell \u2013 Open-source Home Assistant that runs on your Windows PC",
-    "link": "https://github.com/benkilcoyne10-dev/tactwell",
-    "summary": "<p>\"open-source JARVIS\"\nI wanted a JARVIS for my first home I bought as a 31-year-old army veteran. \nI was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It's in beta right now but my idea was to start locally, you decide what stays on your own personal computer and choose the name and look of your personal assistant. My personal one is BASIL and is a leaf. It runs an ollama model locally (one that fits your computers specs) and with the use of a claude api key you can connect it to claude chat and what you chat with there leaves to anthropic but nothing else leaves your computer without your consent (Tactwell, the name of the app, sends no usage data. It only checks GitHub for updates, and GitHub counts the downloads.) Tactwell connects to Home Assistant, Spotify, Garmin, Philips Hue, TP-Link Kasa and Tapo, and Apple Health and WHOOP exports. It runs on Windows 10 and 11 (Linux and Docker from source), and Mac, Oura, Fitbit and more music services are coming soon. I wanted something that made me have to think about technology less, which is funny because it is all ive been working on since Thanksgiving. I invite any constructive criticism as I am not a developer but a veteran with time on his hands, trying to make his life more effecient with AI. Early Beta.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953475\">https://news.ycombinator.com/item?id=50953475</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T16:25:41+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -88,14 +72,6 @@
     "section": "security"
   },
   {
-    "title": "iFixit: 2026 iPad mini vs. iPhone Duo tear down [video]",
-    "link": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
-    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=MDp3X5CyMkM\">https://www.youtube.com/watch?v=MDp3X5CyMkM</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949664\">https://news.ycombinator.com/item?id=50949664</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T10:48:04+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
     "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
     "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
@@ -112,22 +88,6 @@
     "section": "security"
   },
   {
-    "title": "Voice command USB device takes over Windows PC, hands control to OpenAI Skydive",
-    "link": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/",
-    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/\">https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948827\">https://news.ycombinator.com/item?id=50948827</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T09:06:44+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Local AI assistant blueprint \u2013 build one on your own PC",
-    "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
-    "summary": "<p>Article URL: <a href=\"https://github.com/prokurorus/local-ai-assistant-blueprint\">https://github.com/prokurorus/local-ai-assistant-blueprint</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948491\">https://news.ycombinator.com/item?id=50948491</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T08:24:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "1Password links November security breach to fake job interview",
     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
     "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
@@ -141,14 +101,6 @@
     "summary": "<p>The new Ubiquiti UniFi Remote KVM is launched with a premium design and a premium price tag in what will be a popular design</p>\n<p>The post <a href=\"https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/\">Ubiquiti UniFi Remote KVM Launched</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-18T04:35:22+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app",
-    "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-    "summary": "<p>Article URL: <a href=\"https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/\">https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942474\">https://news.ycombinator.com/item?id=50942474</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T20:50:06+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -208,36 +160,12 @@
     "section": "security"
   },
   {
-    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-    "published": "2026-12-17T14:27:54+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
     "link": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
     "summary": "macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare.",
     "published": "2026-12-17T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "AWS Network Firewall Egress Filtering Bypass",
-    "link": "https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/",
-    "summary": "<p>Article URL: <a href=\"https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/\">https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50935653\">https://news.ycombinator.com/item?id=50935653</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T13:43:36+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Can AI agents write firewall rules that stop attacks without blocking customers?",
-    "link": "https://otori.ai/waf-bench",
-    "summary": "<p>Article URL: <a href=\"https://otori.ai/waf-bench\">https://otori.ai/waf-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934849\">https://news.ycombinator.com/item?id=50934849</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T12:36:39+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Inductive Automation Ignition",
@@ -336,59 +264,11 @@
     "section": "security"
   },
   {
-    "title": "Microsoft appears to skip WinUI for GPUI in rebuilt Xbox PC app",
-    "link": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
-    "summary": "<p>Article URL: <a href=\"https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/\">https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934103\">https://news.ycombinator.com/item?id=50934103</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-17T11:14:44+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Unofficial GTA 6 PC Ports Won't Die, Despite Take-Two's Widening Crackdown",
-    "link": "https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown",
-    "summary": "<p>Article URL: <a href=\"https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown\">https://uk.pcmag.com/games/169070/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933754\">https://news.ycombinator.com/item?id=50933754</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T10:33:38+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series",
     "link": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/",
     "summary": "<p>Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027</p>\n<p>The post <a href=\"https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/\">Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-17T02:58:12+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software 10 CVE",
-    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-131524",
-    "summary": "<p>Article URL: <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-131524\">https://nvd.nist.gov/vuln/detail/cve-2026-131524</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50929818\">https://news.ycombinator.com/item?id=50929818</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T02:41:22+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Clipboard Share \u2013 move files between phone and PC in a browser tab",
-    "link": "https://www.clipboardapp.org/",
-    "summary": "<p>Article URL: <a href=\"https://www.clipboardapp.org/\">https://www.clipboardapp.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928720\">https://news.ycombinator.com/item?id=50928720</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-17T00:49:23+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Metergraph's take on Astra 6.3 \u2013 DeepSeek v4.1 \u2013 Inkling 2 mini",
-    "link": "https://www.metergraph.dev/blog/release-radar/2026-12-astra-deepseek-inkling/",
-    "summary": "<p>Article URL: <a href=\"https://www.metergraph.dev/blog/release-radar/2026-12-astra-deepseek-inkling/\">https://www.metergraph.dev/blog/release-radar/2026-12-astra-deepseek-inkling/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926485\">https://news.ycombinator.com/item?id=50926485</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-16T21:30:08+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Cisco warns of max severity firewall and VPN flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/\">https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926312\">https://news.ycombinator.com/item?id=50926312</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-16T21:15:59+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
