@@ -1,5 +1,13 @@
 [
   {
+    "title": "Show HN: A physics-based mini me you can throw around my website",
+    "link": "https://mapuchu.com/",
+    "summary": "<p>Article URL: <a href=\"https://mapuchu.com/\">https://mapuchu.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974250\">https://news.ycombinator.com/item?id=50974250</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-20T07:15:41+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "ColdMac \u2013 a 2011 Mac Mini serving graphs of its temps in a cold outdoor shed",
     "link": "http://coldmac.macfixer.com",
     "summary": "<p>Article URL: <a href=\"http://coldmac.macfixer.com\">http://coldmac.macfixer.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971912\">https://news.ycombinator.com/item?id=50971912</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
@@ -10,7 +18,7 @@
   {
     "title": "The Ultimate Oldschool PC Font Pack",
     "link": "https://int10h.org/oldschool-pc-fonts/fontlist/",
-    "summary": "<p>Article URL: <a href=\"https://int10h.org/oldschool-pc-fonts/fontlist/\">https://int10h.org/oldschool-pc-fonts/fontlist/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971552\">https://news.ycombinator.com/item?id=50971552</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "summary": "<p>Article URL: <a href=\"https://int10h.org/oldschool-pc-fonts/fontlist/\">https://int10h.org/oldschool-pc-fonts/fontlist/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971552\">https://news.ycombinator.com/item?id=50971552</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
     "published": "2026-12-19T23:37:12+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -284,14 +292,6 @@
     "link": "https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/",
     "summary": "<p>Article URL: <a href=\"https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/\">https://hackingthe.cloud/aws/post_exploitation/network-firewall-egress-filtering-bypass/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50935653\">https://news.ycombinator.com/item?id=50935653</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
     "published": "2026-12-17T13:43:36+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Can AI agents write firewall rules that stop attacks without blocking customers?",
-    "link": "https://otori.ai/waf-bench",
-    "summary": "<p>Article URL: <a href=\"https://otori.ai/waf-bench\">https://otori.ai/waf-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934849\">https://news.ycombinator.com/item?id=50934849</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-17T12:36:39+00:00",
     "category": "HN Community",
     "section": "homelab"
   },
