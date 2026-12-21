@@ -1,11 +1,75 @@
 [
   {
+    "title": "The Fastest Inkling 2 Mini on a DGX Spark",
+    "link": "https://twitter.com/itsjeffyang/status/2130698850507882792",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/itsjeffyang/status/2130698850507882792\">https://twitter.com/itsjeffyang/status/2130698850507882792</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50985527\">https://news.ycombinator.com/item?id=50985527</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-21T04:13:34+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Native macOS on another Android tablet: Oppo pad mini",
+    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "summary": "<p>Article URL: <a href=\"https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\">https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50985445\">https://news.ycombinator.com/item?id=50985445</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-21T04:02:15+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+    "published": "2026-12-21T03:53:54+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "TP-Link Systems Inc. is Now Arqorem",
+    "link": "https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/",
+    "summary": "<p>TP-Link Systems Inc. is now Arqorem but it still seems to be keeping the TP-Link brand for home WiFi systems</p>\n<p>The post <a href=\"https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/\">TP-Link Systems Inc. is Now Arqorem</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-21T03:43:45+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
     "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
     "published": "2026-12-20T15:26:44+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: A physics-based mini me you can throw around my website",
+    "link": "https://mapuchu.com/",
+    "summary": "<p>Article URL: <a href=\"https://mapuchu.com/\">https://mapuchu.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974250\">https://news.ycombinator.com/item?id=50974250</a></p>\n<p>Points: 1</p>\n<p># Comments: 3</p>",
+    "published": "2026-12-20T07:15:41+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "ColdMac \u2013 a 2011 Mac Mini serving graphs of its temps in a cold outdoor shed",
+    "link": "http://coldmac.macfixer.com",
+    "summary": "<p>Article URL: <a href=\"http://coldmac.macfixer.com\">http://coldmac.macfixer.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971912\">https://news.ycombinator.com/item?id=50971912</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-20T00:17:35+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "The Ultimate Oldschool PC Font Pack",
+    "link": "https://int10h.org/oldschool-pc-fonts/fontlist/",
+    "summary": "<p>Article URL: <a href=\"https://int10h.org/oldschool-pc-fonts/fontlist/\">https://int10h.org/oldschool-pc-fonts/fontlist/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971552\">https://news.ycombinator.com/item?id=50971552</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-19T23:37:12+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
+    "link": "https://py-code.org/blog/python-library-adoption-pypi/",
+    "summary": "<p>Article URL: <a href=\"https://py-code.org/blog/python-library-adoption-pypi/\">https://py-code.org/blog/python-library-adoption-pypi/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969244\">https://news.ycombinator.com/item?id=50969244</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-19T19:46:29+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -24,11 +88,35 @@
     "section": "security"
   },
   {
+    "title": "Inkling 2 Mini Base, a Looped Transformer",
+    "link": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+    "summary": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html\">https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965137\">https://news.ycombinator.com/item?id=50965137</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-19T14:12:21+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
     "link": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
     "summary": "<p>The Dynatron A49 is a 4U cooler for AMD&#8217;s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 [&#8230;]</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/\">Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-19T13:07:48+00:00",
     "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "GPD Win Mini Ultra with RTX 5080 via USB 4 V2 EGPU [video]",
+    "link": "https://www.youtube.com/watch?v=dgwsVW_S3CI",
+    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=dgwsVW_S3CI\">https://www.youtube.com/watch?v=dgwsVW_S3CI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50959435\">https://news.ycombinator.com/item?id=50959435</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-19T00:07:29+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "A network-operations console for a homelab that serves LLMs",
+    "link": "https://github.com/0xSufi/lab-control",
+    "summary": "<p>Article URL: <a href=\"https://github.com/0xSufi/lab-control\">https://github.com/0xSufi/lab-control</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958758\">https://news.ycombinator.com/item?id=50958758</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T23:11:51+00:00",
+    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -72,6 +160,30 @@
     "section": "security"
   },
   {
+    "title": "Cisco inferno: 10.0-rated firewall flaw under attack",
+    "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544\">https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955843\">https://news.ycombinator.com/item?id=50955843</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T19:02:15+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Mini-infer \u2013 Build an LLM inference engine from scratch",
+    "link": "https://github.com/shenli/mini-infer",
+    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-infer\">https://github.com/shenli/mini-infer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953901\">https://news.ycombinator.com/item?id=50953901</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T16:51:51+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Tactwell \u2013 Open-source Home Assistant that runs on your Windows PC",
+    "link": "https://github.com/benkilcoyne10-dev/tactwell",
+    "summary": "<p>\"open-source JARVIS\"\nI wanted a JARVIS for my first home I bought as a 31-year-old army veteran. \nI was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It's in beta right now but my idea was to start locally, you decide what stays on your own personal computer and choose the name and look of your personal assistant. My personal one is BASIL and is a leaf. It runs an ollama model locally (one that fits your computers specs) and with the use of a claude api key you can connect it to claude chat and what you chat with there leaves to anthropic but nothing else leaves your computer without your consent (Tactwell, the name of the app, sends no usage data. It only checks GitHub for updates, and GitHub counts the downloads.) Tactwell connects to Home Assistant, Spotify, Garmin, Philips Hue, TP-Link Kasa and Tapo, and Apple Health and WHOOP exports. It runs on Windows 10 and 11 (Linux and Docker from source), and Mac, Oura, Fitbit and more music services are coming soon. I wanted something that made me have to think about technology less, which is funny because it is all ive been working on since Thanksgiving. I invite any constructive criticism as I am not a developer but a veteran with time on his hands, trying to make his life more effecient with AI. Early Beta.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953475\">https://news.ycombinator.com/item?id=50953475</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T16:25:41+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
     "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
@@ -104,6 +216,14 @@
     "section": "security"
   },
   {
+    "title": "iFixit: 2026 iPad mini vs. iPhone Duo tear down [video]",
+    "link": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
+    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=MDp3X5CyMkM\">https://www.youtube.com/watch?v=MDp3X5CyMkM</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949664\">https://news.ycombinator.com/item?id=50949664</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T10:48:04+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
     "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
     "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
@@ -118,6 +238,22 @@
     "published": "2026-12-18T09:16:32+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Voice command USB device takes over Windows PC, hands control to OpenAI Skydive",
+    "link": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/",
+    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/\">https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948827\">https://news.ycombinator.com/item?id=50948827</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T09:06:44+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Local AI assistant blueprint \u2013 build one on your own PC",
+    "link": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+    "summary": "<p>Article URL: <a href=\"https://github.com/prokurorus/local-ai-assistant-blueprint\">https://github.com/prokurorus/local-ai-assistant-blueprint</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948491\">https://news.ycombinator.com/item?id=50948491</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-18T08:24:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "1Password links November security breach to fake job interview",
@@ -148,14 +284,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
     "published": "2026-12-17T19:24:00+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-    "published": "2026-12-17T17:32:37+00:00",
     "category": "Security News",
     "section": "security"
   },
@@ -342,14 +470,6 @@
     "published": "2026-12-15T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max",
-    "link": "https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/",
-    "summary": "<p>We review the MSI PRO MAX EDGE AI+ and AMD Ryzen AI MAX+ 395 system and found some really interesting results when we looked at the power</p>\n<p>The post <a href=\"https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/\">MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-14T23:16:34+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
