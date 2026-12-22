@@ -1,5 +1,53 @@
 [
   {
+    "title": "Show HN: SoundBaton \u2013 AirPods auto-switching between a Mac and a Windows PC",
+    "link": "https://github.com/yuvarajvodiboina/SoundBaton",
+    "summary": "<p>Article URL: <a href=\"https://github.com/yuvarajvodiboina/SoundBaton\">https://github.com/yuvarajvodiboina/SoundBaton</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006404\">https://news.ycombinator.com/item?id=51006404</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-22T13:32:30+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+    "published": "2026-12-22T12:17:34+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Bare-metal macOS 27.3 on OPPO Pad Mini (Snapdragon 8 Gen 5)",
+    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "summary": "<p>Article URL: <a href=\"https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\">https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005222\">https://news.ycombinator.com/item?id=51005222</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-22T11:43:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+    "published": "2026-12-22T11:11:31+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "published": "2026-12-22T10:05:05+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "summary": "The US\u00a0Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+    "published": "2026-12-22T09:01:11+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
@@ -200,14 +248,6 @@
     "section": "security"
   },
   {
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-    "published": "2026-12-19T15:17:34+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Inkling 2 Mini Base, a Looped Transformer",
     "link": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
     "summary": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html\">https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965137\">https://news.ycombinator.com/item?id=50965137</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
@@ -240,22 +280,6 @@
     "section": "homelab"
   },
   {
-    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-    "published": "2026-12-18T22:41:27+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "FreshBooks takes accounting platform offline after security threat",
-    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-    "published": "2026-12-18T21:11:31+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
     "link": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
     "summary": "<p>Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference</p>\n<p>The post <a href=\"https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/\">ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -264,34 +288,10 @@
     "section": "homelab"
   },
   {
-    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted\u00a0operations and may have compromised data. [...]",
-    "published": "2026-12-18T20:12:09+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "Cisco inferno: 10.0-rated firewall flaw under attack",
     "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
     "summary": "<p>Article URL: <a href=\"https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544\">https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955843\">https://news.ycombinator.com/item?id=50955843</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
     "published": "2026-12-18T19:02:15+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Mini-infer \u2013 Build an LLM inference engine from scratch",
-    "link": "https://github.com/shenli/mini-infer",
-    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-infer\">https://github.com/shenli/mini-infer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953901\">https://news.ycombinator.com/item?id=50953901</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T16:51:51+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Tactwell \u2013 Open-source Home Assistant that runs on your Windows PC",
-    "link": "https://github.com/benkilcoyne10-dev/tactwell",
-    "summary": "<p>\"open-source JARVIS\"\nI wanted a JARVIS for my first home I bought as a 31-year-old army veteran. \nI was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It's in beta right now but my idea was to start locally, you decide what stays on your own personal computer and choose the name and look of your personal assistant. My personal one is BASIL and is a leaf. It runs an ollama model locally (one that fits your computers specs) and with the use of a claude api key you can connect it to claude chat and what you chat with there leaves to anthropic but nothing else leaves your computer without your consent (Tactwell, the name of the app, sends no usage data. It only checks GitHub for updates, and GitHub counts the downloads.) Tactwell connects to Home Assistant, Spotify, Garmin, Philips Hue, TP-Link Kasa and Tapo, and Apple Health and WHOOP exports. It runs on Windows 10 and 11 (Linux and Docker from source), and Mac, Oura, Fitbit and more music services are coming soon. I wanted something that made me have to think about technology less, which is funny because it is all ive been working on since Thanksgiving. I invite any constructive criticism as I am not a developer but a veteran with time on his hands, trying to make his life more effecient with AI. Early Beta.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953475\">https://news.ycombinator.com/item?id=50953475</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T16:25:41+00:00",
     "category": "HN Community",
     "section": "homelab"
   },
