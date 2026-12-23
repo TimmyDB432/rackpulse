@@ -1,5 +1,29 @@
 [
   {
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "summary": "American\u00a0financial services company\u00a0Voya Financial disclosed a data breach after attackers breached its online portals and stole the\u00a0personal information of thousands of\u00a0financial advisors. [...]",
+    "published": "2026-12-23T10:40:05+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "published": "2026-12-23T09:34:17+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+    "published": "2026-12-23T08:30:49+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Fortinet FortiGate FG-30G Review A Lower Cost Firewall",
     "link": "https://www.servethehome.com/fortinet-fortigate-fg-30g-review-a-lower-cost-firewall/",
     "summary": "<p>In our Fortinet FortiGate FG-30G review, we take apart the unit, and test it using our high-end gateway test suite to see how it performs</p>\n<p>The post <a href=\"https://www.servethehome.com/fortinet-fortigate-fg-30g-review-a-lower-cost-firewall/\">Fortinet FortiGate FG-30G Review A Lower Cost Firewall</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -24,11 +48,27 @@
     "section": "security"
   },
   {
+    "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+    "link": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+    "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for.",
+    "published": "2026-12-22T21:00:00+00:00",
+    "category": "Threat Intel / Huntress",
+    "section": "security"
+  },
+  {
     "title": "German police investigate teen behind AI-built Prime Market drug platform",
     "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
     "published": "2026-12-22T18:50:58+00:00",
     "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Adversary Infrastructure New Huntress ITDR Feature",
+    "link": "https://www.huntress.com/blog/itdr-adversary-infrastructure",
+    "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant\u2019s attack into fleet-wide protection.",
+    "published": "2026-12-22T18:00:00+00:00",
+    "category": "Threat Intel / Huntress",
     "section": "security"
   },
   {
@@ -134,30 +174,6 @@
     "published": "2026-12-21T16:39:37+00:00",
     "category": "Servers & Storage",
     "section": "homelab"
-  },
-  {
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-    "published": "2026-12-21T16:01:21+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-    "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-    "published": "2026-12-21T15:26:55+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-    "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-    "published": "2026-12-21T15:01:11+00:00",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "How Cybercrime Became 2026\u2019s Business of the Year",
@@ -448,35 +464,11 @@
     "section": "security"
   },
   {
-    "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
-    "link": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
-    "summary": "Deepfake awareness training lets employees safely practice spotting impersonation. See how Managed SAT\u2019s Deepfake Episode Generator works.",
-    "published": "2026-12-10T14:00:00+00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "GTA VI Release Sparks a New Wave of Malware",
-    "link": "https://www.huntress.com/blog/gta-vi-malware",
-    "summary": "GTA VI is out on console with no PC release date. Threat actors are filling the gap with fake PC installers and emulators on GitHub that deliver malware.",
-    "published": "2026-12-10T14:00:00+00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
     "title": "Can we improve macOS System Settings?",
     "link": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
     "summary": "<p>I detest every visit to System Settings in modern macOS.</p>\n<figure class=\"insert-image\"><img alt=\"macOS System Settings\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/macos-system-settings.png\" width=\"700\" />\n</figure>\n\n<p>The <a href=\"https://www.macstories.net/stories/the-ios-ification-of-apples-ecosystem/\">iOS-ification of macOS</a> started over a decade ago, but System Settings (the iOS-ified version of the pre-Ventura System Preferences) is my candidate for the worst UI regression.</p>\n<p>After seeing <a href=\"https://x.com/geerlingguy/status/2128990448374985035\">Mr. Macintosh's post declaring the old System Preferences 'perfect'</a>, I thought I'd elaborate on why I agree.</p>\n<figure class=\"insert-image\"><img alt=\"macOS System Preferences pre-Ventura\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/system-preferences-mac.jpg\" width=\"700\" />\n</figure>\n\n<p><em>Picture above from <a href=\"https://nektony.com/how-to/change-mac-settings\">nektony.com</a>.</em></p>\n<p>Was it <em>perfect</em>? No. Especially once the app started blending categories together like its last incarnation, pictured above. But it was still a familiar and welcome part of the Mac OS X user experience. It was clear in its purpose and easy for a desktop user to navigate by search or by sight.</p>",
     "published": "2026-12-10T02:39:00+00:00",
     "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "UniFi Network Application 11.1.65",
-    "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-65/d043fc83-2a42-47f4-ad40-28c72c620923",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.65 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Bugfixes</h2><ul><li><p>Fixed several issues that could cause upgrades to UniFi Network 11 to fail.</p></li><li><p>Fixed an issue where UniFi Network could fail to start after a clean installation or factory reset.</p></li><li><p>Fixed an issue where the console could incorrectly report a degraded system state.</p></li><li><p>Fixed an issue where Firewall Policies could be lost when migrating to Zone-Based Firewall.</p></li><li><p>Fixed an issue where Traffic Flows could be delayed by several hours.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
-    "published": "2026-12-09T13:02:48+00:00",
-    "category": "Networking / Ubiquiti",
     "section": "homelab"
   }
 ]
