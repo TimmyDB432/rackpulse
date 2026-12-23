@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fortinet FortiGate FG-30G Review A Lower Cost Firewall",
+    "link": "https://www.servethehome.com/fortinet-fortigate-fg-30g-review-a-lower-cost-firewall/",
+    "summary": "<p>In our Fortinet FortiGate FG-30G review, we take apart the unit, and test it using our high-end gateway test suite to see how it performs</p>\n<p>The post <a href=\"https://www.servethehome.com/fortinet-fortigate-fg-30g-review-a-lower-cost-firewall/\">Fortinet FortiGate FG-30G Review A Lower Cost Firewall</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-23T04:00:52+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
@@ -16,28 +24,12 @@
     "section": "security"
   },
   {
-    "title": "INTELLECT-5-mini: Automating Pretraining Research",
-    "link": "https://www.primeintellect.ai/pretraining",
-    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012866\">https://news.ycombinator.com/item?id=51012866</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T20:29:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "German police investigate teen behind AI-built Prime Market drug platform",
     "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
     "published": "2026-12-22T18:50:58+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: InfiniteGPU: Run a single big LLM across multiple consumer PC",
-    "link": "https://www.infinite-gpu.scalerize.fr/",
-    "summary": "<p>Article URL: <a href=\"https://www.infinite-gpu.scalerize.fr/\">https://www.infinite-gpu.scalerize.fr/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51009709\">https://news.ycombinator.com/item?id=51009709</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T17:06:24+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -56,22 +48,6 @@
     "section": "security"
   },
   {
-    "title": "Show HN: Hardalion Nexus MCP \u2013 Shadow/Live Mode Firewall for Stdio MCP Servers",
-    "link": "https://github.com/Hardalion/nexus-mcp",
-    "summary": "<p>Article URL: <a href=\"https://github.com/Hardalion/nexus-mcp\">https://github.com/Hardalion/nexus-mcp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007194\">https://news.ycombinator.com/item?id=51007194</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T14:27:56+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: SoundBaton \u2013 AirPods auto-switching between a Mac and a Windows PC",
-    "link": "https://github.com/yuvarajvodiboina/SoundBaton",
-    "summary": "<p>Article URL: <a href=\"https://github.com/yuvarajvodiboina/SoundBaton\">https://github.com/yuvarajvodiboina/SoundBaton</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006404\">https://news.ycombinator.com/item?id=51006404</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T13:32:30+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Archetyp dark web marketplace admin gets nine years in prison",
     "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
     "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
@@ -86,14 +62,6 @@
     "published": "2026-12-22T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "Show HN: Bare-metal macOS 27.3 on OPPO Pad Mini (Snapdragon 8 Gen 5)",
-    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "summary": "<p>Article URL: <a href=\"https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\">https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005222\">https://news.ycombinator.com/item?id=51005222</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T11:43:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -168,14 +136,6 @@
     "section": "homelab"
   },
   {
-    "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
-    "link": "https://sovereignops.ca/safety-benchmark",
-    "summary": "<p>Article URL: <a href=\"https://sovereignops.ca/safety-benchmark\">https://sovereignops.ca/safety-benchmark</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50992898\">https://news.ycombinator.com/item?id=50992898</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-21T16:30:51+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "LastPass warns of new phishing attacks targeting master passwords",
     "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
     "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
@@ -200,22 +160,6 @@
     "section": "security"
   },
   {
-    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-    "link": "https://github.com/NoyceDev/noyce",
-    "summary": "<p>Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start.<p>Built it by directing coding agents because once I got my hands on 3 different providers all I wanted was one app to use them with all their features like browser control and remote sessions, especially since Antigravity lacked it. So you can imagine me learning they have added it a month into the build. This caused Noyce to go beyond and add more features like spawning workers to work on different features from different providers as well as a proper remote control via phone and integrations on Linear, Jira and other platforms. What I really like about this app is that there is no telemetry and like completely local first if you want it, of course to give some features I had to implement some account system but even with that Noyce keeps minimal info and never your chats!<p>It's a Rust app with Electron for desktop and React for web, the Android app is a Capacitor wrapped PWA with native part for widgets. I built it in 8 weeks and a lot of it was dogfooded, developed on itself or at least a version of it.<p>There are still some kinks including the fact the installers aren't signed, macOS builds aren't notarized so it gives a scary warning and iOS doesn't have a native app but I think it's really useful for people who develop using multiple providers and it's a good way to keep everything in one place.<p>If you try it I'd like to know whether this helped your flow or if you have felt need for something like this<p>Site and downloads: <a href=\"https://noyce.dev\" rel=\"nofollow\">https://noyce.dev</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989640\">https://news.ycombinator.com/item?id=50989640</a></p>\n<p>Points: 8</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-21T12:26:22+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "The Open Source Firewall \u2013 IPFire",
-    "link": "https://www.ipfire.org/",
-    "summary": "<p>Article URL: <a href=\"https://www.ipfire.org/\">https://www.ipfire.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50987583\">https://news.ycombinator.com/item?id=50987583</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-21T08:26:47+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "How Cybercrime Became 2026\u2019s Business of the Year",
     "link": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
     "summary": "Organized cybercrime scaled like a business in 2026. See how AI, specialization, and social engineering fueled attacks\u2014and what defenders can do to slow them.",
@@ -232,67 +176,11 @@
     "section": "security"
   },
   {
-    "title": "The Fastest Inkling 2 Mini on a DGX Spark",
-    "link": "https://twitter.com/itsjeffyang/status/2130698850507882792",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/itsjeffyang/status/2130698850507882792\">https://twitter.com/itsjeffyang/status/2130698850507882792</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50985527\">https://news.ycombinator.com/item?id=50985527</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-21T04:13:34+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Native macOS on another Android tablet: Oppo pad mini",
-    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "summary": "<p>Article URL: <a href=\"https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\">https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50985445\">https://news.ycombinator.com/item?id=50985445</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-21T04:02:15+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "TP-Link Systems Inc. is Now Arqorem",
     "link": "https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/",
     "summary": "<p>TP-Link Systems Inc. is now Arqorem but it still seems to be keeping the TP-Link brand for home WiFi systems</p>\n<p>The post <a href=\"https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/\">TP-Link Systems Inc. is Now Arqorem</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-21T03:43:45+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: A physics-based mini me you can throw around my website",
-    "link": "https://mapuchu.com/",
-    "summary": "<p>Article URL: <a href=\"https://mapuchu.com/\">https://mapuchu.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974250\">https://news.ycombinator.com/item?id=50974250</a></p>\n<p>Points: 1</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-20T07:15:41+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "ColdMac \u2013 a 2011 Mac Mini serving graphs of its temps in a cold outdoor shed",
-    "link": "http://coldmac.macfixer.com",
-    "summary": "<p>Article URL: <a href=\"http://coldmac.macfixer.com\">http://coldmac.macfixer.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971912\">https://news.ycombinator.com/item?id=50971912</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-20T00:17:35+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "The Ultimate Oldschool PC Font Pack",
-    "link": "https://int10h.org/oldschool-pc-fonts/fontlist/",
-    "summary": "<p>Article URL: <a href=\"https://int10h.org/oldschool-pc-fonts/fontlist/\">https://int10h.org/oldschool-pc-fonts/fontlist/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971552\">https://news.ycombinator.com/item?id=50971552</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-19T23:37:12+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
-    "link": "https://py-code.org/blog/python-library-adoption-pypi/",
-    "summary": "<p>Article URL: <a href=\"https://py-code.org/blog/python-library-adoption-pypi/\">https://py-code.org/blog/python-library-adoption-pypi/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969244\">https://news.ycombinator.com/item?id=50969244</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-19T19:46:29+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Inkling 2 Mini Base, a Looped Transformer",
-    "link": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
-    "summary": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html\">https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965137\">https://news.ycombinator.com/item?id=50965137</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-19T14:12:21+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -448,14 +336,6 @@
     "section": "security"
   },
   {
-    "title": "Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series",
-    "link": "https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/",
-    "summary": "<p>Kioxia is bringing PCIe Gen5 and QLC to its DRAM-less value line of NVMe SSDs, the Kioxia EG8 family in 2027</p>\n<p>The post <a href=\"https://www.servethehome.com/kioxia-brings-pcie-5-0-and-qlc-to-value-client-ssds-with-eg8-series/\">Kioxia Brings PCIe 5.0 and QLC to Value Client SSDs with EG8 Series</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-17T02:58:12+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
     "title": "Inside the Lorem Ipsum Loader",
     "link": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
     "summary": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
@@ -598,13 +478,5 @@
     "published": "2026-12-09T13:02:48+00:00",
     "category": "Networking / Ubiquiti",
     "section": "homelab"
-  },
-  {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-    "published": "2026-12-09T00:42:14+00:00",
-    "category": "Investigative / Krebs",
-    "section": "security"
   }
 ]
