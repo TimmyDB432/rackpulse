@@ -1,18 +1,10 @@
 [
   {
-    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029934\">https://news.ycombinator.com/item?id=51029934</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T22:29:53+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Intellect-5-mini: Automating Pretraining Research",
-    "link": "https://www.primeintellect.ai/pretraining",
-    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029773\">https://news.ycombinator.com/item?id=51029773</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T22:18:34+00:00",
-    "category": "HN Community",
+    "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
+    "link": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
+    "summary": "<p>We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory</p>\n<p>The post <a href=\"https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/\">ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-24T04:16:23+00:00",
+    "category": "Servers & Storage",
     "section": "homelab"
   },
   {
@@ -48,14 +40,6 @@
     "section": "security"
   },
   {
-    "title": "Show HN: Mini-RL \u2013 Build an LLM reinforcement learning system from scratch",
-    "link": "https://github.com/shenli/mini-rl",
-    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-rl\">https://github.com/shenli/mini-rl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025981\">https://news.ycombinator.com/item?id=51025981</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T17:20:39+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "UniFi Network Application 11.1.67",
     "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-67/a0eee249-cb43-4889-94b4-50691b4cc06e",
     "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.67 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved application stability.</p></li><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
@@ -72,36 +56,12 @@
     "section": "security"
   },
   {
-    "title": "OpenScan Mini - 3D scanning with photogrammetry",
-    "link": "https://openscan.eu/pages/openscan-mini",
-    "summary": "<p>Article URL: <a href=\"https://openscan.eu/pages/openscan-mini\">https://openscan.eu/pages/openscan-mini</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023898\">https://news.ycombinator.com/item?id=51023898</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-23T14:54:36+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Phase \u2013 open-source voice and computer use for PC over MCP",
-    "link": "https://github.com/twayst0/phase",
-    "summary": "<p>Article URL: <a href=\"https://github.com/twayst0/phase\">https://github.com/twayst0/phase</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023613\">https://news.ycombinator.com/item?id=51023613</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T14:34:24+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Game marketplace itch.io discloses data breach affecting early users",
     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
     "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
     "published": "2026-12-23T13:54:39+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "MCP-Seatbelt: Zero-dependency stdio firewall and loop breaker for MCP agents",
-    "link": "https://github.com/qijiepan/mcp-seatbelt",
-    "summary": "<p>Article URL: <a href=\"https://github.com/qijiepan/mcp-seatbelt\">https://github.com/qijiepan/mcp-seatbelt</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022295\">https://news.ycombinator.com/item?id=51022295</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-23T12:44:46+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -144,22 +104,6 @@
     "section": "homelab"
   },
   {
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "summary": "<p>Article URL: <a href=\"https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/\">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016956\">https://news.ycombinator.com/item?id=51016956</a></p>\n<p>Points: 7</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-23T01:25:08+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "AI as the New PC",
-    "link": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
-    "summary": "<p>Article URL: <a href=\"https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/\">https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016112\">https://news.ycombinator.com/item?id=51016112</a></p>\n<p>Points: 4</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-23T00:03:03+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
@@ -184,14 +128,6 @@
     "section": "security"
   },
   {
-    "title": "INTELLECT-5-mini: Automating Pretraining Research",
-    "link": "https://www.primeintellect.ai/pretraining",
-    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012866\">https://news.ycombinator.com/item?id=51012866</a></p>\n<p>Points: 17</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T20:29:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "German police investigate teen behind AI-built Prime Market drug platform",
     "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
@@ -206,14 +142,6 @@
     "published": "2026-12-22T18:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Show HN: InfiniteGPU: Run a single big LLM across multiple consumer PC",
-    "link": "https://www.infinite-gpu.scalerize.fr/",
-    "summary": "<p>Article URL: <a href=\"https://www.infinite-gpu.scalerize.fr/\">https://www.infinite-gpu.scalerize.fr/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51009709\">https://news.ycombinator.com/item?id=51009709</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T17:06:24+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -232,22 +160,6 @@
     "section": "security"
   },
   {
-    "title": "Show HN: Hardalion Nexus MCP \u2013 Shadow/Live Mode Firewall for Stdio MCP Servers",
-    "link": "https://github.com/Hardalion/nexus-mcp",
-    "summary": "<p>Article URL: <a href=\"https://github.com/Hardalion/nexus-mcp\">https://github.com/Hardalion/nexus-mcp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51007194\">https://news.ycombinator.com/item?id=51007194</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T14:27:56+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: SoundBaton \u2013 AirPods auto-switching between a Mac and a Windows PC",
-    "link": "https://github.com/yuvarajvodiboina/SoundBaton",
-    "summary": "<p>Article URL: <a href=\"https://github.com/yuvarajvodiboina/SoundBaton\">https://github.com/yuvarajvodiboina/SoundBaton</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006404\">https://news.ycombinator.com/item?id=51006404</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T13:32:30+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Archetyp dark web marketplace admin gets nine years in prison",
     "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
     "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
@@ -262,14 +174,6 @@
     "published": "2026-12-22T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "Show HN: Bare-metal macOS 27.3 on OPPO Pad Mini (Snapdragon 8 Gen 5)",
-    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "summary": "<p>Article URL: <a href=\"https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\">https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005222\">https://news.ycombinator.com/item?id=51005222</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-22T11:43:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring",
@@ -293,22 +197,6 @@
     "summary": "<p>In one of the most eye-opening pieces we have been working on, we got to take the ASUS RS720A-E14B-R32U for a spin. ASUS&#8217; strategy with the AMD EPYC 9006 &#8220;Venice&#8221; series has been to focus on the SP8 socket first because for many organizations, the power requirements of the larger SP7 CPUs will be too [&#8230;]</p>\n<p>The post <a href=\"https://www.servethehome.com/our-first-look-at-amd-eypc-9006-venice-in-sp8-with-the-asus-rs720a-e14b-r32u/\">Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-21T16:39:37+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
-    "link": "https://sovereignops.ca/safety-benchmark",
-    "summary": "<p>Article URL: <a href=\"https://sovereignops.ca/safety-benchmark\">https://sovereignops.ca/safety-benchmark</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50992898\">https://news.ycombinator.com/item?id=50992898</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-21T16:30:51+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
-    "link": "https://github.com/NoyceDev/noyce",
-    "summary": "<p>Hi HN, Noyce is an open-source Apache-2.0 app for Windows, macOS and Linux that allows you to consolidate your multiple agents under one roof so they can continue each other's chat, including automatic switch once a limit is reached and the best part is that it needs no account to start.<p>Built it by directing coding agents because once I got my hands on 3 different providers all I wanted was one app to use them with all their features like browser control and remote sessions, especially since Antigravity lacked it. So you can imagine me learning they have added it a month into the build. This caused Noyce to go beyond and add more features like spawning workers to work on different features from different providers as well as a proper remote control via phone and integrations on Linear, Jira and other platforms. What I really like about this app is that there is no telemetry and like completely local first if you want it, of course to give some features I had to implement some account system but even with that Noyce keeps minimal info and never your chats!<p>It's a Rust app with Electron for desktop and React for web, the Android app is a Capacitor wrapped PWA with native part for widgets. I built it in 8 weeks and a lot of it was dogfooded, developed on itself or at least a version of it.<p>There are still some kinks including the fact the installers aren't signed, macOS builds aren't notarized so it gives a scary warning and iOS doesn't have a native app but I think it's really useful for people who develop using multiple providers and it's a good way to keep everything in one place.<p>If you try it I'd like to know whether this helped your flow or if you have felt need for something like this<p>Site and downloads: <a href=\"https://noyce.dev\" rel=\"nofollow\">https://noyce.dev</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989640\">https://news.ycombinator.com/item?id=50989640</a></p>\n<p>Points: 8</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-21T12:26:22+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -366,14 +254,6 @@
     "published": "2026-12-18T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "Ubiquiti UniFi Remote KVM Launched",
-    "link": "https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/",
-    "summary": "<p>The new Ubiquiti UniFi Remote KVM is launched with a premium design and a premium price tag in what will be a popular design</p>\n<p>The post <a href=\"https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/\">Ubiquiti UniFi Remote KVM Launched</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-18T04:35:22+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
@@ -590,13 +470,5 @@
     "published": "2026-12-11T13:07:34+00:00",
     "category": "Investigative / Krebs",
     "section": "security"
-  },
-  {
-    "title": "Can we improve macOS System Settings?",
-    "link": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
-    "summary": "<p>I detest every visit to System Settings in modern macOS.</p>\n<figure class=\"insert-image\"><img alt=\"macOS System Settings\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/macos-system-settings.png\" width=\"700\" />\n</figure>\n\n<p>The <a href=\"https://www.macstories.net/stories/the-ios-ification-of-apples-ecosystem/\">iOS-ification of macOS</a> started over a decade ago, but System Settings (the iOS-ified version of the pre-Ventura System Preferences) is my candidate for the worst UI regression.</p>\n<p>After seeing <a href=\"https://x.com/geerlingguy/status/2128990448374985035\">Mr. Macintosh's post declaring the old System Preferences 'perfect'</a>, I thought I'd elaborate on why I agree.</p>\n<figure class=\"insert-image\"><img alt=\"macOS System Preferences pre-Ventura\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/system-preferences-mac.jpg\" width=\"700\" />\n</figure>\n\n<p><em>Picture above from <a href=\"https://nektony.com/how-to/change-mac-settings\">nektony.com</a>.</em></p>\n<p>Was it <em>perfect</em>? No. Especially once the app started blending categories together like its last incarnation, pictured above. But it was still a familiar and welcome part of the Mac OS X user experience. It was clear in its purpose and easy for a desktop user to navigate by search or by sight.</p>",
-    "published": "2026-12-10T02:39:00+00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
   }
 ]
