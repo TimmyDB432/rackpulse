@@ -1,5 +1,29 @@
 [
   {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "published": "2026-12-24T13:02:50+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+    "published": "2026-12-24T10:50:25+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "published": "2026-12-24T09:49:51+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
     "link": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
     "summary": "<p>We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory</p>\n<p>The post <a href=\"https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/\">ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
@@ -53,6 +77,14 @@
     "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
     "published": "2026-12-23T15:00:10+00:00",
     "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+    "link": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+    "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
+    "published": "2026-12-23T14:00:00+00:00",
+    "category": "Threat Intel / Huntress",
     "section": "security"
   },
   {
@@ -141,30 +173,6 @@
     "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant\u2019s attack into fleet-wide protection.",
     "published": "2026-12-22T18:00:00+00:00",
     "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-    "published": "2026-12-22T16:32:08+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-    "published": "2026-12-22T15:36:47+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Archetyp dark web marketplace admin gets nine years in prison",
-    "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-    "published": "2026-12-22T12:17:34+00:00",
-    "category": "Security News",
     "section": "security"
   },
   {
@@ -454,14 +462,6 @@
     "published": "2026-12-11T15:00:00+00:00",
     "category": "Homelab & Pi",
     "section": "homelab"
-  },
-  {
-    "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
-    "link": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
-    "summary": "Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need.",
-    "published": "2026-12-11T14:00:00+00:00",
-    "category": "Threat Intel / Huntress",
-    "section": "security"
   },
   {
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
