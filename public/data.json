@@ -1,5 +1,13 @@
 [
   {
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "published": "2026-12-25T15:21:32+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
@@ -166,14 +174,6 @@
     "published": "2026-12-23T04:00:52+00:00",
     "category": "Servers & Storage",
     "section": "homelab"
-  },
-  {
-    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-    "published": "2026-12-22T22:32:06+00:00",
-    "category": "Security News",
-    "section": "security"
   },
   {
     "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
@@ -454,21 +454,5 @@
     "published": "2026-12-14T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
-    "link": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
-    "summary": "<p>I bought a <a href=\"https://link.amazon/B084Mewqt\">NanoVNA-H4</a> for RF antenna and cable testing in 2024, but I only used it occasionally\u2014mostly because the UI felt like it was designed in the 90s, and required deep knowledge of ham radio arts just to find the chart or measurement I was looking for.</p>\n<figure class=\"insert-image\"><img alt=\"NanoVNA running its original UI\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/nanovna-original-ui.jpeg\" width=\"700\" />\n</figure>\n\n<p>The NanoVNA has useful tools like <a href=\"https://en.wikipedia.org/wiki/Smith_chart\">Smith</a> charts and <a href=\"https://www.arrl.org/files/file/Technology/tis/info/pdf/q1106037.pdf\">SWR</a> for antenna tuning, a cable length tester (using Time Domain Reflectometry, or TDR), and more\u2014but even switching modes and calibrating the thing was disastrously confusing (at least for me).</p>",
-    "published": "2026-12-11T21:10:00+00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
-  },
-  {
-    "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
-    "link": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
-    "summary": "<figure class=\"insert-image\"><img alt=\"Dragon Labs CR-8\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/dragon-labs-cr8-hero.jpg\" width=\"700\" />\n</figure>\n\n<p>This is the Dragon Labs CR-8. It's a receive-only 8-channel SDR designed for coherent phase-aligned reception, meaning you can use it for RF direction finding (wayfinding), diversity reception, and other interesting RF experiments.</p>\n<p>The <a href=\"https://www.crowdsupply.com/dragon-labs/cr-8\">CR-8 is on Crowd Supply</a> right now for $650 (crowdfunding caveats apply), and Dragon Labs sent a board to me a few months ago for testing.</p>\n<p>But quick aside: if you're new to the world of SDR (Software Defined Radio), start with an RTL-SDR. A good starter kit with <em>one</em> radio is <a href=\"https://link.amazon/B05VNgmba\">$50 on Amazon</a>, and if you grow tired of the hobby, you won't have buyer's remorse (especially since the things are so darn useful!).</p>",
-    "published": "2026-12-11T15:00:00+00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
   }
 ]
