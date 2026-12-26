@@ -1,11 +1,51 @@
 [
   {
+    "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+    "link": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+    "summary": "<p>Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox</p>\n<p>The post <a href=\"https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/\">STH Weekly Newsletters You Want to Subscribe in Q4 2026</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-26T04:17:51+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Building a Private AI Homelab",
+    "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-25T19:46:29+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "published": "2026-12-25T15:21:32+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: HighClaws \u2013 sandboxes for Hermes agents, on Proxmox, rent out",
+    "link": "https://highclaws.com/",
+    "summary": "<p>Article URL: <a href=\"https://highclaws.com/\">https://highclaws.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048594\">https://news.ycombinator.com/item?id=51048594</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:57:08+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Ephem \u2013 Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "link": "https://github.com/ZainYoussef/Ephem",
+    "summary": "<p>Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048426\">https://news.ycombinator.com/item?id=51048426</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:30:14+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "I wanted Git push homelab main. Now I just text my agent",
+    "link": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
+    "summary": "<p>Article URL: <a href=\"https://dylanswartz.com/blog/heroku-is-not-the-vibe/\">https://dylanswartz.com/blog/heroku-is-not-the-vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043047\">https://news.ycombinator.com/item?id=51043047</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-24T21:32:47+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -64,11 +104,43 @@
     "section": "security"
   },
   {
+    "title": "Running Linux on the Apple M6 Mac Mini Is Surprisingly Successful",
+    "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "summary": "<p>Article URL: <a href=\"https://www.phoronix.com/review/apple-m6-mac-mini-linux\">https://www.phoronix.com/review/apple-m6-mac-mini-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033118\">https://news.ycombinator.com/item?id=51033118</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-24T04:19:28+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
     "link": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
     "summary": "<p>We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory</p>\n<p>The post <a href=\"https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/\">ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-24T04:16:23+00:00",
     "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029934\">https://news.ycombinator.com/item?id=51029934</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T22:29:53+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Intellect-5-mini: Automating Pretraining Research",
+    "link": "https://www.primeintellect.ai/pretraining",
+    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029773\">https://news.ycombinator.com/item?id=51029773</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T22:18:34+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Squelch \u2013 Open-source side-channel firewall for macOS mic and webcam",
+    "link": "https://ripka.tech/en/squelch",
+    "summary": "<p>Article URL: <a href=\"https://ripka.tech/en/squelch\">https://ripka.tech/en/squelch</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029173\">https://news.ycombinator.com/item?id=51029173</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-23T21:32:38+00:00",
+    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -104,6 +176,14 @@
     "section": "security"
   },
   {
+    "title": "Show HN: Mini-RL \u2013 Build an LLM reinforcement learning system from scratch",
+    "link": "https://github.com/shenli/mini-rl",
+    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-rl\">https://github.com/shenli/mini-rl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025981\">https://news.ycombinator.com/item?id=51025981</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T17:20:39+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "UniFi Network Application 11.1.67",
     "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-67/a0eee249-cb43-4889-94b4-50691b4cc06e",
     "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.67 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved application stability.</p></li><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
@@ -120,6 +200,22 @@
     "section": "security"
   },
   {
+    "title": "OpenScan Mini - 3D scanning with photogrammetry",
+    "link": "https://openscan.eu/pages/openscan-mini",
+    "summary": "<p>Article URL: <a href=\"https://openscan.eu/pages/openscan-mini\">https://openscan.eu/pages/openscan-mini</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023898\">https://news.ycombinator.com/item?id=51023898</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-23T14:54:36+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Phase \u2013 open-source voice and computer use for PC over MCP",
+    "link": "https://github.com/twayst0/phase",
+    "summary": "<p>Article URL: <a href=\"https://github.com/twayst0/phase\">https://github.com/twayst0/phase</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023613\">https://news.ycombinator.com/item?id=51023613</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T14:34:24+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
     "link": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
     "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
@@ -134,6 +230,14 @@
     "published": "2026-12-23T13:54:39+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "MCP-Seatbelt: Zero-dependency stdio firewall and loop breaker for MCP agents",
+    "link": "https://github.com/qijiepan/mcp-seatbelt",
+    "summary": "<p>Article URL: <a href=\"https://github.com/qijiepan/mcp-seatbelt\">https://github.com/qijiepan/mcp-seatbelt</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022295\">https://news.ycombinator.com/item?id=51022295</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-23T12:44:46+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -176,12 +280,36 @@
     "section": "homelab"
   },
   {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "summary": "<p>Article URL: <a href=\"https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/\">https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016956\">https://news.ycombinator.com/item?id=51016956</a></p>\n<p>Points: 7</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-23T01:25:08+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "AI as the New PC",
+    "link": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
+    "summary": "<p>Article URL: <a href=\"https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/\">https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016112\">https://news.ycombinator.com/item?id=51016112</a></p>\n<p>Points: 4</p>\n<p># Comments: 3</p>",
+    "published": "2026-12-23T00:03:03+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
     "link": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
     "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for.",
     "published": "2026-12-22T21:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
+  },
+  {
+    "title": "INTELLECT-5-mini: Automating Pretraining Research",
+    "link": "https://www.primeintellect.ai/pretraining",
+    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012866\">https://news.ycombinator.com/item?id=51012866</a></p>\n<p>Points: 18</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-22T20:29:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Adversary Infrastructure New Huntress ITDR Feature",
@@ -244,14 +372,6 @@
     "link": "https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/",
     "summary": "<p>TP-Link Systems Inc. is now Arqorem but it still seems to be keeping the TP-Link brand for home WiFi systems</p>\n<p>The post <a href=\"https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/\">TP-Link Systems Inc. is Now Arqorem</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-21T03:43:45+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
-    "link": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
-    "summary": "<p>The Dynatron A49 is a 4U cooler for AMD&#8217;s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 [&#8230;]</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/\">Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-19T13:07:48+00:00",
     "category": "Servers & Storage",
     "section": "homelab"
   },
