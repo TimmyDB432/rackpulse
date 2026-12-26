@@ -1,10 +1,98 @@
 [
   {
+    "title": "Vantage \u2013 Open-source homelab monitoring with hardware-shaped dashboards",
+    "link": "https://github.com/levi-xy/vantage",
+    "summary": "<p>Article URL: <a href=\"https://github.com/levi-xy/vantage\">https://github.com/levi-xy/vantage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066402\">https://news.ycombinator.com/item?id=51066402</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T20:42:58+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros",
+    "link": "https://chimcisaac.co/writing/inkling",
+    "summary": "<p>Article URL: <a href=\"https://chimcisaac.co/writing/inkling\">https://chimcisaac.co/writing/inkling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065073\">https://news.ycombinator.com/item?id=51065073</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T18:58:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 98</p>\n<p># Comments: 29</p>",
+    "published": "2026-12-26T17:35:31+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063549\">https://news.ycombinator.com/item?id=51063549</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T17:03:18+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an\u00a0ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "published": "2026-12-26T16:49:38+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
+    "link": "https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/",
+    "summary": "<p>Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals</p>\n<p>The post <a href=\"https://www.servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look/\">Dell Pro 7 Rechargeable Compact Keyboard &#038; Mouse Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-26T15:34:48+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+    "published": "2026-12-26T15:32:34+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Infinite PC \u2013 run old OS on the browser (WinX, OS/2, Solaris, etc.)",
+    "link": "https://infinitepc.org",
+    "summary": "<p>Article URL: <a href=\"https://infinitepc.org\">https://infinitepc.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061649\">https://news.ycombinator.com/item?id=51061649</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-26T14:51:04+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+    "published": "2026-12-26T14:31:40+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Show HN: Twohand \u2013 Switch and snap macOS windows with the trackpad",
+    "link": "https://github.com/pa/twohand",
+    "summary": "<p>Article URL: <a href=\"https://github.com/pa/twohand\">https://github.com/pa/twohand</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058208\">https://news.ycombinator.com/item?id=51058208</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T06:53:44+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
     "link": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
     "summary": "<p>Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox</p>\n<p>The post <a href=\"https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/\">STH Weekly Newsletters You Want to Subscribe in Q4 2026</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-26T04:17:51+00:00",
     "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Building a Private AI Homelab",
+    "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 61</p>\n<p># Comments: 21</p>",
+    "published": "2026-12-25T19:46:29+00:00",
+    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -14,6 +102,30 @@
     "published": "2026-12-25T15:21:32+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: HighClaws \u2013 sandboxes for Hermes agents, on Proxmox, rent out",
+    "link": "https://highclaws.com/",
+    "summary": "<p>Article URL: <a href=\"https://highclaws.com/\">https://highclaws.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048594\">https://news.ycombinator.com/item?id=51048594</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:57:08+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Ephem \u2013 Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "link": "https://github.com/ZainYoussef/Ephem",
+    "summary": "<p>Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048426\">https://news.ycombinator.com/item?id=51048426</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:30:14+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "I wanted Git push homelab main. Now I just text my agent",
+    "link": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
+    "summary": "<p>Article URL: <a href=\"https://dylanswartz.com/blog/heroku-is-not-the-vibe/\">https://dylanswartz.com/blog/heroku-is-not-the-vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043047\">https://news.ycombinator.com/item?id=51043047</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-24T21:32:47+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -72,11 +184,43 @@
     "section": "security"
   },
   {
+    "title": "Running Linux on the Apple M6 Mac Mini Is Surprisingly Successful",
+    "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "summary": "<p>Article URL: <a href=\"https://www.phoronix.com/review/apple-m6-mac-mini-linux\">https://www.phoronix.com/review/apple-m6-mac-mini-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033118\">https://news.ycombinator.com/item?id=51033118</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-24T04:19:28+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
     "link": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
     "summary": "<p>We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory</p>\n<p>The post <a href=\"https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/\">ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-24T04:16:23+00:00",
     "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029934\">https://news.ycombinator.com/item?id=51029934</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T22:29:53+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Intellect-5-mini: Automating Pretraining Research",
+    "link": "https://www.primeintellect.ai/pretraining",
+    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029773\">https://news.ycombinator.com/item?id=51029773</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T22:18:34+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Squelch \u2013 Open-source side-channel firewall for macOS mic and webcam",
+    "link": "https://ripka.tech/en/squelch",
+    "summary": "<p>Article URL: <a href=\"https://ripka.tech/en/squelch\">https://ripka.tech/en/squelch</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029173\">https://news.ycombinator.com/item?id=51029173</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-23T21:32:38+00:00",
+    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -110,6 +254,14 @@
     "published": "2026-12-23T17:40:49+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: Mini-RL \u2013 Build an LLM reinforcement learning system from scratch",
+    "link": "https://github.com/shenli/mini-rl",
+    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-rl\">https://github.com/shenli/mini-rl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025981\">https://news.ycombinator.com/item?id=51025981</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T17:20:39+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "UniFi Network Application 11.1.67",
@@ -149,30 +301,6 @@
     "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\" target=\"_blank\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.&nbsp;</p>\n</div>\n<div class=\"SCXW227576086 BCX8\">\n<div class=\"ListContainerWrapper SCXW227576086 BCX8\">\n<ul type=\"disc\">\n<li><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-125615\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-125615</u></a> Six Apart Movable Type OS Command Injection Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW227576086 BCX8\">\n<ul type=\"disc\">\n<li><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-144980\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-144980</u></a> Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW227576086 BCX8\">\n<ul type=\"disc\">\n<li><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-156441\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-156441</u></a> Quantum CatDV Server Missing Authentication for Critical Function Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW227576086 BCX8\">\n<ul type=\"disc\">\n<li><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-156442\" rel=\"noreferrer noopener\" target=\"_blank\"><u>CVE-2026-156442</u></a> Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability&nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;</p>\n<p><a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\" target=\"_blank\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&nbsp;</p>\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\" target=\"_blank\"><u>specified criteria</u></a>.&nbsp;</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW227576086 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;</p>\n</div>\n</div>",
     "published": "2026-12-23T12:00:00+00:00",
     "category": "Advisories / CISA",
-    "section": "security"
-  },
-  {
-    "title": "Financial services giant Voya discloses data breach affecting advisors",
-    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-    "summary": "American\u00a0financial services company\u00a0Voya Financial disclosed a data breach after attackers breached its online portals and stole the\u00a0personal information of thousands of\u00a0financial advisors. [...]",
-    "published": "2026-12-23T10:40:05+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-    "published": "2026-12-23T09:34:17+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-    "published": "2026-12-23T08:30:49+00:00",
-    "category": "Security News",
     "section": "security"
   },
   {
@@ -246,14 +374,6 @@
     "published": "2026-12-21T08:00:00+00:00",
     "category": "Threat Intel / Huntress",
     "section": "security"
-  },
-  {
-    "title": "TP-Link Systems Inc. is Now Arqorem",
-    "link": "https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/",
-    "summary": "<p>TP-Link Systems Inc. is now Arqorem but it still seems to be keeping the TP-Link brand for home WiFi systems</p>\n<p>The post <a href=\"https://www.servethehome.com/tp-link-systems-inc-is-now-arqorem/\">TP-Link Systems Inc. is Now Arqorem</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-21T03:43:45+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
