@@ -1,8 +1,16 @@
 [
   {
+    "title": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
+    "link": "https://reverhost.com/",
+    "summary": "<p>Article URL: <a href=\"https://reverhost.com/\">https://reverhost.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070414\">https://news.ycombinator.com/item?id=51070414</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-27T04:39:41+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Vantage \u2013 Open-source homelab monitoring with hardware-shaped dashboards",
     "link": "https://github.com/levi-xy/vantage",
-    "summary": "<p>Article URL: <a href=\"https://github.com/levi-xy/vantage\">https://github.com/levi-xy/vantage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066402\">https://news.ycombinator.com/item?id=51066402</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://github.com/levi-xy/vantage\">https://github.com/levi-xy/vantage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066402\">https://news.ycombinator.com/item?id=51066402</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
     "published": "2026-12-26T20:42:58+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -10,7 +18,7 @@
   {
     "title": "Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros",
     "link": "https://chimcisaac.co/writing/inkling",
-    "summary": "<p>Article URL: <a href=\"https://chimcisaac.co/writing/inkling\">https://chimcisaac.co/writing/inkling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065073\">https://news.ycombinator.com/item?id=51065073</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+    "summary": "<p>Article URL: <a href=\"https://chimcisaac.co/writing/inkling\">https://chimcisaac.co/writing/inkling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065073\">https://news.ycombinator.com/item?id=51065073</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
     "published": "2026-12-26T18:58:00+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -18,7 +26,7 @@
   {
     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
     "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 98</p>\n<p># Comments: 29</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 167</p>\n<p># Comments: 77</p>",
     "published": "2026-12-26T17:35:31+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -58,7 +66,7 @@
   {
     "title": "Infinite PC \u2013 run old OS on the browser (WinX, OS/2, Solaris, etc.)",
     "link": "https://infinitepc.org",
-    "summary": "<p>Article URL: <a href=\"https://infinitepc.org\">https://infinitepc.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061649\">https://news.ycombinator.com/item?id=51061649</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
+    "summary": "<p>Article URL: <a href=\"https://infinitepc.org\">https://infinitepc.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061649\">https://news.ycombinator.com/item?id=51061649</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
     "published": "2026-12-26T14:51:04+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -90,7 +98,7 @@
   {
     "title": "Building a Private AI Homelab",
     "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 61</p>\n<p># Comments: 21</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 62</p>\n<p># Comments: 21</p>",
     "published": "2026-12-25T19:46:29+00:00",
     "category": "HN Community",
     "section": "homelab"
@@ -254,14 +262,6 @@
     "published": "2026-12-23T17:40:49+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: Mini-RL \u2013 Build an LLM reinforcement learning system from scratch",
-    "link": "https://github.com/shenli/mini-rl",
-    "summary": "<p>Article URL: <a href=\"https://github.com/shenli/mini-rl\">https://github.com/shenli/mini-rl</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025981\">https://news.ycombinator.com/item?id=51025981</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T17:20:39+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "UniFi Network Application 11.1.67",
