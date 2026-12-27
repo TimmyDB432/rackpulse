@@ -1,43 +1,19 @@
 [
   {
-    "title": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
-    "link": "https://reverhost.com/",
-    "summary": "<p>Article URL: <a href=\"https://reverhost.com/\">https://reverhost.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070414\">https://news.ycombinator.com/item?id=51070414</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-27T04:39:41+00:00",
-    "category": "HN Community",
-    "section": "homelab"
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "published": "2026-12-27T16:40:59+00:00",
+    "category": "Security News",
+    "section": "security"
   },
   {
-    "title": "Vantage \u2013 Open-source homelab monitoring with hardware-shaped dashboards",
-    "link": "https://github.com/levi-xy/vantage",
-    "summary": "<p>Article URL: <a href=\"https://github.com/levi-xy/vantage\">https://github.com/levi-xy/vantage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066402\">https://news.ycombinator.com/item?id=51066402</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-26T20:42:58+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros",
-    "link": "https://chimcisaac.co/writing/inkling",
-    "summary": "<p>Article URL: <a href=\"https://chimcisaac.co/writing/inkling\">https://chimcisaac.co/writing/inkling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065073\">https://news.ycombinator.com/item?id=51065073</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-26T18:58:00+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 207</p>\n<p># Comments: 86</p>",
-    "published": "2026-12-26T17:35:31+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063549\">https://news.ycombinator.com/item?id=51063549</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-26T17:03:18+00:00",
-    "category": "HN Community",
-    "section": "homelab"
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "published": "2026-12-27T15:37:46+00:00",
+    "category": "Security News",
+    "section": "security"
   },
   {
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -64,28 +40,12 @@
     "section": "security"
   },
   {
-    "title": "Infinite PC \u2013 run old OS on the browser (WinX, OS/2, Solaris, etc.)",
-    "link": "https://infinitepc.org",
-    "summary": "<p>Article URL: <a href=\"https://infinitepc.org\">https://infinitepc.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061649\">https://news.ycombinator.com/item?id=51061649</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-26T14:51:04+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
     "published": "2026-12-26T14:31:40+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: Twohand \u2013 Switch and snap macOS windows with the trackpad",
-    "link": "https://github.com/pa/twohand",
-    "summary": "<p>Article URL: <a href=\"https://github.com/pa/twohand\">https://github.com/pa/twohand</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058208\">https://news.ycombinator.com/item?id=51058208</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-26T06:53:44+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
@@ -96,44 +56,12 @@
     "section": "homelab"
   },
   {
-    "title": "Building a Private AI Homelab",
-    "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 62</p>\n<p># Comments: 22</p>",
-    "published": "2026-12-25T19:46:29+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "published": "2026-12-25T15:21:32+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: HighClaws \u2013 sandboxes for Hermes agents, on Proxmox, rent out",
-    "link": "https://highclaws.com/",
-    "summary": "<p>Article URL: <a href=\"https://highclaws.com/\">https://highclaws.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048594\">https://news.ycombinator.com/item?id=51048594</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-25T11:57:08+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Show HN: Ephem \u2013 Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-    "link": "https://github.com/ZainYoussef/Ephem",
-    "summary": "<p>Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048426\">https://news.ycombinator.com/item?id=51048426</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-25T11:30:14+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "I wanted Git push homelab main. Now I just text my agent",
-    "link": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
-    "summary": "<p>Article URL: <a href=\"https://dylanswartz.com/blog/heroku-is-not-the-vibe/\">https://dylanswartz.com/blog/heroku-is-not-the-vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043047\">https://news.ycombinator.com/item?id=51043047</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-24T21:32:47+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -192,43 +120,11 @@
     "section": "security"
   },
   {
-    "title": "Running Linux on the Apple M6 Mac Mini Is Surprisingly Successful",
-    "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
-    "summary": "<p>Article URL: <a href=\"https://www.phoronix.com/review/apple-m6-mac-mini-linux\">https://www.phoronix.com/review/apple-m6-mac-mini-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033118\">https://news.ycombinator.com/item?id=51033118</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-24T04:19:28+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
     "link": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
     "summary": "<p>We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory</p>\n<p>The post <a href=\"https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/\">ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-24T04:16:23+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029934\">https://news.ycombinator.com/item?id=51029934</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T22:29:53+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Intellect-5-mini: Automating Pretraining Research",
-    "link": "https://www.primeintellect.ai/pretraining",
-    "summary": "<p>Article URL: <a href=\"https://www.primeintellect.ai/pretraining\">https://www.primeintellect.ai/pretraining</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029773\">https://news.ycombinator.com/item?id=51029773</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-23T22:18:34+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Squelch \u2013 Open-source side-channel firewall for macOS mic and webcam",
-    "link": "https://ripka.tech/en/squelch",
-    "summary": "<p>Article URL: <a href=\"https://ripka.tech/en/squelch\">https://ripka.tech/en/squelch</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029173\">https://news.ycombinator.com/item?id=51029173</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-23T21:32:38+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -272,27 +168,11 @@
     "section": "homelab"
   },
   {
-    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-    "published": "2026-12-23T15:00:10+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
     "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
     "link": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
     "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
     "published": "2026-12-23T14:00:00+00:00",
     "category": "Threat Intel / Huntress",
-    "section": "security"
-  },
-  {
-    "title": "Game marketplace itch.io discloses data breach affecting early users",
-    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-    "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-    "published": "2026-12-23T13:54:39+00:00",
-    "category": "Security News",
     "section": "security"
   },
   {
