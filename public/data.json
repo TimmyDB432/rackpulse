@@ -1,5 +1,37 @@
 [
   {
+    "title": "Unbricking a Fiio Echo Mini",
+    "link": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
+    "summary": "<p>Article URL: <a href=\"https://anarc.at/blog/2026-12-26-fiio-unbrick/\">https://anarc.at/blog/2026-12-26-fiio-unbrick/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079885\">https://news.ycombinator.com/item?id=51079885</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-28T00:32:13+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+    "link": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
+    "summary": "<p>Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors. The sizeable cooler is able to remove up to 600 Watts of heat, allowing it handle AMD's most powerful Venice processors</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/\">Dynatron J25 4U AMD SP7 Cooler Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+    "published": "2026-12-27T22:55:06+00:00",
+    "category": "Servers & Storage",
+    "section": "homelab"
+  },
+  {
+    "title": "Movie: 'Workshop in a Box' (The mini version, made from home-center materials)",
+    "link": "https://christopherschwarz.substack.com/p/movie-workshop-in-a-box",
+    "summary": "<p>Article URL: <a href=\"https://christopherschwarz.substack.com/p/movie-workshop-in-a-box\">https://christopherschwarz.substack.com/p/movie-workshop-in-a-box</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077439\">https://news.ycombinator.com/item?id=51077439</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-27T19:46:43+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "The latest Yoto Mini is my kid's favorite (and only) gadget",
+    "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+    "summary": "<p>Article URL: <a href=\"https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on\">https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077200\">https://news.ycombinator.com/item?id=51077200</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-27T19:22:35+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Vodafone data breach exposes banking details of some UK customers",
     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
     "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
@@ -8,12 +40,60 @@
     "section": "security"
   },
   {
+    "title": "Air Con: $1697 for an on/off switch (2024)",
+    "link": "https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/",
+    "summary": "<p>Article URL: <a href=\"https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/\">https://blog.hopefullyuseful.com/blog/advantage-air-ezone-tablet-diy-repair/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075093\">https://news.ycombinator.com/item?id=51075093</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-27T15:54:14+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Rogers warns of data breach impacting internet and TV customers",
     "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
     "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
     "published": "2026-12-27T15:37:46+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
+    "link": "https://reverhost.com/",
+    "summary": "<p>Article URL: <a href=\"https://reverhost.com/\">https://reverhost.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070414\">https://news.ycombinator.com/item?id=51070414</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-27T04:39:41+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Vantage \u2013 Open-source homelab monitoring with hardware-shaped dashboards",
+    "link": "https://github.com/levi-xy/vantage",
+    "summary": "<p>Article URL: <a href=\"https://github.com/levi-xy/vantage\">https://github.com/levi-xy/vantage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066402\">https://news.ycombinator.com/item?id=51066402</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T20:42:58+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros",
+    "link": "https://chimcisaac.co/writing/inkling",
+    "summary": "<p>Article URL: <a href=\"https://chimcisaac.co/writing/inkling\">https://chimcisaac.co/writing/inkling</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065073\">https://news.ycombinator.com/item?id=51065073</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T18:58:00+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 218</p>\n<p># Comments: 101</p>",
+    "published": "2026-12-26T17:35:31+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "summary": "<p>Article URL: <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\">https://thinkingmachines.ai/blog/taming-reward-seeking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063549\">https://news.ycombinator.com/item?id=51063549</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T17:03:18+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -40,12 +120,28 @@
     "section": "security"
   },
   {
+    "title": "Infinite PC \u2013 run old OS on the browser (WinX, OS/2, Solaris, etc.)",
+    "link": "https://infinitepc.org",
+    "summary": "<p>Article URL: <a href=\"https://infinitepc.org\">https://infinitepc.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061649\">https://news.ycombinator.com/item?id=51061649</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-26T14:51:04+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
     "published": "2026-12-26T14:31:40+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: Twohand \u2013 Switch and snap macOS windows with the trackpad",
+    "link": "https://github.com/pa/twohand",
+    "summary": "<p>Article URL: <a href=\"https://github.com/pa/twohand\">https://github.com/pa/twohand</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058208\">https://news.ycombinator.com/item?id=51058208</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-26T06:53:44+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
@@ -56,12 +152,44 @@
     "section": "homelab"
   },
   {
+    "title": "Building a Private AI Homelab",
+    "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "summary": "<p>Article URL: <a href=\"https://www.warman.life/blog/2026-12-25-private-ai-homelab/\">https://www.warman.life/blog/2026-12-25-private-ai-homelab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053076\">https://news.ycombinator.com/item?id=51053076</a></p>\n<p>Points: 63</p>\n<p># Comments: 22</p>",
+    "published": "2026-12-25T19:46:29+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "published": "2026-12-25T15:21:32+00:00",
     "category": "Security News",
     "section": "security"
+  },
+  {
+    "title": "Show HN: HighClaws \u2013 sandboxes for Hermes agents, on Proxmox, rent out",
+    "link": "https://highclaws.com/",
+    "summary": "<p>Article URL: <a href=\"https://highclaws.com/\">https://highclaws.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048594\">https://news.ycombinator.com/item?id=51048594</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:57:08+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "Show HN: Ephem \u2013 Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "link": "https://github.com/ZainYoussef/Ephem",
+    "summary": "<p>Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048426\">https://news.ycombinator.com/item?id=51048426</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-25T11:30:14+00:00",
+    "category": "HN Community",
+    "section": "homelab"
+  },
+  {
+    "title": "I wanted Git push homelab main. Now I just text my agent",
+    "link": "https://dylanswartz.com/blog/heroku-is-not-the-vibe/",
+    "summary": "<p>Article URL: <a href=\"https://dylanswartz.com/blog/heroku-is-not-the-vibe/\">https://dylanswartz.com/blog/heroku-is-not-the-vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043047\">https://news.ycombinator.com/item?id=51043047</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-24T21:32:47+00:00",
+    "category": "HN Community",
+    "section": "homelab"
   },
   {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -230,14 +358,6 @@
     "published": "2026-12-21T23:05:56+00:00",
     "category": "Investigative / Krebs",
     "section": "security"
-  },
-  {
-    "title": "Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U",
-    "link": "https://www.servethehome.com/our-first-look-at-amd-eypc-9006-venice-in-sp8-with-the-asus-rs720a-e14b-r32u/",
-    "summary": "<p>In one of the most eye-opening pieces we have been working on, we got to take the ASUS RS720A-E14B-R32U for a spin. ASUS&#8217; strategy with the AMD EPYC 9006 &#8220;Venice&#8221; series has been to focus on the SP8 socket first because for many organizations, the power requirements of the larger SP7 CPUs will be too [&#8230;]</p>\n<p>The post <a href=\"https://www.servethehome.com/our-first-look-at-amd-eypc-9006-venice-in-sp8-with-the-asus-rs720a-e14b-r32u/\">Our First Look at AMD EYPC 9006 Venice in SP8 with the ASUS RS720A-E14B-R32U</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
-    "published": "2026-12-21T16:39:37+00:00",
-    "category": "Servers & Storage",
-    "section": "homelab"
   },
   {
     "title": "How Cybercrime Became 2026\u2019s Business of the Year",
