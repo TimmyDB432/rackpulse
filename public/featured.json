@@ -4,69 +4,163 @@
     "name": "Minisforum MS-01",
     "specs": "Intel Core i9-13900H • Dual 10GbE SFP+ • 3x NVMe",
     "why": "Unbeatable density for clustered virtualization and 10G lab routing.",
-    "link": "https://link.amazon/B037Vj1dt"
+    "link": "https://link.amazon/B037Vj1dt",
+    "tier": "Performance",
+    "form_factor": "Mini-PC",
+    "idle_watts": "13-29W",
+    "nic_profile": "2x 10G SFP+ / 2x 2.5G",
+    "scenarios": [
+      "10g-cluster",
+      "rack-mountable"
+    ],
+    "best_for": "High-density Proxmox nodes, Kubernetes clusters, and fast SFP+ uplinks.",
+    "skip_if": "You only need 2.5GbE or want ultra-low single-digit idle draw."
   },
   {
     "slot": "Budget Docker Node",
     "name": "Beelink Mini S12 Pro",
     "specs": "Intel N100 • 12GB DDR4 • 500GB NVMe • 6W Idle",
     "why": "Whisper-quiet, low-power host for Pi-hole, Home Assistant, and containers.",
-    "link": "https://link.amazon/B06AJDW5y"
+    "link": "https://link.amazon/B06AJDW5y",
+    "tier": "Budget",
+    "form_factor": "Mini-PC",
+    "idle_watts": "6-10W",
+    "nic_profile": "1x 1G",
+    "scenarios": [
+      "low-watt-24-7"
+    ],
+    "best_for": "Always-on DNS, Home Assistant, and lightweight Docker services.",
+    "skip_if": "You need heavy VM concurrency, ECC/high RAM ceilings, or 10GbE."
   },
   {
     "slot": "NAS / Storage",
     "name": "UGREEN NASync DXP4800 Plus",
     "specs": "4-Bay SATA • Intel Pentium Gold 8505 • 10GbE + 2.5GbE",
     "why": "High-throughput flash/spinner hybrid storage with open OS support.",
-    "link": "https://link.amazon/B03rbxLvu"
+    "link": "https://link.amazon/B03rbxLvu",
+    "tier": "Value",
+    "form_factor": "Desktop NAS",
+    "idle_watts": "20-30W",
+    "nic_profile": "1x 10G / 1x 2.5G",
+    "scenarios": [
+      "10g-cluster",
+      "low-watt-24-7"
+    ],
+    "best_for": "Media libraries, VM datastore targets, and multi-gig backups.",
+    "skip_if": "You want 8+ bays or native rackmount rails out of the box."
   },
   {
     "slot": "10GbE Core Switch",
     "name": "MikroTik CRS309-1G-8S+IN",
     "specs": "8x 10G SFP+ Ports • Fanless • Dual-Boot RouterOS/SwOS",
     "why": "The silent, affordable standard for linking NAS and virtualization nodes.",
-    "link": "https://link.amazon/B07KPQy2D"
+    "link": "https://link.amazon/B07KPQy2D",
+    "tier": "Performance",
+    "form_factor": "Desktop / Rack Kit",
+    "idle_watts": "12-17W",
+    "nic_profile": "8x 10G SFP+ / 1x 1G",
+    "scenarios": [
+      "10g-cluster",
+      "rack-mountable",
+      "low-watt-24-7"
+    ],
+    "best_for": "Silent 10G aggregation between Proxmox hosts and a 10G NAS.",
+    "skip_if": "You need heavy Layer 3 routing or lots of copper RJ45 PoE ports."
   },
   {
     "slot": "Wi-Fi / Gateway",
     "name": "UniFi UDR7 - Dream Router 7",
     "specs": "4 (1 PoE)(2.5G • Wi-Fi 7 (6GHz) • Multi-WAN",
     "why": "Cleanest single-pane-of-glass management for prosumer VLANs.",
-    "link": "https://link.amazon/B0ixPgW6d"
+    "link": "https://link.amazon/B0ixPgW6d",
+    "tier": "Value",
+    "form_factor": "Desktop Gateway",
+    "idle_watts": "15-26W",
+    "nic_profile": "1x 10G SFP+ / 4x 2.5G",
+    "scenarios": [
+      "low-watt-24-7"
+    ],
+    "best_for": "All-in-one Wi-Fi 7, VLAN visibility, and compact home deployments.",
+    "skip_if": "You want a 19-inch rackmount gateway or high PoE budgets."
   },
   {
     "slot": "Firewall / Filtering",
     "name": "Protectli Vault VP2420",
     "specs": "4x 2.5GbE Intel I225-V • Fanless • Coreboot Ready",
     "why": "Rock-solid silent appliance for OPNsense, pfSense, or Zenarmor.",
-    "link": "https://link.amazon/B0e4cYmJH"
+    "link": "https://link.amazon/B0e4cYmJH",
+    "tier": "Value",
+    "form_factor": "Fanless Appliance",
+    "idle_watts": "8-14W",
+    "nic_profile": "4x 2.5G",
+    "scenarios": [
+      "low-watt-24-7"
+    ],
+    "best_for": "Dedicated open-source firewalling, VPNs, and deep packet inspection.",
+    "skip_if": "You need multi-gigabit IDS/IPS on 10G WAN or one-vendor Wi-Fi control."
   },
   {
     "slot": "Remote IP-KVM",
     "name": "PiKVM V4 Plus",
     "specs": "HDMI Capture • ATX Power Control • Tailscale Ready",
     "why": "Full BIOS-level remote access and hard-reset control for headless servers.",
-    "link": "https://link.amazon/B0hKGRkUY"
+    "link": "https://link.amazon/B0hKGRkUY",
+    "tier": "Utility",
+    "form_factor": "Compact Appliance",
+    "idle_watts": "5-10W",
+    "nic_profile": "1x 1G + Wi-Fi",
+    "scenarios": [
+      "low-watt-24-7"
+    ],
+    "best_for": "Out-of-band recovery, OS installs, and power cycling locked nodes.",
+    "skip_if": "Your servers already have IPMI/iDRAC/iLO with virtual media."
   },
   {
     "slot": "Power / UPS Backup",
     "name": "CyberPower CP1500PFCLCD",
     "specs": "1500VA / 1000W • Pure Sine Wave • AVR • USB Shutdown",
     "why": "Protects ZFS arrays and network gear from brownouts and sudden drops.",
-    "link": "https://link.amazon/B0fzkG7H0"
+    "link": "https://link.amazon/B0fzkG7H0",
+    "tier": "Essential",
+    "form_factor": "Tower UPS",
+    "idle_watts": "8-15W",
+    "nic_profile": "N/A (USB / Serial)",
+    "scenarios": [
+      "rack-mountable"
+    ],
+    "best_for": "Clean sine-wave power for active PFC PSUs and graceful NUT/USB shutdowns.",
+    "skip_if": "You need long multi-hour runtime or native rack ears without a shelf."
   },
   {
     "slot": "Network Rack",
     "name": "StarTech 12U Open Frame Rack",
     "specs": "19\" Adjustable Depth • Heavy-Duty Steel • Casters",
     "why": "Easy rear-cable access and airflow for patch panels and switches.",
-    "link": "https://link.amazon/B01YJjMt6"
+    "link": "https://link.amazon/B01YJjMt6",
+    "tier": "Infrastructure",
+    "form_factor": "12U Open Frame",
+    "idle_watts": "0W",
+    "nic_profile": "N/A",
+    "scenarios": [
+      "rack-mountable"
+    ],
+    "best_for": "Cool-running switches, patch panels, and easy backplane servicing.",
+    "skip_if": "You need acoustic dampening, dust sealing, or lockable glass doors."
   },
   {
     "slot": "Rack Patching",
     "name": "24-Port Blank Keystone Panel + Slim Cat6",
     "specs": "1U Steel • Cat6A Shielded Keystones • 1ft Snagless",
     "why": "Clean front-of-rack cable management and modular port swaps.",
-    "link": "https://link.amazon/B0317wfmY"
+    "link": "https://link.amazon/B0317wfmY",
+    "tier": "Infrastructure",
+    "form_factor": "1U Rack Panel",
+    "idle_watts": "0W",
+    "nic_profile": "Passive Copper",
+    "scenarios": [
+      "rack-mountable"
+    ],
+    "best_for": "Short switch-to-patch runs and swapping keystone modules over time.",
+    "skip_if": "Your rack is mostly fiber SFP+ DACs and needs brush bars instead."
   }
 ]
