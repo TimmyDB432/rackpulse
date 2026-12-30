@@ -1,0 +1,252 @@
+[
+  {
+    "id": "beelink-eq14",
+    "name": "Beelink EQ14 (Intel N150)",
+    "category": "Mini-PC / Node",
+    "idle_w": 6,
+    "peak_w": 22,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "Low-power N150 host; great for Docker/LXC stacks"
+  },
+  {
+    "id": "beelink-eq12",
+    "name": "Beelink EQ12 (Intel N100)",
+    "category": "Mini-PC / Node",
+    "idle_w": 6,
+    "peak_w": 20,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "Popular dual-2.5GbE Proxmox/Docker node"
+  },
+  {
+    "id": "gmktec-nucbox-g3",
+    "name": "GMKtec NucBox G3 (Intel N100)",
+    "category": "Mini-PC / Node",
+    "idle_w": 7,
+    "peak_w": 21,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "Budget N100 node for lightweight self-hosting"
+  },
+  {
+    "id": "hp-elitedesk-800-g9-mini",
+    "name": "HP EliteDesk 800 G9 Mini (i5-12500T)",
+    "category": "Mini-PC / Node",
+    "idle_w": 8,
+    "peak_w": 42,
+    "pf": 0.9,
+    "form_factor": "1L Mini-PC",
+    "notes": "Enterprise 1L mini; quiet Proxmox cluster staple"
+  },
+  {
+    "id": "lenovo-m75q-gen5",
+    "name": "Lenovo ThinkCentre M75q Gen 5 (Ryzen 5 8500GE)",
+    "category": "Mini-PC / Node",
+    "idle_w": 9,
+    "peak_w": 50,
+    "pf": 0.9,
+    "form_factor": "1L Mini-PC",
+    "notes": "Tiny-Mini-Micro favorite with strong single/multi-core perf"
+  },
+  {
+    "id": "beelink-ser8",
+    "name": "Beelink SER8 (Ryzen 7 8845HS)",
+    "category": "Mini-PC / Node",
+    "idle_w": 11,
+    "peak_w": 72,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "High-efficiency Ryzen virtualization/workstation node"
+  },
+  {
+    "id": "minisforum-ms-01-i5",
+    "name": "Minisforum MS-01 (i5-12600H)",
+    "category": "Mini-PC / Node",
+    "idle_w": 12,
+    "peak_w": 65,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "Dual 10G SFP+ / Dual 2.5G virtualization node"
+  },
+  {
+    "id": "minisforum-ms-01-i9",
+    "name": "Minisforum MS-01 (i9-12900H)",
+    "category": "Mini-PC / Node",
+    "idle_w": 14,
+    "peak_w": 90,
+    "pf": 0.9,
+    "form_factor": "Mini-PC",
+    "notes": "Dense 10G SFP+ Proxmox/Ceph cluster node"
+  },
+  {
+    "id": "ugreen-dxp2800",
+    "name": "UGREEN NASync DXP2800 (2-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 9,
+    "peak_w": 22,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Intel N100 2-bay; excludes extra HDD spin-up draw"
+  },
+  {
+    "id": "synology-ds224-plus",
+    "name": "Synology DS224+ (2-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 14,
+    "peak_w": 28,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Intel J4125 entry backup/file NAS"
+  },
+  {
+    "id": "qnap-ts-464",
+    "name": "QNAP TS-464 (4-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 16,
+    "peak_w": 32,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Intel N5105 4-bay with dual 2.5GbE"
+  },
+  {
+    "id": "synology-ds423-plus",
+    "name": "Synology DS423+ (4-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 18,
+    "peak_w": 36,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Intel J4125 4-bay media/backup NAS"
+  },
+  {
+    "id": "synology-ds923-plus",
+    "name": "Synology DS923+ (4-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 24,
+    "peak_w": 48,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Ryzen R1600 4-bay; optional 10GbE upgrade card"
+  },
+  {
+    "id": "synology-ds1522-plus",
+    "name": "Synology DS1522+ (5-Bay)",
+    "category": "NAS / Storage",
+    "idle_w": 28,
+    "peak_w": 52,
+    "pf": 0.85,
+    "form_factor": "Desktop NAS",
+    "notes": "Ryzen R1600 5-bay expansion-ready NAS"
+  },
+  {
+    "id": "tp-link-tl-sg108e",
+    "name": "TP-Link TL-SG108E (8-Port Smart 1G)",
+    "category": "Switch",
+    "idle_w": 4,
+    "peak_w": 6,
+    "pf": 0.7,
+    "form_factor": "Desktop",
+    "notes": "VLAN-capable budget 8-port gigabit switch"
+  },
+  {
+    "id": "ubiquiti-usw-lite-8-poe",
+    "name": "Ubiquiti USW-Lite-8-PoE",
+    "category": "Switch",
+    "idle_w": 6,
+    "peak_w": 60,
+    "pf": 0.75,
+    "form_factor": "Desktop",
+    "notes": "6W base; peak reflects PoE+ budget draw"
+  },
+  {
+    "id": "mikrotik-crs305-1g-4s",
+    "name": "MikroTik CRS305-1G-4S+IN (4x 10G SFP+)",
+    "category": "Switch",
+    "idle_w": 8,
+    "peak_w": 14,
+    "pf": 0.8,
+    "form_factor": "Desktop",
+    "notes": "Fanless 4-port 10G SFP+ aggregation switch"
+  },
+  {
+    "id": "mikrotik-crs326-24g-2s",
+    "name": "MikroTik CRS326-24G-2S+RM",
+    "category": "Switch",
+    "idle_w": 14,
+    "peak_w": 24,
+    "pf": 0.85,
+    "form_factor": "1U Rack",
+    "notes": "24x 1G + 2x 10G SFP+ rackmount switch"
+  },
+  {
+    "id": "ubiquiti-usw-pro-24",
+    "name": "Ubiquiti USW-Pro-24",
+    "category": "Switch",
+    "idle_w": 22,
+    "peak_w": 38,
+    "pf": 0.85,
+    "form_factor": "1U Rack",
+    "notes": "Non-PoE Layer 3 rack switch with 2x 10G SFP+"
+  },
+  {
+    "id": "mikrotik-rb5009",
+    "name": "MikroTik RB5009UG+S+IN",
+    "category": "Router / Firewall",
+    "idle_w": 9,
+    "peak_w": 14,
+    "pf": 0.8,
+    "form_factor": "Compact / Rack Kit",
+    "notes": "Quad-core ARM router with 10G SFP+ & 2.5GbE"
+  },
+  {
+    "id": "netgate-4100",
+    "name": "Netgate 4100 (pfSense)",
+    "category": "Router / Firewall",
+    "idle_w": 8,
+    "peak_w": 14,
+    "pf": 0.8,
+    "form_factor": "Desktop Appliance",
+    "notes": "Dedicated Atom C3338 firewall appliance"
+  },
+  {
+    "id": "ubiquiti-udm-pro",
+    "name": "Ubiquiti UDM Pro",
+    "category": "Router / Firewall",
+    "idle_w": 24,
+    "peak_w": 36,
+    "pf": 0.9,
+    "form_factor": "1U Rack",
+    "notes": "All-in-one UniFi gateway & NVR controller"
+  },
+  {
+    "id": "ubiquiti-udm-se",
+    "name": "Ubiquiti UDM SE",
+    "category": "Router / Firewall",
+    "idle_w": 28,
+    "peak_w": 48,
+    "pf": 0.9,
+    "form_factor": "1U Rack",
+    "notes": "UDM Pro with built-in PoE switch ports & 2.5G WAN"
+  },
+  {
+    "id": "dell-poweredge-r630",
+    "name": "Dell PowerEdge R630 (2x Xeon E5-2680 v4)",
+    "category": "Rack Server",
+    "idle_w": 95,
+    "peak_w": 320,
+    "pf": 0.95,
+    "form_factor": "1U Rack",
+    "notes": "Common used 1U dual-socket lab workhorse"
+  },
+  {
+    "id": "dell-poweredge-r730xd",
+    "name": "Dell PowerEdge R730xd (2x Xeon E5-2680 v4)",
+    "category": "Rack Server",
+    "idle_w": 110,
+    "peak_w": 380,
+    "pf": 0.95,
+    "form_factor": "2U Rack",
+    "notes": "Popular high-bay 2U storage/virtualization chassis"
+  }
+]
