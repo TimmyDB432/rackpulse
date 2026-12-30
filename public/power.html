@@ -39,21 +39,37 @@
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <!-- Left: Load Builder -->
             <div class="lg:col-span-2 space-y-6">
-                <!-- Quick Presets from featured.json -->
+                <!-- Featured Affiliate Quick-Adds -->
                 <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
                     <div class="flex items-center justify-between mb-3">
-                        <h2 class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mono">Quick-Add Lab Gear</h2>
-                        <span class="text-[11px] text-slate-500 mono">Click to add to rack load</span>
+                        <h2 class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mono">Featured RackPulse Picks</h2>
+                        <span class="text-[11px] text-slate-500 mono">Curated baseline gear</span>
                     </div>
-                    <div id="presetButtons" class="flex flex-wrap gap-2">
-                        <span class="text-xs text-slate-500 mono">Loading gear presets...</span>
+                    <div id="featuredPresetButtons" class="flex flex-wrap gap-2">
+                        <span class="text-xs text-slate-500 mono">Loading featured gear...</span>
                     </div>
+                </div>
+
+                <!-- Expanded Device Catalog (devices.json) -->
+                <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5 space-y-3">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                        <div>
+                            <h2 class="text-xs font-semibold uppercase tracking-wider text-cyan-400 mono">Device Catalog</h2>
+                            <p id="catalogCount" class="text-[11px] text-slate-500 mono">Loading devices.json...</p>
+                        </div>
+                        <input type="text" id="deviceSearch" placeholder="Filter models, CPUs, rack units..."
+                            class="w-full sm:w-64 bg-slate-950 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500">
+                    </div>
+
+                    <div id="categoryPills" class="flex flex-wrap gap-1.5"></div>
+
+                    <div id="catalogList" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-72 overflow-y-auto pr-1"></div>
                 </div>
 
                 <!-- Active Device List -->
                 <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
                     <div class="flex items-center justify-between mb-4">
-                        <h2 class="text-xs font-semibold uppercase tracking-wider text-cyan-400 mono">Your Rack Load</h2>
+                        <h2 class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mono">Your Rack Load</h2>
                         <button type="button" onclick="addCustomRow()"
                             class="px-3 py-1 text-xs font-medium rounded-lg bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500/30 transition-colors">
                             + Add Custom Device
@@ -80,9 +96,13 @@
                                 class="mt-1 w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white mono focus:outline-none focus:border-cyan-500">
                         </label>
                     </div>
+                    <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                        <input type="checkbox" id="useDevicePf" checked class="rounded border-slate-700 bg-slate-950 text-emerald-500">
+                        Use per-device power factor (PF) from catalog
+                    </label>
                     <label class="block text-xs text-slate-400">
-                        Power Factor (Active PFC ≈ 0.90, Mixed ≈ 0.65)
-                        <input type="number" id="powerFactor" value="0.70" step="0.05" min="0.5" max="1.0"
+                        Fallback Power Factor (for custom items / override)
+                        <input type="number" id="powerFactor" value="0.85" step="0.05" min="0.5" max="1.0"
                             class="mt-1 w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white mono focus:outline-none focus:border-cyan-500">
                     </label>
                 </div>
@@ -137,10 +157,12 @@
 
     <script>
         let featuredGear = [];
+        let catalogDevices = [];
+        let activeCategory = 'All';
         let devices = [
-            { name: 'Minisforum MS-01', qty: 1, idleW: 20, peakW: 65 },
-            { name: 'MikroTik CRS309-1G-8S+IN', qty: 1, idleW: 15, peakW: 23 },
-            { name: 'UGREEN NASync DXP4800 Plus', qty: 1, idleW: 25, peakW: 60 }
+            { name: 'Minisforum MS-01 (i9-12900H)', qty: 1, idleW: 14, peakW: 90, pf: 0.9 },
+            { name: 'MikroTik CRS309-1G-8S+IN', qty: 1, idleW: 15, peakW: 23, pf: 0.85 },
+            { name: 'UGREEN NASync DXP4800 Plus', qty: 1, idleW: 25, peakW: 60, pf: 0.85 }
         ];
 
         function parseIdleWatts(str) {
@@ -159,43 +181,127 @@
                 .replace(/"/g, '&quot;');
         }
 
-        async function loadPresets() {
+        async function loadData() {
             try {
-                const res = await fetch('./featured.json?v=' + Date.now());
-                if (!res.ok) return;
-                featuredGear = await res.json();
-
-                const powered = featuredGear.filter(i => i.idle_watts && i.idle_watts !== '0W' && !i.slot.toLowerCase().includes('ups'));
-                document.getElementById('presetButtons').innerHTML = powered.map((item, idx) => {
-                    const idle = parseIdleWatts(item.idle_watts);
-                    const peak = Math.max(idle + 15, Math.round(idle * 2.5));
-                    return `
-                        <button type="button" onclick="addPreset(${idx})"
-                            class="px-2.5 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors">
-                            + ${escapeHtml(item.name)} <span class="mono text-emerald-400">(${idle}W)</span>
-                        </button>
-                    `;
-                }).join('');
-
-                window._poweredPresets = powered;
-                recalc();
+                const featRes = await fetch('./featured.json?v=' + Date.now());
+                if (featRes.ok) {
+                    featuredGear = await featRes.json();
+                    renderFeaturedPresets();
+                }
             } catch (e) {
-                console.error(e);
+                console.error('Featured gear load skipped:', e);
             }
+
+            try {
+                const devRes = await fetch('./devices.json?v=' + Date.now());
+                if (devRes.ok) {
+                    catalogDevices = await devRes.json();
+                    document.getElementById('catalogCount').textContent = `${catalogDevices.length} devices in catalog`;
+                    renderCategoryPills();
+                    renderCatalog();
+                } else {
+                    document.getElementById('catalogCount').textContent = 'devices.json not found yet';
+                }
+            } catch (e) {
+                document.getElementById('catalogCount').textContent = 'Unable to load devices.json';
+            }
+
+            recalc();
         }
 
-        function addPreset(idx) {
-            const item = window._poweredPresets[idx];
+        function renderFeaturedPresets() {
+            const powered = featuredGear.filter(i => i.idle_watts && i.idle_watts !== '0W' && !i.slot.toLowerCase().includes('ups'));
+            document.getElementById('featuredPresetButtons').innerHTML = powered.map((item, idx) => {
+                const idle = parseIdleWatts(item.idle_watts);
+                return `
+                    <button type="button" onclick="addFeaturedPreset(${idx})"
+                        class="px-2.5 py-1.5 text-xs rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors">
+                        + ${escapeHtml(item.name)} <span class="mono text-emerald-400">(${idle}W)</span>
+                    </button>
+                `;
+            }).join('');
+            window._poweredPresets = powered;
+        }
+
+        function renderCategoryPills() {
+            const categories = ['All', ...new Set(catalogDevices.map(d => d.category).filter(Boolean))];
+            document.getElementById('categoryPills').innerHTML = categories.map(cat => {
+                const active = cat === activeCategory;
+                return `
+                    <button type="button" onclick="setCategory('${escapeHtml(cat).replace(/'/g, "\\'")}')"
+                        class="px-2.5 py-1 text-[11px] rounded-md border mono transition-colors ${active
+                            ? 'bg-cyan-500/20 text-cyan-300 border-cyan-500/40'
+                            : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-white'}">
+                        ${escapeHtml(cat)}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setCategory(cat) {
+            activeCategory = cat;
+            renderCategoryPills();
+            renderCatalog();
+        }
+
+        function renderCatalog() {
+            const q = document.getElementById('deviceSearch').value.trim().toLowerCase();
+            const filtered = catalogDevices.filter(d => {
+                const matchCat = activeCategory === 'All' || d.category === activeCategory;
+                const matchQ = !q ||
+                    d.name.toLowerCase().includes(q) ||
+                    (d.category && d.category.toLowerCase().includes(q)) ||
+                    (d.notes && d.notes.toLowerCase().includes(q));
+                return matchCat && matchQ;
+            });
+
+            const wrap = document.getElementById('catalogList');
+            if (filtered.length === 0) {
+                wrap.innerHTML = `<div class="col-span-full text-xs text-slate-500 mono py-4 text-center">No matching devices.</div>`;
+                return;
+            }
+
+            wrap.innerHTML = filtered.map(d => {
+                const idx = catalogDevices.indexOf(d);
+                return `
+                    <button type="button" onclick="addCatalogDevice(${idx})"
+                        class="text-left bg-slate-950/80 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/40 rounded-lg p-2.5 transition-colors">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-semibold text-white truncate">${escapeHtml(d.name)}</span>
+                            <span class="text-[10px] mono text-emerald-400 shrink-0">${d.idle_w}W / ${d.peak_w}W</span>
+                        </div>
+                        <div class="text-[10px] text-slate-500 mono mt-0.5 truncate">${escapeHtml(d.form_factor || d.category)} • PF ${d.pf ?? 0.85}</div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function addFeaturedPreset(idx) {
+            const item = window._poweredPresets?.[idx];
             if (!item) return;
             const idle = parseIdleWatts(item.idle_watts);
             const peak = Math.max(idle + 15, Math.round(idle * 2.5));
-            devices.push({ name: item.name, qty: 1, idleW: idle, peakW: peak });
+            devices.push({ name: item.name, qty: 1, idleW: idle, peakW: peak, pf: 0.85 });
+            renderRows();
+            recalc();
+        }
+
+        function addCatalogDevice(idx) {
+            const d = catalogDevices[idx];
+            if (!d) return;
+            devices.push({
+                name: d.name,
+                qty: 1,
+                idleW: Number(d.idle_w) || 0,
+                peakW: Number(d.peak_w) || 0,
+                pf: Number(d.pf) || 0.85
+            });
             renderRows();
             recalc();
         }
 
         function addCustomRow() {
-            devices.push({ name: 'Custom Server / Switch', qty: 1, idleW: 20, peakW: 50 });
+            devices.push({ name: 'Custom Server / Switch', qty: 1, idleW: 20, peakW: 50, pf: 0.85 });
             renderRows();
             recalc();
         }
@@ -214,7 +320,7 @@
         function renderRows() {
             const wrap = document.getElementById('deviceRows');
             if (devices.length === 0) {
-                wrap.innerHTML = `<p class="text-xs text-slate-500 mono text-center py-6">No devices added yet. Click a preset above or add a custom device.</p>`;
+                wrap.innerHTML = `<p class="text-xs text-slate-500 mono text-center py-6">No devices added yet. Click a preset or catalog item above.</p>`;
                 return;
             }
 
@@ -248,23 +354,29 @@
         function recalc() {
             const kwhRate = Math.max(0, Number(document.getElementById('kwhRate').value) || 0);
             const headroom = Math.max(0, Number(document.getElementById('headroomPct').value) || 0) / 100;
-            const pf = Math.min(1, Math.max(0.5, Number(document.getElementById('powerFactor').value) || 0.7));
+            const useDevicePf = document.getElementById('useDevicePf').checked;
+            const fallbackPf = Math.min(1, Math.max(0.5, Number(document.getElementById('powerFactor').value) || 0.85));
 
             const idleW = devices.reduce((sum, d) => sum + (d.qty * d.idleW), 0);
             const peakW = devices.reduce((sum, d) => sum + (d.qty * d.peakW), 0);
 
+            const totalVA = devices.reduce((sum, d) => {
+                const pf = useDevicePf ? (Number(d.pf) || fallbackPf) : fallbackPf;
+                return sum + ((d.qty * d.peakW) / pf);
+            }, 0);
+
             const monthlyCost = (idleW / 1000) * 24 * 30.4 * kwhRate;
             const annualCost = monthlyCost * 12;
 
-            const targetW = peakW * (1 + headroom);
-            const minVA = Math.ceil((targetW / pf) / 50) * 50;
+            const minVA = Math.ceil((totalVA * (1 + headroom)) / 50) * 50;
+            const effectivePf = peakW > 0 ? (peakW / totalVA) : fallbackPf;
 
             document.getElementById('outIdleW').textContent = `${idleW}W`;
             document.getElementById('outPeakW').textContent = `${peakW}W`;
             document.getElementById('outMonthly').textContent = `$${monthlyCost.toFixed(2)}`;
             document.getElementById('outAnnual').textContent = `$${annualCost.toFixed(2)}`;
             document.getElementById('outMinVA').textContent = `${minVA} VA`;
-            document.getElementById('outNote').textContent = `Covers ${peakW}W peak + ${Math.round(headroom * 100)}% buffer at ${pf.toFixed(2)} PF.`;
+            document.getElementById('outNote').textContent = `Covers ${peakW}W peak + ${Math.round(headroom * 100)}% buffer (eff. PF ${effectivePf.toFixed(2)}).`;
 
             const upsItem = featuredGear.find(i => i.slot.toLowerCase().includes('ups'));
             const upsWrap = document.getElementById('upsRecCard');
@@ -295,12 +407,14 @@
             } catch (_) {}
         }
 
-        ['kwhRate', 'headroomPct', 'powerFactor'].forEach(id => {
+        document.getElementById('deviceSearch').addEventListener('input', renderCatalog);
+        ['kwhRate', 'headroomPct', 'powerFactor', 'useDevicePf'].forEach(id => {
             document.getElementById(id).addEventListener('input', recalc);
+            document.getElementById(id).addEventListener('change', recalc);
         });
 
         renderRows();
-        loadPresets();
+        loadData();
     </script>
 </body>
 </html>
