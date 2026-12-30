@@ -12,15 +12,15 @@
         .mono { font-family: 'JetBrains Mono', monospace; }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-cyan-500 selection:text-slate-950">
+<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-cyan-500 selection:text-slate-950 pb-24">
 
     <!-- Header / Navbar -->
-    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50">
+    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <div class="flex items-center space-x-3">
                 <div class="h-3 w-3 bg-cyan-500 rounded-full animate-pulse"></div>
                 <span class="text-xl font-bold tracking-tight text-white">RACK<span class="text-cyan-400">PULSE</span></span>
-                <span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700 mono">v1.0.7</span>
+                <span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700 mono">v1.0.8</span>
             </div>
             <div class="text-xs text-slate-400 mono">
                 Status: <span class="text-emerald-400 font-semibold">Live / Syncing</span>
@@ -29,33 +29,52 @@
     </header>
 
     <!-- Main Container -->
-   <!-- Main Container -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
 
-        <!-- Featured Lab Gear Quick-Hitters -->
+        <!-- Featured Lab Gear Quick-Hitters + Comparison Controls -->
         <section class="mb-10">
-            <div class="flex items-center justify-between mb-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
                 <div class="flex items-center space-x-2">
                     <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
                     <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-300 mono">Recommended Lab Gear</h2>
+                    <span class="text-xs text-slate-500 mono hidden sm:inline">• Select up to 3 to compare</span>
                 </div>
-                <span class="text-xs text-slate-500 mono">Curated Hardware Picks</span>
+
+                <!-- Scenario Filter Pills -->
+                <div class="inline-flex flex-wrap gap-1 rounded-lg bg-slate-900 p-1 border border-slate-800" role="group">
+                    <button type="button" onclick="setScenario('all')" id="scen-all"
+                        class="px-2.5 py-1 text-xs font-medium rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 transition-all">
+                        All Gear
+                    </button>
+                    <button type="button" onclick="setScenario('low-watt-24-7')" id="scen-low-watt-24-7"
+                        class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white border border-transparent transition-all">
+                        Low-Watt 24/7
+                    </button>
+                    <button type="button" onclick="setScenario('10g-cluster')" id="scen-10g-cluster"
+                        class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white border border-transparent transition-all">
+                        10G Cluster
+                    </button>
+                    <button type="button" onclick="setScenario('rack-mountable')" id="scen-rack-mountable"
+                        class="px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white border border-transparent transition-all">
+                        Rack-Mountable
+                    </button>
+                </div>
             </div>
-            
+
             <div id="featuredGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
                 <!-- Populated by featured.json -->
             </div>
         </section>
 
         <hr class="border-slate-800/80 mb-8">
-        
+
         <!-- Hero / Controls Section -->
         <div class="mb-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
             <div>
                 <h1 class="text-3xl font-bold tracking-tight text-white">Infrastructure & Security Feed</h1>
                 <p class="text-slate-400 text-sm mt-1">Automated hardware releases, homelab gear, and threat intelligence.</p>
             </div>
-            
+
             <div class="flex flex-col sm:flex-row gap-3">
                 <!-- Section Filter Buttons -->
                 <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800" role="group">
@@ -64,18 +83,18 @@
                         All
                     </button>
                     <button type="button" onclick="setSection('homelab')" id="btn-homelab"
-                        class="px-3 py-1.5 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all">
+                        class="px-3 py-1.5 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all border border-transparent">
                         Homelab & Infra
                     </button>
                     <button type="button" onclick="setSection('security')" id="btn-security"
-                        class="px-3 py-1.5 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all">
+                        class="px-3 py-1.5 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all border border-transparent">
                         Security Intel
                     </button>
                 </div>
 
                 <!-- Search Box -->
                 <div class="w-full sm:w-72">
-                    <input type="text" id="searchInput" placeholder="Search gear, CVEs, keywords..." 
+                    <input type="text" id="searchInput" placeholder="Search gear, CVEs, keywords..."
                         class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500 transition-colors">
                 </div>
             </div>
@@ -88,11 +107,51 @@
 
     </main>
 
-<!-- Footer -->
+    <!-- Sticky Compare Tray -->
+    <div id="compareTray" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-3xl bg-slate-900/95 border border-emerald-500/40 rounded-xl px-4 py-3 shadow-2xl backdrop-blur flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="mono text-emerald-400 font-semibold">COMPARE:</span>
+            <div id="compareChips" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="clearCompare()" class="px-2.5 py-1.5 text-xs text-slate-400 hover:text-white transition-colors">
+                Clear
+            </button>
+            <button type="button" id="openCompareBtn" onclick="openCompareModal()" disabled
+                class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-emerald-500 text-slate-950 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-emerald-400 transition-colors">
+                Compare Matrix
+            </button>
+        </div>
+    </div>
+
+    <!-- Side-by-Side Comparison Modal -->
+    <div id="compareModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm p-4 overflow-y-auto flex items-center justify-center">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-5xl p-6 shadow-2xl">
+            <div class="flex items-center justify-between gap-4 pb-4 border-b border-slate-800">
+                <div>
+                    <h3 class="text-lg font-bold text-white">Hardware Comparison Matrix</h3>
+                    <p class="text-xs text-slate-400 mono">Idle power, NIC profiles, and real-world trade-offs</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="copyMarkdownMatrix()" id="copyMdBtn"
+                        class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 transition-colors">
+                        Copy Markdown
+                    </button>
+                    <button type="button" onclick="closeCompareModal()"
+                        class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition-colors">
+                        Close
+                    </button>
+                </div>
+            </div>
+            <div id="compareTableWrap" class="mt-4 overflow-x-auto"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer class="border-t border-slate-900 mt-20 py-8 text-center text-xs text-slate-500 space-y-2">
         <p>&copy; 2026 RackPulse.dev. Automated infrastructure & security intelligence.</p>
         <p class="text-slate-600 max-w-2xl mx-auto px-4">
-            Disclosure: RackPulse participates in affiliate programs, including the Amazon Associates Program. 
+            Disclosure: RackPulse participates in affiliate programs, including the Amazon Associates Program.
             Some outbound hardware links may earn a small commission from qualifying purchases at no extra cost to you.
         </p>
     </footer>
@@ -100,7 +159,18 @@
     <!-- Frontend Logic Script -->
     <script>
         let allGearData = [];
+        let featuredGearData = [];
         let currentSection = 'all';
+        let currentScenario = 'all';
+        const selectedCompareNames = [];
+
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
 
         async function fetchGearData() {
             try {
@@ -120,8 +190,7 @@
 
         function setSection(section) {
             currentSection = section;
-            
-            // Update button active states
+
             ['all', 'homelab', 'security'].forEach(btn => {
                 const el = document.getElementById(`btn-${btn}`);
                 if (btn === section) {
@@ -136,11 +205,11 @@
 
         function applyFilters() {
             const query = document.getElementById('searchInput').value.toLowerCase();
-            
+
             const filtered = allGearData.filter(item => {
                 const itemSection = item.section || 'homelab';
                 const matchesSection = currentSection === 'all' || itemSection === currentSection;
-                const matchesQuery = item.title.toLowerCase().includes(query) || 
+                const matchesQuery = item.title.toLowerCase().includes(query) ||
                                      item.summary.toLowerCase().includes(query) ||
                                      (item.category && item.category.toLowerCase().includes(query));
                 return matchesSection && matchesQuery;
@@ -162,81 +231,244 @@
 
             grid.innerHTML = items.map(item => {
                 const isSecurity = item.section === 'security';
-                const badgeStyle = isSecurity 
-                    ? 'bg-amber-950/60 text-amber-400 border-amber-800/50' 
+                const badgeStyle = isSecurity
+                    ? 'bg-amber-950/60 text-amber-400 border-amber-800/50'
                     : 'bg-cyan-950/60 text-cyan-400 border-cyan-800/50';
                 const hoverText = isSecurity ? 'group-hover:text-amber-400' : 'group-hover:text-cyan-400';
-
-                // Strip raw HTML tags from RSS summaries so formatting stays clean
-                const cleanSummary = item.summary.replace(/<[^>]*>?/gm, '');
+                const cleanSummary = escapeHtml(item.summary.replace(/<[^>]*>?/gm, ''));
 
                 return `
                 <div class="bg-slate-900/70 border border-slate-800 hover:border-slate-700 rounded-xl p-5 flex flex-col justify-between transition-all duration-200 group">
                     <div>
                         <div class="flex items-center justify-between mb-3 gap-2">
                             <span class="text-xs font-medium px-2.5 py-1 rounded-full border mono truncate ${badgeStyle}">
-                                ${item.category || 'Hardware'}
+                                ${escapeHtml(item.category || 'Hardware')}
                             </span>
                             <span class="text-xs text-slate-500 mono shrink-0">${new Date(item.published).toLocaleDateString()}</span>
                         </div>
                         <h2 class="text-lg font-semibold text-white ${hoverText} transition-colors mb-2 line-clamp-2">
-                            ${item.title}
+                            ${escapeHtml(item.title)}
                         </h2>
                         <p class="text-slate-400 text-sm leading-relaxed mb-6 line-clamp-3">
                             ${cleanSummary}
                         </p>
                     </div>
                     <div>
-                        <a href="${item.link}" target="_blank" rel="noopener noreferrer" 
+                        <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer"
                            class="inline-flex items-center text-xs font-medium ${isSecurity ? 'text-amber-400 hover:text-amber-300' : 'text-cyan-400 hover:text-cyan-300'} transition-colors">
-                            Read Advisory / Details 
+                            Read Advisory / Details
                             <svg class="w-3.5 h-3.5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
                             </svg>
                         </a>
                     </div>
                 </div>
-            `}).join('');
+            `;
+            }).join('');
         }
 
         document.getElementById('searchInput').addEventListener('input', applyFilters);
+
+        function setScenario(scenario) {
+            currentScenario = scenario;
+            ['all', 'low-watt-24-7', '10g-cluster', 'rack-mountable'].forEach(key => {
+                const el = document.getElementById(`scen-${key}`);
+                if (!el) return;
+                if (key === scenario) {
+                    el.className = 'px-2.5 py-1 text-xs font-medium rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 transition-all';
+                } else {
+                    el.className = 'px-2.5 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white border border-transparent transition-all';
+                }
+            });
+            renderFeaturedGear();
+        }
+
+        function toggleCompare(name) {
+            const idx = selectedCompareNames.indexOf(name);
+            if (idx > -1) {
+                selectedCompareNames.splice(idx, 1);
+            } else {
+                if (selectedCompareNames.length >= 3) {
+                    selectedCompareNames.shift();
+                }
+                selectedCompareNames.push(name);
+            }
+            renderFeaturedGear();
+            renderCompareTray();
+        }
+
+        function clearCompare() {
+            selectedCompareNames.length = 0;
+            renderFeaturedGear();
+            renderCompareTray();
+        }
+
+        function renderCompareTray() {
+            const tray = document.getElementById('compareTray');
+            const chips = document.getElementById('compareChips');
+            const btn = document.getElementById('openCompareBtn');
+
+            if (selectedCompareNames.length === 0) {
+                tray.classList.add('hidden');
+                return;
+            }
+
+            tray.classList.remove('hidden');
+            chips.innerHTML = selectedCompareNames.map(name => `
+                <button type="button" onclick="toggleCompare('${escapeHtml(name).replace(/'/g, "\\'")}')"
+                    class="px-2 py-0.5 rounded bg-slate-800 text-slate-200 border border-slate-700 hover:border-rose-500/60 transition-colors">
+                    ${escapeHtml(name)} &times;
+                </button>
+            `).join('');
+
+            btn.disabled = selectedCompareNames.length < 2;
+            btn.textContent = selectedCompareNames.length < 2
+                ? 'Pick 1 more'
+                : `Compare (${selectedCompareNames.length})`;
+        }
+
+        function getSelectedItems() {
+            return featuredGearData.filter(item => selectedCompareNames.includes(item.name));
+        }
+
+        function openCompareModal() {
+            const items = getSelectedItems();
+            if (items.length < 2) return;
+
+            const rows = [
+                { label: 'Slot', fn: i => escapeHtml(i.slot) },
+                { label: 'Tier', fn: i => escapeHtml(i.tier || '—') },
+                { label: 'Form Factor', fn: i => escapeHtml(i.form_factor || '—') },
+                { label: 'Idle Watts', fn: i => `<span class="mono text-emerald-300">${escapeHtml(i.idle_watts || '—')}</span>` },
+                { label: 'NIC Profile', fn: i => `<span class="mono text-cyan-300">${escapeHtml(i.nic_profile || '—')}</span>` },
+                { label: 'Best For', fn: i => escapeHtml(i.best_for || i.why) },
+                { label: 'Skip If', fn: i => `<span class="text-amber-300/90">${escapeHtml(i.skip_if || '—')}</span>` },
+                {
+                    label: 'Pricing',
+                    fn: i => `<a href="${escapeHtml(i.link)}" target="_blank" rel="noopener noreferrer sponsored" class="inline-flex items-center px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-500/30 font-medium">Check Pricing &rarr;</a>`
+                }
+            ];
+
+            document.getElementById('compareTableWrap').innerHTML = `
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-800">
+                            <th class="py-3 pr-4 text-xs uppercase mono text-slate-500 w-32">Spec</th>
+                            ${items.map(i => `<th class="py-3 px-4 text-white font-bold">${escapeHtml(i.name)}</th>`).join('')}
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800/80">
+                        ${rows.map(r => `
+                            <tr>
+                                <td class="py-3 pr-4 text-xs uppercase mono text-slate-400 align-top">${r.label}</td>
+                                ${items.map(i => `<td class="py-3 px-4 text-slate-200 align-top">${r.fn(i)}</td>`).join('')}
+                            </tr>
+                        `).join('')}
+                    </tbody>
+                </table>
+            `;
+
+            document.getElementById('compareModal').classList.remove('hidden');
+        }
+
+        function closeCompareModal() {
+            document.getElementById('compareModal').classList.add('hidden');
+        }
+
+        async function copyMarkdownMatrix() {
+            const items = getSelectedItems();
+            if (items.length < 2) return;
+
+            const headers = ['Spec', ...items.map(i => i.name)];
+            const lines = [
+                `| ${headers.join(' | ')} |`,
+                `| ${headers.map(() => '---').join(' | ')} |`,
+                `| Slot | ${items.map(i => i.slot).join(' | ')} |`,
+                `| Tier | ${items.map(i => i.tier || '—').join(' | ')} |`,
+                `| Form Factor | ${items.map(i => i.form_factor || '—').join(' | ')} |`,
+                `| Idle Watts | ${items.map(i => i.idle_watts || '—').join(' | ')} |`,
+                `| NIC Profile | ${items.map(i => i.nic_profile || '—').join(' | ')} |`,
+                `| Best For | ${items.map(i => i.best_for || i.why).join(' | ')} |`,
+                `| Skip If | ${items.map(i => i.skip_if || '—').join(' | ')} |`,
+                `| Source | [RackPulse.dev](https://rackpulse.dev) | ${items.map(() => '—').slice(1).join(' | ')} |`
+            ];
+
+            try {
+                await navigator.clipboard.writeText(lines.join('\n'));
+                const btn = document.getElementById('copyMdBtn');
+                const orig = btn.textContent;
+                btn.textContent = 'Copied!';
+                setTimeout(() => { btn.textContent = orig; }, 1500);
+            } catch (_) {}
+        }
+
+        function renderFeaturedGear() {
+            const grid = document.getElementById('featuredGrid');
+            const filtered = currentScenario === 'all'
+                ? featuredGearData
+                : featuredGearData.filter(item => Array.isArray(item.scenarios) && item.scenarios.includes(currentScenario));
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-6 text-slate-500 text-xs mono">No gear matches this scenario.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(item => {
+                const isCompared = selectedCompareNames.includes(item.name);
+                const safeName = escapeHtml(item.name).replace(/'/g, "\\'");
+
+                return `
+                    <div class="bg-slate-900/50 border ${isCompared ? 'border-emerald-400/80 ring-1 ring-emerald-500/30' : 'border-slate-800/90 hover:border-emerald-500/50'} rounded-xl p-4 flex flex-col justify-between transition-all duration-200 group">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-400 mono truncate">
+                                    ${escapeHtml(item.slot)}
+                                </span>
+                                <button type="button" onclick="toggleCompare('${safeName}')"
+                                    class="text-[10px] mono px-1.5 py-0.5 rounded border transition-colors shrink-0 ${isCompared ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' : 'bg-slate-800/80 text-slate-400 border-slate-700 hover:text-white'}">
+                                    ${isCompared ? '✓ Added' : '+ Compare'}
+                                </button>
+                            </div>
+                            <h3 class="text-sm font-bold text-white group-hover:text-emerald-300 transition-colors mb-1">
+                                ${escapeHtml(item.name)}
+                            </h3>
+                            <div class="flex flex-wrap gap-1.5 text-[10px] mono text-slate-400 mb-2">
+                                ${item.idle_watts ? `<span class="px-1.5 py-0.5 rounded bg-slate-800/90 text-slate-300">${escapeHtml(item.idle_watts)}</span>` : ''}
+                                ${item.tier ? `<span class="px-1.5 py-0.5 rounded bg-slate-800/90 text-cyan-300/90">${escapeHtml(item.tier)}</span>` : ''}
+                            </div>
+                            <p class="text-[11px] text-slate-400 mono mb-2 leading-snug">
+                                ${escapeHtml(item.specs)}
+                            </p>
+                            <p class="text-xs text-slate-500 line-clamp-2 mb-3">
+                                ${escapeHtml(item.why)}
+                            </p>
+                        </div>
+                        <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer sponsored"
+                           class="text-xs font-medium text-emerald-400 hover:text-emerald-300 group-hover:translate-x-0.5 transition-transform inline-flex items-center">
+                            Check Pricing &rarr;
+                        </a>
+                    </div>
+                `;
+            }).join('');
+        }
 
         async function fetchFeaturedGear() {
             try {
                 const response = await fetch('./featured.json?v=' + new Date().getTime());
                 if (!response.ok) return;
-                const featured = await response.json();
-                
-                document.getElementById('featuredGrid').innerHTML = featured.map(item => `
-                    <a href="${item.link}" target="_blank" rel="noopener noreferrer sponsored"
-                       class="bg-slate-900/50 border border-slate-800/90 hover:border-emerald-500/50 rounded-xl p-4 flex flex-col justify-between transition-all duration-200 group">
-                        <div>
-                            <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-400 mono block mb-1">
-                                ${item.slot}
-                            </span>
-                            <h3 class="text-sm font-bold text-white group-hover:text-emerald-300 transition-colors mb-1.5">
-                                ${item.name}
-                            </h3>
-                            <p class="text-[11px] text-slate-400 mono mb-2 leading-snug">
-                                ${item.specs}
-                            </p>
-                            <p class="text-xs text-slate-500 line-clamp-2 mb-3">
-                                ${item.why}
-                            </p>
-                        </div>
-                        <div class="text-xs font-medium text-emerald-400 group-hover:translate-x-0.5 transition-transform inline-flex items-center">
-                            Check Pricing &rarr;
-                        </div>
-                    </a>
-                `).join('');
+                featuredGearData = await response.json();
+                renderFeaturedGear();
             } catch (e) {
                 console.error('Featured gear load skipped:', e);
             }
         }
 
+        document.getElementById('compareModal').addEventListener('click', (e) => {
+            if (e.target.id === 'compareModal') closeCompareModal();
+        });
+
         // Call both on page load
         fetchFeaturedGear();
-        fetchGearData();
         fetchGearData();
     </script>
 </body>
