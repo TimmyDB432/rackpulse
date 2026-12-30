@@ -1,26 +1,42 @@
 [
   {
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+    "published": "2026-12-30T13:10:18+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+    "published": "2026-12-30T12:51:52+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+    "published": "2026-12-30T09:16:32+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+    "published": "2026-12-30T08:14:11+00:00",
+    "category": "Security News",
+    "section": "security"
+  },
+  {
     "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
     "link": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
     "summary": "<p>We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node</p>\n<p>The post <a href=\"https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/\">Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
     "published": "2026-12-30T04:56:35+00:00",
     "category": "Servers & Storage",
-    "section": "homelab"
-  },
-  {
-    "title": "Post-Mortem, Reverse Engineering: Tomzn TOQ7-125/2P Automatic Transfer Switch",
-    "link": "https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/",
-    "summary": "<p>Article URL: <a href=\"https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/\">https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51113006\">https://news.ycombinator.com/item?id=51113006</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-30T01:32:27+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "BunkerBuster: Linux IPv6 flaw bypasses host firewall to reach blocked services",
-    "link": "https://ikotaslabs.com/en/news/2026-12-28",
-    "summary": "<p>Article URL: <a href=\"https://ikotaslabs.com/en/news/2026-12-28\">https://ikotaslabs.com/en/news/2026-12-28</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51112575\">https://news.ycombinator.com/item?id=51112575</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-30T00:39:32+00:00",
-    "category": "HN Community",
     "section": "homelab"
   },
   {
@@ -32,28 +48,12 @@
     "section": "security"
   },
   {
-    "title": "Show HN: AegisAgent \u2013 Open-source firewall for AI agents (<5ms loop breaker)",
-    "link": "https://agent-trust-gateway.onrender.com/",
-    "summary": "<p>Article URL: <a href=\"https://agent-trust-gateway.onrender.com/\">https://agent-trust-gateway.onrender.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109812\">https://news.ycombinator.com/item?id=51109812</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T20:54:42+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
     "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
     "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
     "published": "2026-12-29T20:36:45+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: MouseGesture Switch macOS Spaces with a right-click drag (native Swift)",
-    "link": "https://github.com/KUNAL8797/mouse-gesture",
-    "summary": "<p>how HN: MouseGesture \u2013 Switch macOS Spaces with a right-click drag (native Swift)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109035\">https://news.ycombinator.com/item?id=51109035</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T19:59:09+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -64,14 +64,6 @@
     "section": "security"
   },
   {
-    "title": "Best Unified Memory Computers: Mini PCs, Laptops and Desktops for LLMs (2026)",
-    "link": "https://www.hardware-corner.net/computers-with-unified-memory/",
-    "summary": "<p>Article URL: <a href=\"https://www.hardware-corner.net/computers-with-unified-memory/\">https://www.hardware-corner.net/computers-with-unified-memory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51108276\">https://news.ycombinator.com/item?id=51108276</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T19:06:14+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Wyoming declares state of emergency after flood of cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
     "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
@@ -80,36 +72,12 @@
     "section": "security"
   },
   {
-    "title": "A Valve Steam Client for Nintendo Switch 2",
-    "link": "https://github.com/marcussacana/Steamgrator-Switch",
-    "summary": "<p>Article URL: <a href=\"https://github.com/marcussacana/Steamgrator-Switch\">https://github.com/marcussacana/Steamgrator-Switch</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51105905\">https://news.ycombinator.com/item?id=51105905</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T16:23:29+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "StrixFold \u2013 Run DeepSeek-v4.1-Flash on Two AMD Strix Halo Mini PCs",
-    "link": "https://github.com/Shoestring-dev/StrixFold",
-    "summary": "<p>Article URL: <a href=\"https://github.com/Shoestring-dev/StrixFold\">https://github.com/Shoestring-dev/StrixFold</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51105804\">https://news.ycombinator.com/item?id=51105804</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T16:16:05+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
     "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
     "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
     "published": "2026-12-29T15:00:16+00:00",
     "category": "Security News",
     "section": "security"
-  },
-  {
-    "title": "Show HN: SysLounge, a system monitor that draws your PC as a live 3D room",
-    "link": "https://pherrite.com/syslounge/demo/",
-    "summary": "<p>Article URL: <a href=\"https://pherrite.com/syslounge/demo/\">https://pherrite.com/syslounge/demo/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104599\">https://news.ycombinator.com/item?id=51104599</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-29T14:58:52+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Hidden Claude Code data collector used on less than 10% of users",
@@ -144,17 +112,9 @@
     "section": "security"
   },
   {
-    "title": "Ask HN: Help Me Switch from Claude",
-    "link": "https://news.ycombinator.com/item?id=51101377",
-    "summary": "<p>I'm worried I've grown over-reliant on Claude Code for my work load and, in the spirit of not putting all my eggs in the same basket, I'd like to explore alternatives and start with new setup in 2027.<p>What would you folks recommend in terms of harness + model(s) for coding projects ? I'm mostly working on Sass products, UX design, 3D and graphics and frequent admin type tasks.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101377\">https://news.ycombinator.com/item?id=51101377</a></p>\n<p>Points: 12</p>\n<p># Comments: 18</p>",
-    "published": "2026-12-29T09:49:57+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "UniFi Network Application 11.1.69",
     "link": "https://community.ui.com/releases/UniFi-Network-Application-11-1-69/eea17d26-1114-47b3-9f5e-a91e7223f6cc",
-    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.69 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved application stability.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
+    "summary": "<h2>Overview</h2><p>UniFi Network Application 11.1.69 includes the improvements and bugfixes listed below.</p><h2>Improvements</h2><ul><li><p>Improved application stability.</p></li><li><p>Improved backup and restore reliability.</p></li></ul><p></p><h2>Additional information</h2><p></p><p></p><p>&nbsp;</p><p><strong>Self-Hosted UniFi Deployments</strong></p><p>For self-hosted deployments, we recommend transitioning to <a href=\"https://ui.com/download/releases/unifi-os-server\" rel=\"nofollow\" target=\"_blank\">UniFi OS Server</a>, which provides the full UniFi OS Platform experience, including the latest features, improvements, and integrations.</p><p>UniFi Cloud Gateways remain our recommended solution for deployments that do not require self-hosting.</p>",
     "published": "2026-12-29T09:27:26+00:00",
     "category": "Networking / Ubiquiti",
     "section": "homelab"
@@ -192,22 +152,6 @@
     "section": "homelab"
   },
   {
-    "title": "It is no longer possible to play 4K Ultra HD Blu-ray discs on a PC",
-    "link": "https://twitter.com/UltraHDBluray/status/2137667244918227144",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/UltraHDBluray/status/2137667244918227144\">https://twitter.com/UltraHDBluray/status/2137667244918227144</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51096689\">https://news.ycombinator.com/item?id=51096689</a></p>\n<p>Points: 24</p>\n<p># Comments: 7</p>",
-    "published": "2026-12-29T00:03:51+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "NeuTTS Mini 1 \u2013 open-source CPU based TTS",
-    "link": "https://huggingface.co/neuphonic/neutts-mini-1",
-    "summary": "<p>Article URL: <a href=\"https://huggingface.co/neuphonic/neutts-mini-1\">https://huggingface.co/neuphonic/neutts-mini-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51096134\">https://news.ycombinator.com/item?id=51096134</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-28T23:16:10+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "Japan suspends some online services after My Number Portal breach",
     "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
     "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
@@ -220,14 +164,6 @@
     "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
     "published": "2026-12-28T21:37:41+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-    "published": "2026-12-28T19:59:35+00:00",
     "category": "Security News",
     "section": "security"
   },
@@ -248,68 +184,12 @@
     "section": "security"
   },
   {
-    "title": "Show HN: Portail \u2013 A spellbook that generates your homelab dashboard",
-    "link": "https://dmayle.github.io/portail/",
-    "summary": "<p>Article URL: <a href=\"https://dmayle.github.io/portail/\">https://dmayle.github.io/portail/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090160\">https://news.ycombinator.com/item?id=51090160</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-28T16:41:45+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-    "published": "2026-12-28T15:45:22+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Anthropic removes Claude app system scanner after privacy backlash",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-    "published": "2026-12-28T15:23:54+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "Microsoft to disable Exchange Online basic auth by default in January",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-    "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-    "published": "2026-12-28T14:39:18+00:00",
-    "category": "Security News",
-    "section": "security"
-  },
-  {
-    "title": "ESPC386: An ESP32-Powered PC Emulator",
-    "link": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-    "summary": "<p>Article URL: <a href=\"https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/\">https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087520\">https://news.ycombinator.com/item?id=51087520</a></p>\n<p>Points: 90</p>\n<p># Comments: 19</p>",
-    "published": "2026-12-28T13:47:54+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
     "summary": "<p class=\"text-align-justify\">CISA has added three new vulnerabilities to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p>\n<ul type=\"disc\">\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139968\" target=\"_blank\" title=\"https://www.cve.org/cverecord?id=cve-2026-139968\">CVE-2026-139968</a> Six Apart Movable Type Code Injection Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-152654\" target=\"_blank\" title=\"https://www.cve.org/cverecord?id=cve-2026-152654\">CVE-2026-152654</a> SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155261\" target=\"_blank\" title=\"https://www.cve.org/cverecord?id=cve-2026-155261\">CVE-2026-155261</a> Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n<p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">KEV Catalog vulnerabilities</a>. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities\">specified criteria</a>.</p>\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;<a href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\">KEV Nomination Form</a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>",
     "published": "2026-12-28T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "WeChat CLI with Mini Program Support",
-    "link": "https://github.com/kevmo314/wechat-cli",
-    "summary": "<p>Article URL: <a href=\"https://github.com/kevmo314/wechat-cli\">https://github.com/kevmo314/wechat-cli</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084825\">https://news.ycombinator.com/item?id=51084825</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-28T09:59:45+00:00",
-    "category": "HN Community",
-    "section": "homelab"
-  },
-  {
-    "title": "Unbricking a Fiio Echo Mini",
-    "link": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
-    "summary": "<p>Article URL: <a href=\"https://anarc.at/blog/2026-12-26-fiio-unbrick/\">https://anarc.at/blog/2026-12-26-fiio-unbrick/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079885\">https://news.ycombinator.com/item?id=51079885</a></p>\n<p>Points: 28</p>\n<p># Comments: 10</p>",
-    "published": "2026-12-28T00:32:13+00:00",
-    "category": "HN Community",
-    "section": "homelab"
   },
   {
     "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
