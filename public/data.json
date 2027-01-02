@@ -32,6 +32,14 @@
     "section": "security"
   },
   {
+    "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+    "link": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+    "summary": "<p>As part of my <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">macOS on the 128-core Thelio Astra</a> adventure, I worked on a macOS GPU driver for AMD graphics cards on arm64 systems (Pi 5 and Ampere Altra CPUs), starting with old Polaris-era cards.</p>\n<figure class=\"insert-image\"><img alt=\"AMD RX 6700 XT on M4 MacBook Air\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/amd-rx-6700-xt-macbook-air.jpg\" width=\"700\" />\n</figure>\n\n<p>I wanted better graphics support for non-Apple Silicon arm64 macOS 27, and I got it. It was better than running Mesa's llvmpipe on macOS across 64 or 128 CPU cores, as well as the Pi 5's VideoCore VII GPU.</p>",
+    "published": "2026-12-31T20:40:00+00:00",
+    "category": "Homelab & Pi",
+    "section": "homelab"
+  },
+  {
     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
     "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
@@ -70,14 +78,6 @@
     "published": "2026-12-31T12:00:00+00:00",
     "category": "Advisories / CISA",
     "section": "security"
-  },
-  {
-    "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
-    "link": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
-    "summary": "<p>As part of my <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">macOS on the 128-core Thelio Astra</a> adventure, I worked on a macOS GPU driver for AMD graphics cards on arm64 systems (Pi 5 and Ampere Altra CPUs), starting with old Polaris-era cards.</p>\n<figure class=\"insert-image\"><img alt=\"AMD RX 6700 XT on M4 MacBook Air\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/amd-rx-6700-xt-macbook-air.jpg\" width=\"700\" />\n</figure>\n\n<p>I wanted better graphics support for non-Apple Silicon arm64 macOS 27, and I got it. It was better than running Mesa's llvmpipe on macOS across 64 or 128 CPU cores, as well as the Pi 5's VideoCore VII GPU.</p>",
-    "published": "2026-12-31T08:40:00+00:00",
-    "category": "Homelab & Pi",
-    "section": "homelab"
   },
   {
     "title": "New Vim flaw allows Linux, macOS command execution when opening files",
@@ -122,7 +122,7 @@
   {
     "title": "Apache Software Foundation discloses breach, resets credentials",
     "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-    "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
     "published": "2026-12-30T13:58:29+00:00",
     "category": "Security News",
     "section": "security"
